@@ -72,7 +72,7 @@ data class AppIconSelection(
 
     val previewBackgroundBrush: Brush
         get() = when (style) {
-            AppIconStyle.DEFAULT -> SolidColor(Color.White)
+            AppIconStyle.DEFAULT -> SolidColor(DarkIconBackground)
             AppIconStyle.CLASSIC -> SolidColor(color.classicBackgroundColor)
             AppIconStyle.SILVER -> SilverGradientBrush
             AppIconStyle.DARK, AppIconStyle.KEY -> SolidColor(DarkIconBackground)
@@ -82,7 +82,8 @@ data class AppIconSelection(
     @get:DrawableRes
     val foregroundDrawableRes: Int
         get() = when (style) {
-            AppIconStyle.DEFAULT, AppIconStyle.SILVER, AppIconStyle.DARK -> gemForegroundFor(color)
+            AppIconStyle.DEFAULT -> R.drawable.ic_sardonix_foreground
+            AppIconStyle.SILVER, AppIconStyle.DARK -> gemForegroundFor(color)
             AppIconStyle.CLASSIC -> R.drawable.ic_launcher_classic_foreground
             AppIconStyle.FILLED -> R.drawable.ic_launcher_foreground_white
             AppIconStyle.KEY -> keyForegroundFor(color)

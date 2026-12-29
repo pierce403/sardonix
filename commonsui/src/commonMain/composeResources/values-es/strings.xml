@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="account_backup_tips_md" tools:ignore="Typos">## Consejos de seguridad y copia de seguridad de claves 
+    <string name="account_backup_tips_md" tools:ignore="Typos">## Consejos de seguridad y copia de seguridad de claves
 
-Tu cuenta está protegida por una clave secreta. La clave es una cadena aleatoria larga que comienza con **nsec1**. Cualquier persona que tenga acceso a tu clave secreta puede publicar contenido usando tu identidad. 
+Tu cuenta está protegida por una clave secreta. La clave es una cadena aleatoria larga que comienza con **nsec1**. Cualquier persona que tenga acceso a tu clave secreta puede publicar contenido usando tu identidad.
 
-- **No** introduzcas tu clave secreta en ningún sitio web o software en el que no confíes. 
-- Los desarrolladores de Amber **nunca** te pedirán tu clave secreta. 
+- **No** introduzcas tu clave secreta en ningún sitio web o software en el que no confíes.
+- Los desarrolladores de Sardonix **nunca** te pedirán tu clave secreta.
 - **Guarda** una copia de seguridad segura de tu clave secreta para la recuperación de la cuenta. Recomendamos usar un gestor de contraseñas.</string>
     <string name="secret_key_copied_to_clipboard">Clave secreta (nsec) copiada al portapapeles</string>
     <string name="biometric_authentication_failed">Autenticación fallida</string>
@@ -39,7 +39,7 @@ Tu cuenta está protegida por una clave secreta. La clave es una cadena aleatori
     <string name="support_development">Apoya el desarrollo</string>
     <string name="source_code">Código fuente</string>
     <string name="show_qr_code">Mostrar código QR</string>
-    <string name="account_backup_tips3_md" tools:ignore="Typos">Para mayor seguridad, puedes cifrar tu clave con una contraseña. Esta clave comienza con **ncryptsec1** y no se puede usar sin tu contraseña. 
+    <string name="account_backup_tips3_md" tools:ignore="Typos">Para mayor seguridad, puedes cifrar tu clave con una contraseña. Esta clave comienza con **ncryptsec1** y no se puede usar sin tu contraseña.
 
 Si pierdes tu contraseña, no podrás recuperar tu clave.</string>
     <string name="ncryptsec_password">contraseña para abrir la llave</string>
@@ -66,19 +66,19 @@ Si pierdes tu contraseña, no podrás recuperar tu clave.</string>
     <string name="why_not_explore_your_favorite_nostr_app_a_bit">¿Por qué no explorar un poco tu app favorita de nostr?</string>
     <string name="more">%1$s más…</string>
     <string name="would_like_your_permission_to_read_your_public_key_and_sign_events_on_your_behalf"> desea tu permiso para leer tu clave pública y firmar eventos en tu nombre</string>
-    <string name="connect_through_your_orbot_setup_markdown">## Conectarse a través de Tor con Orbot 
+    <string name="connect_through_your_orbot_setup_markdown">## Conectarse a través de Tor con Orbot
 
-1. Instala [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) 
-2. Inicia Orbot 
-3. En Orbot, comprueba el puerto Socks. El valor predeterminado es 9050 
-4. Si es necesario, cambia el puerto en Orbot 
-5. Configura el puerto Socks en esta pantalla 
+1. Instala [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
+2. Inicia Orbot
+3. En Orbot, comprueba el puerto Socks. El valor predeterminado es 9050
+4. Si es necesario, cambia el puerto en Orbot
+5. Configura el puerto Socks en esta pantalla
 6. Pulsa el botón Activar para usar Orbot como proxy</string>
-    <string name="connect_through_your_orbot_setup_markdown2">1. Instala [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) 
-2. Inicia Orbot 
-3. En Orbot, comprueba el puerto Socks. El valor predeterminado es 9050 
-4. Si es necesario, cambia el puerto en Orbot 
-5. Configura el puerto Socks en esta pantalla 
+    <string name="connect_through_your_orbot_setup_markdown2">1. Instala [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
+2. Inicia Orbot
+3. En Orbot, comprueba el puerto Socks. El valor predeterminado es 9050
+4. Si es necesario, cambia el puerto en Orbot
+5. Configura el puerto Socks en esta pantalla
 6. Pulsa el botón Activar para usar Orbot como proxy</string>
     <string name="orbot_socks_port">Puerto Orbot Socks</string>
     <string name="invalid_port_number">Número de puerto no válido</string>
@@ -337,7 +337,7 @@ Si pierdes tu contraseña, no podrás recuperar tu clave.</string>
     <string name="psbt_decode_error">No se pudo decodificar el PSBT: %1$s</string>
     <string name="signing_as">Firmando como</string>
     <string name="content">contenido</string>
-    <string name="amber_is_running_in_background">Amber se está ejecutando en segundo plano</string>
+    <string name="amber_is_running_in_background">Sardonix se está ejecutando en segundo plano</string>
     <string name="bunker_notifications">Notificaciones de Bunker</string>
     <string name="error_notifications">Notificaciones de error</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Notificaciones para aprobar o rechazar solicitudes de Bunker.</string>
@@ -355,7 +355,7 @@ Si pierdes tu contraseña, no podrás recuperar tu clave.</string>
     <string name="privacy_mode">Modo de privacidad</string>
     <string name="privacy_mode_description">Desactiva el registro de logs y las estadísticas de actividad. Los logs y el historial de actividad existentes se eliminan al activarse.</string>
     <string name="load_app_icons">Cargar iconos de las apps</string>
-    <string name="load_app_icons_description">Descarga de internet los iconos de las apps conectadas. Si está desactivado, Amber muestra en su lugar la primera letra del nombre de la app y no descarga ningún icono.</string>
+    <string name="load_app_icons_description">Descarga de internet los iconos de las apps conectadas. Si está desactivado, Sardonix muestra en su lugar la primera letra del nombre de la app y no descarga ningún icono.</string>
     <string name="log_retention">Conservar registros durante</string>
     <string name="log_retention_description">Los registros de relés y solicitudes más antiguos se eliminan</string>
     <string name="history_retention">Conservar actividad durante</string>
@@ -517,16 +517,16 @@ Si pierdes tu contraseña, no podrás recuperar tu clave.</string>
     <string name="nsecbunker_description">Esta opción permite añadir un nsecbunker manualmente y usarlo con cualquier aplicación compatible con Nostr Connect (NIP-46)</string>
     <string name="nostr_connect_qr_description">Si tu aplicación te ofrece un código QR de Nostr Connect, puedes escanearlo desde aquí. Normalmente este modo de inicio de sesión es ofrecido por aplicaciones web.</string>
     <string name="nostr_connect_description">Si tu aplicación te ofrece una URL de Nostr Connect, puedes pegarla aquí. Normalmente este modo de inicio de sesión es ofrecido por aplicaciones web.</string>
-    <string name="new_app_description">Normalmente las aplicaciones Nostr tienen una opción «Iniciar sesión con Amber» que permite usar Amber como firmante externo; cuando pulsas ese botón se abre Amber y se te pide que apruebes algunos permisos.
+    <string name="new_app_description">Normalmente las aplicaciones Nostr tienen una opción «Iniciar sesión con Sardonix» que permite usar Sardonix como firmante externo; cuando pulsas ese botón se abre Sardonix y se te pide que apruebes algunos permisos.
 
-Pero tienes otras opciones para usar Amber:</string>
+Pero tienes otras opciones para usar Sardonix:</string>
     <string name="add_a_new_application">Añadir una nueva aplicación</string>
     <string name="shortcut_add_application">Añadir app</string>
     <string name="account_backup">Copia de seguridad de la cuenta</string>
     <string name="export_all_accounts_title">Exportar todas las cuentas</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## AVISO DE SEGURIDAD IMPORTANTE
 
-Estás a punto de exportar **TODAS** tus cuentas de Amber. Este archivo contendrá tus claves privadas.
+Estás a punto de exportar **TODAS** tus cuentas de Sardonix. Este archivo contendrá tus claves privadas.
 
 - **Protege con contraseña** tu archivo de exportación con una contraseña segura
 - **Guárdalo de forma segura** — trátalo como tu billetera
@@ -604,7 +604,7 @@ Estás a punto de exportar **TODAS** tus cuentas de Amber. Este archivo contendr
     <string name="confirm_pin">Confirmar PIN</string>
     <string name="enter_pin">Introducir PIN</string>
     <string name="permission_needed">Permiso necesario</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Se necesitan notificaciones para usar Amber como nsec bunker.</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Se necesitan notificaciones para usar Sardonix como nsec bunker.</string>
     <string name="allow">Permitir</string>
     <string name="deny">Denegar</string>
     <string name="ask">Preguntar</string>
@@ -635,14 +635,14 @@ Estás a punto de exportar **TODAS** tus cuentas de Amber. Este archivo contendr
     <string name="nickname">Tu apodo</string>
     <string name="continue_button">Continuar</string>
     <string name="permissions_and_connection">Permisos y conexión</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Configura Amber con tu clave privada de Nostr. Puedes introducir diferentes versiones: Nsec, Ncryptsec o Hex.
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Configura Sardonix con tu clave privada de Nostr. Puedes introducir diferentes versiones: Nsec, Ncryptsec o Hex.
 También puedes escanearla desde un código QR.</string>
     <string name="check_the_code">Verificar el código</string>
     <string name="edit_profile">Editar perfil</string>
     <string name="your_nostr_account_explainer">Esta es tu clave pública, una especie de nombre de usuario que puedes compartir con cualquiera para que te encuentre en Nostr:</string>
     <string name="congratulations_your_new_account_is_ready">¡Felicidades, tu nueva cuenta está lista!
 </string>
-    <string name="your_account_is_ready_to_use">Ahora puedes empezar a usar aplicaciones compatibles con Amber; cuando sea necesario, Amber se abrirá y te pedirá que confirmes los permisos.
+    <string name="your_account_is_ready_to_use">Ahora puedes empezar a usar aplicaciones compatibles con Sardonix; cuando sea necesario, Sardonix se abrirá y te pedirá que confirmes los permisos.
 En esta vista encontrarás todas las aplicaciones que tienen permisos activos.
 
 Descubre todas las aplicaciones Nostr para Android en</string>
@@ -700,9 +700,9 @@ Descubre todas las aplicaciones Nostr para Android en</string>
     <string name="service_settings">Configuración del servicio</string>
     <string name="stop_service">Detener servicio</string>
     <string name="start_service_on_boot">Iniciar servicio al arrancar</string>
-    <string name="start_service_on_boot_description">Cuando está activado, Amber iniciará su servicio en segundo plano automáticamente tras el arranque del dispositivo o tras una actualización de la app, para que el inicio de sesión remoto y las solicitudes NIP-46 sigan funcionando.</string>
+    <string name="start_service_on_boot_description">Cuando está activado, Sardonix iniciará su servicio en segundo plano automáticamente tras el arranque del dispositivo o tras una actualización de la app, para que el inicio de sesión remoto y las solicitudes NIP-46 sigan funcionando.</string>
     <string name="profile_fetch_interval">Intervalo de obtención de perfil</string>
-    <string name="profile_fetch_interval_description">Con qué frecuencia Amber consulta los relés en busca de metadatos de perfil actualizados (nombre e imagen)</string>
+    <string name="profile_fetch_interval_description">Con qué frecuencia Sardonix consulta los relés en busca de metadatos de perfil actualizados (nombre e imagen)</string>
     <string name="refresh_all_profiles">Actualizar todos los perfiles</string>
     <string name="refresh_all_profiles_description">Obtener ahora de los relés el nombre y la imagen de todas las cuentas</string>
     <string name="refreshing_profiles">Actualizando perfiles…</string>
@@ -759,7 +759,7 @@ Descubre todas las aplicaciones Nostr para Android en</string>
     <string name="replace_app_message">¿Deseas reemplazar la conexión existente '%1$s'? Si reemplazas la conexión existente, la aplicación antigua dejará de funcionar.</string>
     <string name="replace_connection">Reemplazar conexión</string>
     <string name="create_a_new_connection">Crear una nueva conexión</string>
-    <string name="network_permission_message">Error al conectarse al relay/proxy. Comprueba si has activado el permiso de red para Amber</string>
+    <string name="network_permission_message">Error al conectarse al relay/proxy. Comprueba si has activado el permiso de red para Sardonix</string>
     <string name="reconnect">Reconectar</string>
     <string name="of_connected_relays">%1$d de %2$d relays conectados</string>
     <string name="relay_stat_sent">Enviados: %1$d</string>
@@ -773,9 +773,9 @@ Descubre todas las aplicaciones Nostr para Android en</string>
     <string name="enable_kill_switch">Activar kill switch</string>
     <string name="disable_kill_switch">Desactivar kill switch</string>
     <string name="kill_switch_message">Kill Switch activado, el inicio de sesión remoto y la obtención del perfil no funcionarán</string>
-    <string name="kill_switch_settings_subtitle">Desconecta Amber de todos los relays. El inicio de sesión remoto y la obtención del perfil no funcionarán</string>
+    <string name="kill_switch_settings_subtitle">Desconecta Sardonix de todos los relays. El inicio de sesión remoto y la obtención del perfil no funcionarán</string>
     <string name="kill_switch_connect_title">¿Desactivar kill switch?</string>
-    <string name="kill_switch_connect_message">El kill switch está activado y Amber está desconectado de todos los relays. Para responder a esta solicitud de conexión se necesita acceso a la red. ¿Quieres desactivar el kill switch?</string>
+    <string name="kill_switch_connect_message">El kill switch está activado y Sardonix está desconectado de todos los relays. Para responder a esta solicitud de conexión se necesita acceso a la red. ¿Quieres desactivar el kill switch?</string>
     <string name="kill_switch_tile_label">Kill switch</string>
     <string name="kill_switch_tile_on">Activado</string>
     <string name="kill_switch_tile_off">Desactivado</string>
@@ -785,12 +785,12 @@ Descubre todas las aplicaciones Nostr para Android en</string>
     <string name="one_week">Una semana</string>
     <string name="delete_after">Eliminar después de</string>
     <string name="crashreport_found">Informe de error encontrado</string>
-    <string name="crash_report_send_prompt">¿Desea enviar el informe de fallo reciente a Amber por mensaje directo cifrado? Envíelo desde su cuenta para que el desarrollador vea su clave pública y pueda responder, o envíelo de forma anónima con una clave desechable.</string>
-    <string name="copy_crash_report_to_clipboard">¿Deseas copiar el informe de error al portapapeles y abrir un cliente para enviarlo a Amber?</string>
+    <string name="crash_report_send_prompt">¿Desea enviar el informe de fallo reciente a Amber (upstream maintainer) por mensaje directo cifrado? Envíelo desde su cuenta para que el desarrollador vea su clave pública y pueda responder, o envíelo de forma anónima con una clave desechable.</string>
+    <string name="copy_crash_report_to_clipboard">¿Deseas copiar el informe de error al portapapeles y abrir un cliente para enviarlo a Amber (upstream maintainer)?</string>
     <string name="crashreport_found_send">Enviarlo</string>
     <string name="crash_report_send_anonymously">Enviar de forma anónima</string>
     <string name="invalid_intent_title">Solicitud no válida</string>
-    <string name="invalid_intent_body">Amber recibió una solicitud nostrsigner con formato incorrecto y no puede procesarla. Contacta al desarrollador del cliente para informar sobre este problema.</string>
+    <string name="invalid_intent_body">Sardonix recibió una solicitud nostrsigner con formato incorrecto y no puede procesarla. Contacta al desarrollador del cliente para informar sobre este problema.</string>
     <string name="invalid_intent_close_app">Cerrar aplicación</string>
     <string name="event_kind_14">Mensaje directo</string>
     <string name="wants_to_encrypt_with"> quiere cifrar %1$s con %2$s</string>
@@ -840,13 +840,13 @@ Descubre todas las aplicaciones Nostr para Android en</string>
     <string name="relays_used">Relays utilizados</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">No salgas de la aplicación hasta que se genere la clave</string>
     <string name="status_detail">Detalle del estado</string>
-    <string name="amber_is_a_free_and_open_source_project">Amber es un proyecto libre y de código abierto
+    <string name="amber_is_a_free_and_open_source_project">Sardonix es un proyecto libre y de código abierto
 </string>
     <string name="report_missing_event_kind_translation">Reportar traducción de tipo de evento faltante</string>
     <string name="translation_report_title">Informe de traducción faltante</string>
     <string name="translation_report_send">Enviarlo</string>
-    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">¿Deseas enviar este informe de traducción faltante a Amber en un DM? Puedes editar el mensaje antes de enviarlo.</string>
-    <string name="copy_translation_report_to_clipboard">¿Deseas copiar este informe de traducción faltante al portapapeles y abrir un cliente para enviarlo a Amber? Puedes editar el mensaje antes de enviarlo.</string>
+    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">¿Deseas enviar este informe de traducción faltante a Amber (upstream maintainer) en un DM? Puedes editar el mensaje antes de enviarlo.</string>
+    <string name="copy_translation_report_to_clipboard">¿Deseas copiar este informe de traducción faltante al portapapeles y abrir un cliente para enviarlo a Amber (upstream maintainer)? Puedes editar el mensaje antes de enviarlo.</string>
     <string name="account_picture">Foto de cuenta</string>
     <string name="encrypt_and_copy_to_clipboard">Cifrar y copiar al portapapeles</string>
     <string name="encrypt_and_show_qr_code">Cifrar y mostrar código QR</string>
@@ -892,7 +892,7 @@ Este es un error de firmware conocido en algunos dispositivos donde el sistema n
 Qué puedes hacer:
 • Si tienes tu nsec (clave privada) como copia de seguridad, cierra sesión en la cuenta afectada y vuelve a iniciarla — esto creará una nueva clave funcional.
 • Busca una actualización de firmware del fabricante de tu dispositivo, que podría solucionar esto.
-• No desinstales Amber; mantener la aplicación instalada conserva la posibilidad de recuperación si se publica una actualización de firmware.</string>
+• No desinstales Sardonix; mantener la aplicación instalada conserva la posibilidad de recuperación si se publica una actualización de firmware.</string>
     <string name="event_kind_31124">Estado actual de mascota</string>
     <string name="event_kind_31125">Perfil de propietario</string>
     <string name="event_kind_14921">Registros de mascota</string>
@@ -922,7 +922,7 @@ Qué puedes hacer:
     <string name="event_kind_4455">Transferencia de clave</string>
     <string name="event_kind_4454">Anuncio de clave de cliente</string>
     <string name="applications_backup">Copia de seguridad de aplicaciones</string>
-    <string name="applications_backup_explainer">Cuando está activado, Amber publica una copia cifrada de tus aplicaciones conectadas y sus permisos en los relays una vez al día para que puedas restaurarlos en un nuevo dispositivo. Solo tú puedes descifrar la copia de seguridad.</string>
+    <string name="applications_backup_explainer">Cuando está activado, Sardonix publica una copia cifrada de tus aplicaciones conectadas y sus permisos en los relays una vez al día para que puedas restaurarlos en un nuevo dispositivo. Solo tú puedes descifrar la copia de seguridad.</string>
     <string name="backup_now">Hacer copia de seguridad ahora</string>
     <string name="restore_from_relays">Restaurar desde relays</string>
     <string name="restore_confirm_title">¿Restaurar aplicaciones?</string>
@@ -958,8 +958,8 @@ Qué puedes hacer:
     <string name="give_us_feedback_subtitle">Informar de un error o solicitar una función</string>
     <string name="update_settings_subtitle">Buscar nuevas versiones</string>
     <string name="require_unlocked_device">Requerir dispositivo desbloqueado para acceder a la clave</string>
-    <string name="require_unlocked_device_description">Cuando está habilitado, la clave de Keystore utilizada para descifrar las claves de su cuenta almacenadas no se puede usar mientras el dispositivo está bloqueado. Esto evita que cualquier código que se ejecute en el proceso de Amber descifre sus claves mientras la pantalla está bloqueada. Nota: esto deshabilita la firma NIP-46 en segundo plano mientras el dispositivo está bloqueado. Cambiar esto requiere volver a cifrar todas las claves almacenadas.</string>
-    <string name="require_unlocked_device_legacy_note">En Android 8, el Keystore no puede aplicar esto por sí mismo. Amber sigue negándose a usar sus claves mientras el dispositivo está bloqueado, pero la protección es solo por software.</string>
+    <string name="require_unlocked_device_description">Cuando está habilitado, la clave de Keystore utilizada para descifrar las claves de su cuenta almacenadas no se puede usar mientras el dispositivo está bloqueado. Esto evita que cualquier código que se ejecute en el proceso de Sardonix descifre sus claves mientras la pantalla está bloqueada. Nota: esto deshabilita la firma NIP-46 en segundo plano mientras el dispositivo está bloqueado. Cambiar esto requiere volver a cifrar todas las claves almacenadas.</string>
+    <string name="require_unlocked_device_legacy_note">En Android 8, el Keystore no puede aplicar esto por sí mismo. Sardonix sigue negándose a usar sus claves mientras el dispositivo está bloqueado, pero la protección es solo por software.</string>
     <string name="require_unlocked_device_updating">Recifrando todas las claves almacenadas…</string>
     <string name="require_unlocked_device_do_not_close">No cierres la aplicación ni bloquees la pantalla hasta que esto termine.</string>
     <string name="insecure_relay_warning">Un relay inseguro (texto plano, ws://) a través de la Internet pública expone los metadatos y el texto cifrado de NIP-46 a los observadores de la red. Prefiera wss://, o use ws:// solo para relays .onion / de red local.</string>
@@ -993,7 +993,7 @@ Qué puedes hacer:
     <string name="theme_dark">Oscuro</string>
     <string name="theme_amoled">Negro AMOLED</string>
     <string name="camera_permission_required">Se requiere permiso de cámara</string>
-    <string name="camera_permission_required_message">Amber necesita el permiso de cámara para escanear códigos QR. Permítelo en los ajustes de la aplicación.</string>
+    <string name="camera_permission_required_message">Sardonix necesita el permiso de cámara para escanear códigos QR. Permítelo en los ajustes de la aplicación.</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">Json crudo</string>
     <string name="data_copied_to_the_clipboard">Datos copiados al portapapeles</string>
@@ -1207,7 +1207,7 @@ Qué puedes hacer:
     <string name="d_socket_name_unverified">Esta herramienta eligió su nombre por sí misma y Amber no puede verificarlo. Apruébela solo si acaba de iniciarla.</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">Tus cuentas están en la app anterior</string>
-    <string name="offline_previous_install_body">Amber Offline ahora es una app aparte, por eso arranca vacía. Tus cuentas siguen en la app de Amber que tenías instalada antes: ábrela, exporta allí una copia de seguridad y usa «Recuperar desde copia de seguridad» aquí. Después puedes desinstalar la app antigua.</string>
+    <string name="offline_previous_install_body">Sardonix Offline ahora es una app aparte, por eso arranca vacía. Tus cuentas siguen en la app de Sardonix que tenías instalada antes: ábrela, exporta allí una copia de seguridad y usa «Recuperar desde copia de seguridad» aquí. Después puedes desinstalar la app antigua.</string>
     <string name="offline_previous_install_open">Abrir la app anterior</string>
     <string name="response_too_large_for_intent">La respuesta es demasiado grande para enviarla de vuelta a la app. La app debe admitir cargas grandes de NIP-55.</string>
     <string name="response_too_large_for_clipboard">El resultado es demasiado grande para copiarlo al portapapeles.</string>
@@ -1231,7 +1231,7 @@ Qué puedes hacer:
     <string name="d_change_passphrase_disables_hello">Cambiar tu frase de contraseña desactiva el desbloqueo con Windows Hello hasta que lo vuelvas a activar.</string>
     <string name="bunker_proxy_login_button">Iniciar sesión como proxy de bunker</string>
     <string name="bunker_proxy_title">Proxy de bunker</string>
-    <string name="bunker_proxy_description">Amber reenviará cada solicitud de firma a un bunker NIP-46 remoto. No se mostrarán avisos de aprobación: el bunker remoto es la única autoridad.</string>
+    <string name="bunker_proxy_description">Sardonix reenviará cada solicitud de firma a un bunker NIP-46 remoto. No se mostrarán avisos de aprobación: el bunker remoto es la única autoridad.</string>
     <string name="bunker_proxy_offline_unsupported">El inicio de sesión como proxy de bunker requiere acceso a la red y no está disponible en la versión sin conexión.</string>
     <string name="bunker_proxy_tab_paste_uri">Pegar URI de bunker</string>
     <string name="bunker_proxy_tab_generate">Generar URI</string>
@@ -1241,7 +1241,7 @@ Qué puedes hacer:
     <string name="bunker_proxy_connect_failed">Error al conectar con el bunker</string>
     <string name="bunker_proxy_no_pubkey">El bunker no devolvió ninguna clave pública</string>
     <string name="bunker_proxy_connecting">Conectando con el bunker…</string>
-    <string name="bunker_proxy_generate_explanation">Abre esta URI en tu bunker para autorizar a Amber a actuar como proxy. Cuando apruebes en el bunker, vuelve aquí y pulsa «Esperar conexión».</string>
+    <string name="bunker_proxy_generate_explanation">Abre esta URI en tu bunker para autorizar a Sardonix a actuar como proxy. Cuando apruebes en el bunker, vuelve aquí y pulsa «Esperar conexión».</string>
     <string name="bunker_proxy_wait_for_connect">Esperar conexión</string>
     <string name="app_icon">Icono de la aplicación</string>
     <string name="app_icon_style">Estilo</string>
@@ -1265,8 +1265,8 @@ Qué puedes hacer:
     <string name="active_relay_bunker_proxy">Proxy de bunker · %1$s</string>
     <string name="auto_sign_notifications">Notificaciones de firma automática</string>
     <string name="auto_sign_notifications_subtitle">Notificar cuando las aplicaciones firmen solicitudes automáticamente</string>
-    <string name="auto_sign_notifications_description">Muestra una notificación cada vez que Amber firma automáticamente una solicitud usando un permiso recordado. Útil para detectar conexiones no deseadas.</string>
-    <string name="auto_sign_notifications_channel_description">Notificaciones mostradas cuando Amber firma solicitudes automáticamente</string>
+    <string name="auto_sign_notifications_description">Muestra una notificación cada vez que Sardonix firma automáticamente una solicitud usando un permiso recordado. Útil para detectar conexiones no deseadas.</string>
+    <string name="auto_sign_notifications_channel_description">Notificaciones mostradas cuando Sardonix firma solicitudes automáticamente</string>
     <string name="auto_sign_filter_mode">Filtro de tipos de evento</string>
     <string name="auto_sign_mode_all_except_muted">Todos excepto silenciados</string>
     <string name="auto_sign_mode_only_selected">Solo seleccionados</string>
@@ -1293,9 +1293,9 @@ Qué puedes hacer:
     <string name="auto_signed_request_count">Firmado automáticamente: %1$s (%2$dx)</string>
     <string name="auto_signed_summary">%1$d solicitudes firmadas automáticamente</string>
     <string name="local_network_permission_title">¿Permitir acceso a la red local?</string>
-    <string name="local_network_permission_message">%1$s está en tu red local. Android bloquea la conexión hasta que permitas a Amber acceder a los dispositivos de tu red local.</string>
+    <string name="local_network_permission_message">%1$s está en tu red local. Android bloquea la conexión hasta que permitas a Sardonix acceder a los dispositivos de tu red local.</string>
     <string name="local_network_permission_required">Se requiere acceso a la red local</string>
-    <string name="local_network_permission_required_message">Amber necesita acceso a la red local para conectarse a %1$s. Permítelo en los ajustes de la aplicación, en Permisos.</string>
+    <string name="local_network_permission_required_message">Sardonix necesita acceso a la red local para conectarse a %1$s. Permítelo en los ajustes de la aplicación, en Permisos.</string>
     <string name="restore_from_backup">Restaurar desde copia de seguridad</string>
     <string name="export_encrypted_backup">Exportar copia de seguridad cifrada</string>
     <string name="backup_and_migration">Copia de seguridad y migración</string>
@@ -1310,8 +1310,8 @@ Qué puedes hacer:
     <string name="backup_select_none">No seleccionar nada</string>
     <string name="backup_accounts_found">Se encontraron %1$d cuenta(s) cifrada(s) en %2$s</string>
     <string name="backup_error_empty">El archivo de copia de seguridad seleccionado está vacío.</string>
-    <string name="backup_error_too_large">El archivo seleccionado es demasiado grande para ser una copia de seguridad de Amber.</string>
-    <string name="backup_error_invalid_format">El archivo seleccionado no es una copia de seguridad cifrada válida de Amber (.jsonl o .ncryptsec).</string>
+    <string name="backup_error_too_large">El archivo seleccionado es demasiado grande para ser una copia de seguridad de Sardonix.</string>
+    <string name="backup_error_invalid_format">El archivo seleccionado no es una copia de seguridad cifrada válida de Sardonix (.jsonl o .ncryptsec).</string>
     <string name="backup_error_unsupported_version">Versión de copia de seguridad no compatible: %1$s.</string>
     <string name="backup_error_wrong_password">No se pudo descifrar la copia de seguridad. Comprueba tu contraseña e inténtalo de nuevo.</string>
     <string name="backup_error_read_failed">No se pudo leer el archivo seleccionado: %1$s</string>

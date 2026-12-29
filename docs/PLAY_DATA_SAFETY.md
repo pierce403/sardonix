@@ -1,0 +1,18 @@
+# Play Data safety working answers
+
+Scope: the `playRelease` AAB for `com.pierce403.sardonix`. These are proposed answers for owner review in Play Console, based on source inspection on December 29, 2026. Google requires the owner to confirm the behavior of bundled libraries and the final signed artifact. The [privacy policy](PRIVACY.md) is the matching public disclosure.
+
+| Play question or data type | Proposed answer and basis |
+| --- | --- |
+| Does the app collect or share user data? | **Yes.** Google counts data transmitted off-device to third parties, even without a Sardonix account or server. Online NIP-46 connections and optional backups and reports contact relays or recipients. |
+| Personal identifiers | **Collected/shared for app functionality:** a Nostr public key is sent to relays and authorized clients in signing flows. Public Nostr events may be retained by independent relays. No email address or real name is required by Sardonix. A user may put those in Nostr profile content. |
+| Messages and other user content | **Collected/shared for app functionality, according to user choices:** NIP-46 encrypted requests and replies and optional encrypted application backup data transit relays. Signed content is returned to the requesting client, which may publish it. Optional reports and feedback include text the user reviews before sending. |
+| App info and performance / crash logs | **Optional collection/sharing for diagnostics:** only when the user elects to send a crash report. The report goes to the upstream Amber maintainer, not a Sardonix server. Review its payload before selecting exact Console subtypes. |
+| Financial information | **Review before answering.** Sardonix supports PSBT signing. Determine whether the actual PSBT data that reaches clients or relay transports meets a Play financial-data category. Also complete the separate Financial features declaration; the app may fall under cryptocurrency software wallet rules even if no payment account is held. It does not itself hold a payment account or process payment. |
+| Device or other IDs | **Review before answering.** There is no advertising SDK in the source build. Network peers see connection metadata such as IP address; confirm whether any bundled library transmits an identifier fitting the Console category. |
+| Data encrypted in transit | NIP-46 payloads and encrypted backups are encrypted, but public Nostr events and connections to a user-configured `ws://` relay need separate consideration. Answer the Console question against all allowed transports, rather than assuming every data type is protected end to end. |
+| Data deletion | Users can remove local accounts and clear local logs in the app or uninstall it. Sardonix cannot delete events or ciphertext retained by third-party relays or clients. Do not promise universal remote deletion. |
+| Data optionality | Account creation and local NIP-55 signing can work without online relay transmission; remote NIP-46, profile fetching, backups and reports have feature-specific choices. Check the Console's per-data-type optionality definition for the final answers. |
+| Security practices | Android Keystore based encryption protects stored account keys; Android backup is disabled. Optional Tor changes the visible network address. Do not claim an independent security review or certification. |
+
+The Play form is not generated from this file. Review the merged manifest, the release AAB and dependencies, then enter and save the final answers in Play Console. If the upstream report recipient remains, explain it in the form wherever the report data type is disclosed. If that recipient changes, update both UI and policy before upload.

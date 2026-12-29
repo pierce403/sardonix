@@ -44,7 +44,7 @@ internal suspend fun Nip46RequestServices.replyDeviceLockedWithConnectionKeyOnly
         sendResponse(
             acc = acc,
             request = request,
-            response = BunkerResponse(bunkerRequest.id, "", "Amber is locked. Unlock your device and try again."),
+            response = BunkerResponse(bunkerRequest.id, "", "Sardonix is locked. Unlock your device and try again."),
             relays = listOf(relay),
             attempts = BUNKER_REPLY_ATTEMPTS,
         )

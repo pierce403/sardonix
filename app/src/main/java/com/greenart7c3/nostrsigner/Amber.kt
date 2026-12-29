@@ -293,7 +293,7 @@ class Amber :
     }
 
     val zapstoreUpdater: ZapstoreUpdater? by lazy {
-        if (!BuildFlavorChecker.isOfflineFlavor() && !BuildFlavorChecker.isFdroidBuild()) {
+        if (!BuildFlavorChecker.isOfflineFlavor() && !BuildFlavorChecker.isFdroidBuild() && !BuildFlavorChecker.isPlayFlavor()) {
             ZapstoreUpdater(relayClient.client, applicationIOScope, relayClient = relayClient, appContext = this)
         } else {
             null
@@ -347,7 +347,7 @@ class Amber :
         LocalPreferences.presetProxyFromPrefs(this)
         settings = LocalPreferences.loadSettingsAtStartup(this)
         isSettingsLoaded = true
-        HttpClientManager.setDefaultUserAgent("Amber/${BuildConfig.VERSION_NAME}")
+        HttpClientManager.setDefaultUserAgent("Sardonix/${BuildConfig.VERSION_NAME}")
         settings.language?.let { AppLanguage.apply(it) }
         ProcessLifecycleOwner.get().lifecycle.addObserver(processLifecycleObserver)
         if (!BuildFlavorChecker.isOfflineFlavor()) {

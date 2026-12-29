@@ -115,6 +115,8 @@ import com.greenart7c3.nostrsigner.commonsui.offline_previous_install_title
 import com.greenart7c3.nostrsigner.commonsui.password_is_required
 import com.greenart7c3.nostrsigner.commonsui.permissions_and_connection
 import com.greenart7c3.nostrsigner.commonsui.please_add_a_nickname_later_you_will_able_to_personalise_your_full_profile_bio_pic_etc_using_your_preferred_nostr_client
+import com.greenart7c3.nostrsigner.commonsui.privacy_policy
+import com.greenart7c3.nostrsigner.commonsui.privacy_policy_uri
 import com.greenart7c3.nostrsigner.commonsui.recover_from_backup
 import com.greenart7c3.nostrsigner.commonsui.setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code
 import com.greenart7c3.nostrsigner.commonsui.you_will_find_it_in_your_account_section_so_you_don_t_need_to_copy_it_right_now
@@ -219,6 +221,8 @@ private fun SourceCodeFooter() {
     val message = stringResource(Res.string.amber_is_a_free_and_open_source_project)
     val githubUri = stringResource(Res.string.amber_github_uri)
     val checkTheCodeMessage = stringResource(Res.string.check_the_code)
+    val privacyPolicy = stringResource(Res.string.privacy_policy)
+    val privacyPolicyUri = stringResource(Res.string.privacy_policy_uri)
     Text(
         modifier = Modifier.padding(bottom = 20.dp),
         color = Color(0xFF8C8C8C),
@@ -228,12 +232,18 @@ private fun SourceCodeFooter() {
                 withLink(LinkAnnotation.Url(githubUri, styles = TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline)))) {
                     append(checkTheCodeMessage)
                 }
+                append("\n")
+                withLink(LinkAnnotation.Url(privacyPolicyUri, styles = TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline)))) {
+                    append(privacyPolicy)
+                }
             }
         },
     )
 }
 
 private val OFFLINE_APP_PACKAGES = listOf(
+    "com.pierce403.sardonix",
+    "com.pierce403.sardonix.offline",
     "com.greenart7c3.nostrsigner",
     "com.greenart7c3.nostrsigner.offline",
 )

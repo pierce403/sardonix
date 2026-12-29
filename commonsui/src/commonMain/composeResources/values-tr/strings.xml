@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="account_backup_tips_md" tools:ignore="Typos">## Anahtar Yedekleme ve Güvenlik İpuçları 
+    <string name="account_backup_tips_md" tools:ignore="Typos">## Anahtar Yedekleme ve Güvenlik İpuçları
 
-Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **nsec1** ile başlayan uzun ve rastgele bir dizidir. Gizli anahtarınıza erişimi olan herkes, kimliğinizi kullanarak içerik yayınlayabilir. 
+Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **nsec1** ile başlayan uzun ve rastgele bir dizidir. Gizli anahtarınıza erişimi olan herkes, kimliğinizi kullanarak içerik yayınlayabilir.
 
-- Gizli anahtarınızı güvenmediğiniz hiçbir web sitesine veya yazılıma **girmeyin**. 
-- Amber geliştiricileri sizden **asla** gizli anahtarınızı istemez. 
+- Gizli anahtarınızı güvenmediğiniz hiçbir web sitesine veya yazılıma **girmeyin**.
+- Sardonix geliştiricileri sizden **asla** gizli anahtarınızı istemez.
 - Hesap kurtarma için gizli anahtarınızın güvenli bir yedeğini **mutlaka** alın. Bir şifre yöneticisi kullanmanızı öneririz.</string>
     <string name="secret_key_copied_to_clipboard">Gizli anahtar (nsec) panoya kopyalandı</string>
     <string name="biometric_authentication_failed">Kimlik doğrulama başarısız</string>
@@ -39,7 +39,7 @@ Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **ns
     <string name="support_development">Geliştirmeyi destekle</string>
     <string name="source_code">Kaynak kodu</string>
     <string name="show_qr_code">QR Kodu Göster</string>
-    <string name="account_backup_tips3_md" tools:ignore="Typos">Ek güvenlik için anahtarınızı bir şifre ile şifreleyebilirsiniz. Bu anahtar **ncryptsec1** ile başlar ve şifreniz olmadan kullanılamaz. 
+    <string name="account_backup_tips3_md" tools:ignore="Typos">Ek güvenlik için anahtarınızı bir şifre ile şifreleyebilirsiniz. Bu anahtar **ncryptsec1** ile başlar ve şifreniz olmadan kullanılamaz.
 
 Şifrenizi kaybederseniz, anahtarınızı kurtaramazsınız.</string>
     <string name="ncryptsec_password">Anahtarı açmak için şifre</string>
@@ -66,19 +66,19 @@ Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **ns
     <string name="why_not_explore_your_favorite_nostr_app_a_bit">Neden favori Nostr uygulamanızı biraz keşfetmiyorsunuz?</string>
     <string name="more">%1$s tane daha…</string>
     <string name="would_like_your_permission_to_read_your_public_key_and_sign_events_on_your_behalf">Açık anahtarınızı okumak ve sizin adınıza olayları imzalamak için izninizi istiyor</string>
-    <string name="connect_through_your_orbot_setup_markdown">## Orbot aracılığıyla Tor'a bağlanın 
+    <string name="connect_through_your_orbot_setup_markdown">## Orbot aracılığıyla Tor'a bağlanın
 
-1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)'u yükleyin 
-2. Orbot'u başlatın 
-3. Orbot'ta Socks bağlantı noktasını (Socks port) kontrol edin. Varsayılan olarak 9050 kullanılır 
-4. Gerekirse Orbot'taki bağlantı noktasını değiştirin 
-5. Bu ekranda Socks bağlantı noktasını yapılandırın 
+1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)'u yükleyin
+2. Orbot'u başlatın
+3. Orbot'ta Socks bağlantı noktasını (Socks port) kontrol edin. Varsayılan olarak 9050 kullanılır
+4. Gerekirse Orbot'taki bağlantı noktasını değiştirin
+5. Bu ekranda Socks bağlantı noktasını yapılandırın
 6. Orbot'u proxy olarak kullanmak için Aktifleştir (Activate) düğmesine basın</string>
-    <string name="connect_through_your_orbot_setup_markdown2">1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)'u yükleyin 
-2. Orbot'u başlatın 
-3. Orbot'ta Socks bağlantı noktasını (Socks port) kontrol edin. Varsayılan olarak 9050 kullanılır 
-4. Gerekirse Orbot'taki bağlantı noktasını değiştirin 
-5. Bu ekranda Socks bağlantı noktasını yapılandırın 
+    <string name="connect_through_your_orbot_setup_markdown2">1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)'u yükleyin
+2. Orbot'u başlatın
+3. Orbot'ta Socks bağlantı noktasını (Socks port) kontrol edin. Varsayılan olarak 9050 kullanılır
+4. Gerekirse Orbot'taki bağlantı noktasını değiştirin
+5. Bu ekranda Socks bağlantı noktasını yapılandırın
 6. Orbot'u proxy olarak kullanmak için Aktifleştir (Activate) düğmesine basın</string>
     <string name="orbot_socks_port">Orbot Socks Portu</string>
     <string name="invalid_port_number">Geçersiz port numarası</string>
@@ -337,7 +337,7 @@ Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **ns
     <string name="psbt_decode_error">PSBT çözümlenemedi: %1$s</string>
     <string name="signing_as">Olarak imzalanıyor:</string>
     <string name="content">içerik</string>
-    <string name="amber_is_running_in_background">Amber arka planda çalışıyor</string>
+    <string name="amber_is_running_in_background">Sardonix arka planda çalışıyor</string>
     <string name="bunker_notifications">Bunker Bildirimleri</string>
     <string name="error_notifications">Hata Bildirimleri</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Bunker isteklerini onaylamak veya reddetmek için bildirimler.</string>
@@ -355,7 +355,7 @@ Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **ns
     <string name="privacy_mode">Gizlilik modu</string>
     <string name="privacy_mode_description">Günlük kaydını ve etkinlik istatistiklerini devre dışı bırakır. Açıldığında mevcut günlükler ve etkinlik geçmişi silinir.</string>
     <string name="load_app_icons">Uygulama simgelerini yükle</string>
-    <string name="load_app_icons_description">Bağlı uygulamaların simgelerini internetten indirir. Kapalıyken Amber bunun yerine uygulama adının ilk harfini gösterir ve hiçbir simge indirmez.</string>
+    <string name="load_app_icons_description">Bağlı uygulamaların simgelerini internetten indirir. Kapalıyken Sardonix bunun yerine uygulama adının ilk harfini gösterir ve hiçbir simge indirmez.</string>
     <string name="log_retention">Kayıtları sakla</string>
     <string name="log_retention_description">Bundan eski aktarıcı ve istek kayıtları silinir</string>
     <string name="history_retention">Etkinliği sakla</string>
@@ -517,16 +517,16 @@ Hesabınız gizli bir anahtarla güvence altına alınmıştır. Bu anahtar **ns
     <string name="nsecbunker_description">Bu seçenek, manuel olarak bir nsecbunker eklemenize ve Nostr Connect'i (NIP-46) destekleyen herhangi bir uygulamayla kullanmanıza olanak tanır</string>
     <string name="nostr_connect_qr_description">Uygulamanız size bir Nostr Connect QR Kodu sunuyorsa, buradan tarayabilirsiniz. Genellikle bu giriş modu web uygulamaları tarafından sunulur.</string>
     <string name="nostr_connect_description">Uygulamanız size bir Nostr Connect URL'si sunuyorsa, buraya yapıştırabilirsiniz. Genellikle bu giriş modu web uygulamaları tarafından sunulur.</string>
-    <string name="new_app_description">Genellikle Nostr uygulamalarında Amber'ı harici bir imzalayıcı olarak kullanmaya izin veren bir "Amber ile Giriş Yap" seçeneği bulunur; bu düğmeye bastığınızda Amber başlatılır ve bazı izinleri onaylamanız istenir.
+    <string name="new_app_description">Genellikle Nostr uygulamalarında Sardonix'ı harici bir imzalayıcı olarak kullanmaya izin veren bir "Sardonix ile Giriş Yap" seçeneği bulunur; bu düğmeye bastığınızda Sardonix başlatılır ve bazı izinleri onaylamanız istenir.
 
-Ancak Amber'ı kullanmak için başka seçenekleriniz de var:</string>
+Ancak Sardonix'ı kullanmak için başka seçenekleriniz de var:</string>
     <string name="add_a_new_application">Yeni bir uygulama ekle</string>
     <string name="shortcut_add_application">Uygulama ekle</string>
     <string name="account_backup">Hesap yedeği</string>
     <string name="export_all_accounts_title">Tüm Hesapları Dışa Aktar</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## ÖNEMLİ GÜVENLİK UYARISI
 
-**TÜM** Amber hesaplarınızı dışa aktarmak üzeresiniz. Bu dosya özel anahtarlarınızı içerecektir.
+**TÜM** Sardonix hesaplarınızı dışa aktarmak üzeresiniz. Bu dosya özel anahtarlarınızı içerecektir.
 
 - Dışa aktarma dosyanızı güçlü bir şifreyle **şifreleyerek koruyun**
 - **Güvenli bir şekilde saklayın** - buna cüzdanınız gibi davranın
@@ -604,7 +604,7 @@ Ancak Amber'ı kullanmak için başka seçenekleriniz de var:</string>
     <string name="confirm_pin">PIN'i Onayla</string>
     <string name="enter_pin">PIN girin</string>
     <string name="permission_needed">İzin Gerekli</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Amber'ı bir nsec bunker olarak kullanmak için bildirimler gereklidir.</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Sardonix'ı bir nsec bunker olarak kullanmak için bildirimler gereklidir.</string>
     <string name="allow">İzin ver</string>
     <string name="deny">Reddet</string>
     <string name="ask">Sor</string>
@@ -634,14 +634,14 @@ Ancak Amber'ı kullanmak için başka seçenekleriniz de var:</string>
     <string name="nickname">Takma adınız</string>
     <string name="continue_button">Devam</string>
     <string name="permissions_and_connection">İzinler ve bağlantı</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Amber'ı Nostr özel anahtarınızla kurun. Farklı sürümleri girebilirsiniz: Nsec, Ncryptsec veya Hex.
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Sardonix'ı Nostr özel anahtarınızla kurun. Farklı sürümleri girebilirsiniz: Nsec, Ncryptsec veya Hex.
 Ayrıca bir QR Kodundan da tarayabilirsiniz.</string>
     <string name="check_the_code">Kodu kontrol et</string>
     <string name="edit_profile">Profili düzenle</string>
     <string name="your_nostr_account_explainer">Bu sizin genel anahtarınızdır, sizi Nostr'da bulmaları için herkesle paylaşabileceğiniz bir tür kullanıcı adıdır:</string>
     <string name="congratulations_your_new_account_is_ready">Tebrikler, yeni hesabınız hazır!
 </string>
-    <string name="your_account_is_ready_to_use">Artık Amber'ı destekleyen uygulamaları kullanmaya başlayabilirsiniz, gerektiğinde Amber açılacak ve izinleri onaylamanızı isteyecektir.
+    <string name="your_account_is_ready_to_use">Artık Sardonix'ı destekleyen uygulamaları kullanmaya başlayabilirsiniz, gerektiğinde Sardonix açılacak ve izinleri onaylamanızı isteyecektir.
 Bu görünümde aktif izinlere sahip tüm uygulamaları bulacaksınız.
 
 Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
@@ -699,9 +699,9 @@ Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
     <string name="service_settings">Servis ayarları</string>
     <string name="stop_service">Servisi durdur</string>
     <string name="start_service_on_boot">Önyüklemede servisi başlat</string>
-    <string name="start_service_on_boot_description">Etkinleştirildiğinde Amber, cihaz başladıktan veya uygulama güncellendikten sonra arka plan servisini otomatik olarak başlatır; böylece uzak oturum açma ve NIP-46 istekleri çalışmaya devam eder.</string>
+    <string name="start_service_on_boot_description">Etkinleştirildiğinde Sardonix, cihaz başladıktan veya uygulama güncellendikten sonra arka plan servisini otomatik olarak başlatır; böylece uzak oturum açma ve NIP-46 istekleri çalışmaya devam eder.</string>
     <string name="profile_fetch_interval">Profil getirme aralığı</string>
-    <string name="profile_fetch_interval_description">Amber'ın güncellenmiş profil meta verilerini (ad ve resim) röleler üzerinden ne sıklıkla kontrol ettiği</string>
+    <string name="profile_fetch_interval_description">Sardonix'ın güncellenmiş profil meta verilerini (ad ve resim) röleler üzerinden ne sıklıkla kontrol ettiği</string>
     <string name="refresh_all_profiles">Tüm profilleri yenile</string>
     <string name="refresh_all_profiles_description">Tüm hesapların adını ve resmini şimdi rölelerden al</string>
     <string name="refreshing_profiles">Profiller yenileniyor…</string>
@@ -758,7 +758,7 @@ Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
     <string name="replace_app_message">Mevcut '%1$s' bağlantısını değiştirmek ister misiniz? Mevcut bağlantıyı değiştirirseniz eski uygulama çalışmayı durduracaktır.</string>
     <string name="replace_connection">Bağlantıyı değiştir</string>
     <string name="create_a_new_connection">Yeni bir bağlantı oluştur</string>
-    <string name="network_permission_message">Relay/proxy'ye bağlanılamadı. Amber için ağ iznini etkinleştirip etkinleştirmediğinizi kontrol edin</string>
+    <string name="network_permission_message">Relay/proxy'ye bağlanılamadı. Sardonix için ağ iznini etkinleştirip etkinleştirmediğinizi kontrol edin</string>
     <string name="reconnect">Yeniden Bağlan</string>
     <string name="of_connected_relays">%1$d / %2$d bağlı röle</string>
     <string name="relay_stat_sent">Gönderilen: %1$d</string>
@@ -772,9 +772,9 @@ Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
     <string name="enable_kill_switch">Acil anahtarını (Kill switch) etkinleştir</string>
     <string name="disable_kill_switch">Acil anahtarını (Kill switch) devre dışı bırak</string>
     <string name="kill_switch_message">Acil Anahtarı etkinleştirildiğinde, uzaktan giriş ve profil getirme işlemleri çalışmaz</string>
-    <string name="kill_switch_settings_subtitle">Amber'i tüm aktarıcılardan bağlantısını keser. Uzaktan giriş ve profil getirme çalışmaz</string>
+    <string name="kill_switch_settings_subtitle">Sardonix'i tüm aktarıcılardan bağlantısını keser. Uzaktan giriş ve profil getirme çalışmaz</string>
     <string name="kill_switch_connect_title">Acil anahtarı (kill switch) devre dışı bırakılsın mı?</string>
-    <string name="kill_switch_connect_message">Acil anahtarı etkin ve Amber tüm aktarıcılardan bağlantısı kesilmiş durumda. Bu bağlantı isteğini yanıtlamak için ağ erişimi gerekir. Acil anahtarını devre dışı bırakmak ister misiniz?</string>
+    <string name="kill_switch_connect_message">Acil anahtarı etkin ve Sardonix tüm aktarıcılardan bağlantısı kesilmiş durumda. Bu bağlantı isteğini yanıtlamak için ağ erişimi gerekir. Acil anahtarını devre dışı bırakmak ister misiniz?</string>
     <string name="kill_switch_tile_label">Acil anahtarı</string>
     <string name="kill_switch_tile_on">Açık</string>
     <string name="kill_switch_tile_off">Kapalı</string>
@@ -784,12 +784,12 @@ Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
     <string name="one_week">Bir hafta</string>
     <string name="delete_after">Şundan sonra sil:</string>
     <string name="crashreport_found">Çökme Raporu bulundu</string>
-    <string name="crash_report_send_prompt">Son çökme raporunu Amber'a şifreli DM ile göndermek ister misiniz? Geliştiricinin açık anahtarınızı görüp yanıt verebilmesi için hesabınızdan gönderin ya da tek kullanımlık bir anahtarla anonim olarak gönderin.</string>
-    <string name="copy_crash_report_to_clipboard">Çökme raporunu panonuza kopyalamak ve onu Amber'a göndermek için bir İstemci açmak ister misiniz?</string>
+    <string name="crash_report_send_prompt">Son çökme raporunu Amber (upstream maintainer)'a şifreli DM ile göndermek ister misiniz? Geliştiricinin açık anahtarınızı görüp yanıt verebilmesi için hesabınızdan gönderin ya da tek kullanımlık bir anahtarla anonim olarak gönderin.</string>
+    <string name="copy_crash_report_to_clipboard">Çökme raporunu panonuza kopyalamak ve onu Amber (upstream maintainer)'a göndermek için bir İstemci açmak ister misiniz?</string>
     <string name="crashreport_found_send">Gönder</string>
     <string name="crash_report_send_anonymously">Anonim olarak gönder</string>
     <string name="invalid_intent_title">Geçersiz istek</string>
-    <string name="invalid_intent_body">Amber, hatalı biçimlendirilmiş bir nostrsigner isteği aldı ve işleyemiyor. Lütfen bu sorunu bildirmek için istemci geliştiricisiyle iletişime geçin.</string>
+    <string name="invalid_intent_body">Sardonix, hatalı biçimlendirilmiş bir nostrsigner isteği aldı ve işleyemiyor. Lütfen bu sorunu bildirmek için istemci geliştiricisiyle iletişime geçin.</string>
     <string name="invalid_intent_close_app">Uygulamayı kapat</string>
     <string name="event_kind_14">Doğrudan Mesaj</string>
     <string name="wants_to_encrypt_with"> %1$s ögesini %2$s ile şifrelemek istiyor</string>
@@ -839,13 +839,13 @@ Android için tüm Nostr uygulamalarını şurada keşfedin:</string>
     <string name="relays_used">Kullanılan röleler</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">Anahtar oluşturulana kadar uygulamadan ayrılmayın</string>
     <string name="status_detail">Durum Detayı</string>
-    <string name="amber_is_a_free_and_open_source_project">Amber, ücretsiz ve açık kaynaklı bir projedir
+    <string name="amber_is_a_free_and_open_source_project">Sardonix, ücretsiz ve açık kaynaklı bir projedir
 </string>
     <string name="report_missing_event_kind_translation">Eksik olay türü çevirisini bildir</string>
     <string name="translation_report_title">Eksik çeviri raporu</string>
     <string name="translation_report_send">Gönder</string>
-    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">Bu eksik çeviri raporunu Amber'e DM olarak göndermek ister misiniz? Göndermeden önce mesajı düzenleyebilirsiniz.</string>
-    <string name="copy_translation_report_to_clipboard">Bu eksik çeviri raporunu panonuza kopyalayıp Amber'e göndermek için bir istemci açmak ister misiniz? Göndermeden önce mesajı düzenleyebilirsiniz.</string>
+    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">Bu eksik çeviri raporunu Amber (upstream maintainer)'e DM olarak göndermek ister misiniz? Göndermeden önce mesajı düzenleyebilirsiniz.</string>
+    <string name="copy_translation_report_to_clipboard">Bu eksik çeviri raporunu panonuza kopyalayıp Amber (upstream maintainer)'e göndermek için bir istemci açmak ister misiniz? Göndermeden önce mesajı düzenleyebilirsiniz.</string>
     <string name="account_picture">Hesap resmi</string>
     <string name="encrypt_and_copy_to_clipboard">Şifrele ve panoya kopyala</string>
     <string name="encrypt_and_show_qr_code">Şifrele ve QR Kodunu göster</string>
@@ -891,7 +891,7 @@ Bu, sistemin depolanmış şifreleme anahtarlarını yükseltememesi durumunda b
 Yapabilecekleriniz:
 • nsec (özel anahtar) yedeğiniz varsa etkilenen hesaptan çıkış yapıp tekrar giriş yapın — bu, çalışan yeni bir anahtar oluşturur.
 • Cihaz üreticinizden bir sistem donanım yazılımı güncellemesi olup olmadığını kontrol edin; bu sorunu çözebilir.
-• Amber'i kaldırmayın; uygulamayı yüklü tutmak, bir donanım yazılımı güncellemesi yayımlandığında kurtarma olasılığını korur.</string>
+• Sardonix'i kaldırmayın; uygulamayı yüklü tutmak, bir donanım yazılımı güncellemesi yayımlandığında kurtarma olasılığını korur.</string>
     <string name="event_kind_31124">Mevcut evcil hayvan durumu</string>
     <string name="event_kind_31125">Sahip Profili</string>
     <string name="event_kind_14921">Evcil hayvan kayıtları</string>
@@ -921,7 +921,7 @@ Yapabilecekleriniz:
     <string name="event_kind_4455">Anahtar transferi</string>
     <string name="event_kind_4454">İstemci anahtar duyurusu</string>
     <string name="applications_backup">Uygulama yedekleme</string>
-    <string name="applications_backup_explainer">Etkinleştirildiğinde Amber, bağlı uygulamalarınızın ve izinlerinin şifrelenmiş bir kopyasını günde bir kez relay'lere yayımlar; böylece bunları yeni bir cihazda geri yükleyebilirsiniz. Yedeği yalnızca siz çözebilirsiniz.</string>
+    <string name="applications_backup_explainer">Etkinleştirildiğinde Sardonix, bağlı uygulamalarınızın ve izinlerinin şifrelenmiş bir kopyasını günde bir kez relay'lere yayımlar; böylece bunları yeni bir cihazda geri yükleyebilirsiniz. Yedeği yalnızca siz çözebilirsiniz.</string>
     <string name="backup_now">Şimdi yedekle</string>
     <string name="restore_from_relays">Relay'lerden geri yükle</string>
     <string name="restore_confirm_title">Uygulamalar geri yüklensin mi?</string>
@@ -957,8 +957,8 @@ Yapabilecekleriniz:
     <string name="give_us_feedback_subtitle">Hata bildirin veya özellik isteyin</string>
     <string name="update_settings_subtitle">Yeni sürümleri kontrol edin</string>
     <string name="require_unlocked_device">Anahtar erişimi için kilit açılmış cihaz gerektir</string>
-    <string name="require_unlocked_device_description">Etkinleştirildiğinde, kayıtlı hesap anahtarlarınızı çözmek için kullanılan Keystore anahtarı cihaz kilitliyken kullanılamaz. Bu, ekran kilitliyken Amber'ın sürecinde çalışan herhangi bir kodun anahtarlarınızı çözmesini engeller. Not: Bu, cihaz kilitliyken arka planda NIP-46 imzalama işlemini devre dışı bırakır. Bunu değiştirmek, kayıtlı tüm anahtarların yeniden şifrelenmesini gerektirir.</string>
-    <string name="require_unlocked_device_legacy_note">Android 8'de Keystore bunu kendisi uygulayamaz. Amber, cihaz kilitliyken anahtarlarınızı kullanmayı yine de reddeder, ancak koruma yalnızca yazılım tabanlıdır.</string>
+    <string name="require_unlocked_device_description">Etkinleştirildiğinde, kayıtlı hesap anahtarlarınızı çözmek için kullanılan Keystore anahtarı cihaz kilitliyken kullanılamaz. Bu, ekran kilitliyken Sardonix'ın sürecinde çalışan herhangi bir kodun anahtarlarınızı çözmesini engeller. Not: Bu, cihaz kilitliyken arka planda NIP-46 imzalama işlemini devre dışı bırakır. Bunu değiştirmek, kayıtlı tüm anahtarların yeniden şifrelenmesini gerektirir.</string>
+    <string name="require_unlocked_device_legacy_note">Android 8'de Keystore bunu kendisi uygulayamaz. Sardonix, cihaz kilitliyken anahtarlarınızı kullanmayı yine de reddeder, ancak koruma yalnızca yazılım tabanlıdır.</string>
     <string name="require_unlocked_device_updating">Kayıtlı tüm anahtarlar yeniden şifreleniyor…</string>
     <string name="require_unlocked_device_do_not_close">Bu işlem bitene kadar uygulamayı kapatmayın veya ekranı kilitlemeyin.</string>
     <string name="insecure_relay_warning">Genel internet üzerindeki güvensiz (açık metin, ws://) röle, NIP-46 meta verilerini ve şifreli metni ağ gözlemcilerine ifşa eder. wss:// tercih edin veya ws://'yi yalnızca .onion / yerel ağ röleleri için kullanın.</string>
@@ -992,7 +992,7 @@ Yapabilecekleriniz:
     <string name="theme_dark">Koyu</string>
     <string name="theme_amoled">AMOLED siyah</string>
     <string name="camera_permission_required">Kamera izni gerekli</string>
-    <string name="camera_permission_required_message">Amber'in QR kodlarını taraması için kamera iznine ihtiyacı var. Uygulama ayarlarından izin verin.</string>
+    <string name="camera_permission_required_message">Sardonix'in QR kodlarını taraması için kamera iznine ihtiyacı var. Uygulama ayarlarından izin verin.</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">Ham JSON'u kopyala</string>
     <string name="data_copied_to_the_clipboard">Veri panoya kopyalandı</string>
@@ -1206,7 +1206,7 @@ Yapabilecekleriniz:
     <string name="d_socket_name_unverified">Bu araç adını kendisi seçti ve Amber bunu doğrulayamaz. Yalnızca az önce siz başlattıysanız onaylayın.</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">Hesaplarınız önceki uygulamada</string>
-    <string name="offline_previous_install_body">Amber Offline artık ayrı bir uygulama, bu yüzden boş olarak başladı. Hesaplarınız daha önce kurduğunuz Amber uygulamasında duruyor: onu açın, orada bir yedek dışa aktarın ve burada Yedekten kurtar seçeneğini kullanın. Bundan sonra eski uygulamayı kaldırabilirsiniz.</string>
+    <string name="offline_previous_install_body">Sardonix Offline artık ayrı bir uygulama, bu yüzden boş olarak başladı. Hesaplarınız daha önce kurduğunuz Sardonix uygulamasında duruyor: onu açın, orada bir yedek dışa aktarın ve burada Yedekten kurtar seçeneğini kullanın. Bundan sonra eski uygulamayı kaldırabilirsiniz.</string>
     <string name="offline_previous_install_open">Önceki uygulamayı aç</string>
     <string name="response_too_large_for_intent">Yanıt uygulamaya geri gönderilemeyecek kadar büyük. Uygulamanın büyük NIP-55 yüklerini desteklemesi gerekiyor.</string>
     <string name="response_too_large_for_clipboard">Sonuç panoya kopyalanamayacak kadar büyük.</string>
@@ -1230,7 +1230,7 @@ Yapabilecekleriniz:
     <string name="d_change_passphrase_disables_hello">Parolanızı değiştirmek, siz yeniden etkinleştirene kadar Windows Hello ile kilit açmayı kapatır.</string>
     <string name="bunker_proxy_login_button">Bunker proxy olarak giriş yap</string>
     <string name="bunker_proxy_title">Bunker proxy</string>
-    <string name="bunker_proxy_description">Amber her imzalama isteğini uzak bir NIP-46 bunker sunucusuna iletecektir. Onay istemi gösterilmez — tek yetkili uzak bunker sunucusudur.</string>
+    <string name="bunker_proxy_description">Sardonix her imzalama isteğini uzak bir NIP-46 bunker sunucusuna iletecektir. Onay istemi gösterilmez — tek yetkili uzak bunker sunucusudur.</string>
     <string name="bunker_proxy_offline_unsupported">Bunker proxy girişi ağ erişimi gerektirir ve çevrimdışı sürümde kullanılamaz.</string>
     <string name="bunker_proxy_tab_paste_uri">Bunker URI yapıştır</string>
     <string name="bunker_proxy_tab_generate">URI oluştur</string>
@@ -1240,7 +1240,7 @@ Yapabilecekleriniz:
     <string name="bunker_proxy_connect_failed">Bunker bağlantısı başarısız oldu</string>
     <string name="bunker_proxy_no_pubkey">Bunker bir açık anahtar döndürmedi</string>
     <string name="bunker_proxy_connecting">Bunker sunucusuna bağlanılıyor…</string>
-    <string name="bunker_proxy_generate_explanation">Amber uygulamasına proxy olarak hareket etme yetkisi vermek için bu URI adresini bunker uygulamanızda açın. Bunker tarafında onayladıktan sonra buraya dönün ve “Bağlantıyı bekle” seçeneğine dokunun.</string>
+    <string name="bunker_proxy_generate_explanation">Sardonix uygulamasına proxy olarak hareket etme yetkisi vermek için bu URI adresini bunker uygulamanızda açın. Bunker tarafında onayladıktan sonra buraya dönün ve “Bağlantıyı bekle” seçeneğine dokunun.</string>
     <string name="bunker_proxy_wait_for_connect">Bağlantıyı bekle</string>
     <string name="app_icon">Uygulama simgesi</string>
     <string name="app_icon_style">Stil</string>
@@ -1264,8 +1264,8 @@ Yapabilecekleriniz:
     <string name="active_relay_bunker_proxy">Bunker proxy · %1$s</string>
     <string name="auto_sign_notifications">Otomatik imzalama bildirimleri</string>
     <string name="auto_sign_notifications_subtitle">Uygulamalar istekleri otomatik imzaladığında bildir</string>
-    <string name="auto_sign_notifications_description">Amber hatırlanan bir izinle bir isteği otomatik olarak imzaladığında bildirim gösterir. İstenmeyen bağlantıları fark etmek için yararlıdır.</string>
-    <string name="auto_sign_notifications_channel_description">Amber istekleri otomatik imzaladığında gösterilen bildirimler</string>
+    <string name="auto_sign_notifications_description">Sardonix hatırlanan bir izinle bir isteği otomatik olarak imzaladığında bildirim gösterir. İstenmeyen bağlantıları fark etmek için yararlıdır.</string>
+    <string name="auto_sign_notifications_channel_description">Sardonix istekleri otomatik imzaladığında gösterilen bildirimler</string>
     <string name="auto_sign_filter_mode">Etkinlik türü filtresi</string>
     <string name="auto_sign_mode_all_except_muted">Sessize alınanlar hariç tümü</string>
     <string name="auto_sign_mode_only_selected">Yalnızca seçilenler</string>
@@ -1292,9 +1292,9 @@ Yapabilecekleriniz:
     <string name="auto_signed_request_count">Otomatik imzalandı: %1$s (%2$dx)</string>
     <string name="auto_signed_summary">%1$d otomatik imzalanan istek</string>
     <string name="local_network_permission_title">Yerel ağ erişimine izin verilsin mi?</string>
-    <string name="local_network_permission_message">%1$s yerel ağınızda bulunuyor. Amber'in yerel ağınızdaki cihazlara ulaşmasına izin verene kadar Android bağlantıyı engeller.</string>
+    <string name="local_network_permission_message">%1$s yerel ağınızda bulunuyor. Sardonix'in yerel ağınızdaki cihazlara ulaşmasına izin verene kadar Android bağlantıyı engeller.</string>
     <string name="local_network_permission_required">Yerel ağ erişimi gerekli</string>
-    <string name="local_network_permission_required_message">Amber'in %1$s adresine bağlanması için yerel ağ erişimine ihtiyacı var. Uygulama ayarlarındaki İzinler bölümünden izin verin.</string>
+    <string name="local_network_permission_required_message">Sardonix'in %1$s adresine bağlanması için yerel ağ erişimine ihtiyacı var. Uygulama ayarlarındaki İzinler bölümünden izin verin.</string>
     <string name="restore_from_backup">Yedekten geri yükle</string>
     <string name="export_encrypted_backup">Şifreli yedeği dışa aktar</string>
     <string name="backup_and_migration">Yedekleme ve taşıma</string>
@@ -1309,8 +1309,8 @@ Yapabilecekleriniz:
     <string name="backup_select_none">Hiçbirini seçme</string>
     <string name="backup_accounts_found">%2$s içinde %1$d şifreli hesap bulundu</string>
     <string name="backup_error_empty">Seçilen yedek dosyası boş.</string>
-    <string name="backup_error_too_large">Seçilen dosya bir Amber yedeği için çok büyük.</string>
-    <string name="backup_error_invalid_format">Seçilen dosya geçerli bir şifreli Amber yedeği (.jsonl veya .ncryptsec) değil.</string>
+    <string name="backup_error_too_large">Seçilen dosya bir Sardonix yedeği için çok büyük.</string>
+    <string name="backup_error_invalid_format">Seçilen dosya geçerli bir şifreli Sardonix yedeği (.jsonl veya .ncryptsec) değil.</string>
     <string name="backup_error_unsupported_version">Desteklenmeyen yedek sürümü: %1$s.</string>
     <string name="backup_error_wrong_password">Yedeğin şifresi çözülemedi. Parolanızı kontrol edip tekrar deneyin.</string>
     <string name="backup_error_read_failed">Seçilen dosya okunamadı: %1$s</string>

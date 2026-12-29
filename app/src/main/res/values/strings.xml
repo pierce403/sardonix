@@ -3,11 +3,11 @@
      build.gradle.kts) must be an Android resource. Every other string is a Compose
      resource in :commonsui, shared with the desktop app. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name_release" translatable="false">Amber</string>
+    <string name="app_name_release" translatable="false">Sardonix</string>
     <!-- Referenced indirectly through resValue("string", "app_name", ...) in build.gradle.kts -->
-    <string name="app_name_debug" translatable="false" tools:ignore="UnusedResources">Amber Debug</string>
-    <string name="app_name_benchmark" translatable="false" tools:ignore="UnusedResources">Amber Benchmark</string>
-    <string name="app_name_offline" translatable="false" tools:ignore="UnusedResources">Amber Offline</string>
-    <string name="app_name_offline_debug" translatable="false" tools:ignore="UnusedResources">Amber Offline Debug</string>
+    <string name="app_name_debug" translatable="false" tools:ignore="UnusedResources">Sardonix Debug</string>
+    <string name="app_name_benchmark" translatable="false" tools:ignore="UnusedResources">Sardonix Benchmark</string>
+    <string name="app_name_offline" translatable="false" tools:ignore="UnusedResources">Sardonix Offline</string>
+    <string name="app_name_offline_debug" translatable="false" tools:ignore="UnusedResources">Sardonix Offline Debug</string>
     <string name="kill_switch_tile_label" translatable="false" tools:ignore="UnusedResources">Kill switch</string>
 </resources>

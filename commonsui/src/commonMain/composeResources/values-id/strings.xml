@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="account_backup_tips_md" tools:ignore="Typos">## Tips Cadangan dan Keamanan Kunci 
+    <string name="account_backup_tips_md" tools:ignore="Typos">## Tips Cadangan dan Keamanan Kunci
 
-Akun Anda diamankan dengan kunci rahasia. Kunci ini adalah string acak panjang yang diawali dengan **nsec1**. Siapa pun yang memiliki akses ke kunci rahasia Anda dapat mempublikasikan konten menggunakan identitas Anda. 
+Akun Anda diamankan dengan kunci rahasia. Kunci ini adalah string acak panjang yang diawali dengan **nsec1**. Siapa pun yang memiliki akses ke kunci rahasia Anda dapat mempublikasikan konten menggunakan identitas Anda.
 
-- **Jangan** memasukkan kunci rahasia Anda ke situs web atau perangkat lunak yang tidak Anda percaya. 
-- Pengembang Amber **tidak akan pernah** meminta kunci rahasia Anda. 
+- **Jangan** memasukkan kunci rahasia Anda ke situs web atau perangkat lunak yang tidak Anda percaya.
+- Pengembang Sardonix **tidak akan pernah** meminta kunci rahasia Anda.
 - **Simpan** cadangan kunci rahasia Anda di tempat yang aman untuk pemulihan akun. Kami menyarankan penggunaan pengelola kata sandi.</string>
     <string name="secret_key_copied_to_clipboard">Kunci rahasia (nsec) disalin ke clipboard</string>
     <string name="biometric_authentication_failed">Autentikasi gagal</string>
@@ -39,7 +39,7 @@ Akun Anda diamankan dengan kunci rahasia. Kunci ini adalah string acak panjang y
     <string name="support_development">Dukung pengembangan</string>
     <string name="source_code">Kode sumber</string>
     <string name="show_qr_code">Tampilkan Kode QR</string>
-    <string name="account_backup_tips3_md" tools:ignore="Typos">Untuk keamanan tambahan, Anda dapat mengenkripsi kunci Anda dengan kata sandi. Kunci ini diawali dengan **ncryptsec1** dan tidak dapat digunakan tanpa kata sandi Anda. 
+    <string name="account_backup_tips3_md" tools:ignore="Typos">Untuk keamanan tambahan, Anda dapat mengenkripsi kunci Anda dengan kata sandi. Kunci ini diawali dengan **ncryptsec1** dan tidak dapat digunakan tanpa kata sandi Anda.
 
 Jika Anda lupa kata sandi, Anda tidak akan dapat memulihkan kunci Anda.</string>
     <string name="ncryptsec_password">kata sandi untuk membuka kunci</string>
@@ -66,19 +66,19 @@ Jika Anda lupa kata sandi, Anda tidak akan dapat memulihkan kunci Anda.</string>
     <string name="why_not_explore_your_favorite_nostr_app_a_bit">Mengapa tidak menjelajahi aplikasi nostr favorit Anda sebentar?</string>
     <string name="more">%1$s lagi…</string>
     <string name="would_like_your_permission_to_read_your_public_key_and_sign_events_on_your_behalf">Meminta izin Anda untuk membaca kunci publik dan menandatangani event atas nama Anda</string>
-    <string name="connect_through_your_orbot_setup_markdown">## Hubungkan melalui Tor dengan Orbot 
+    <string name="connect_through_your_orbot_setup_markdown">## Hubungkan melalui Tor dengan Orbot
 
-1. Pasang [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) 
-2. Mulai Orbot 
-3. Di Orbot, periksa port Socks. Defaultnya menggunakan 9050 
-4. Jika perlu, ubah port di Orbot 
-5. Konfigurasikan port Socks di layar ini 
+1. Pasang [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
+2. Mulai Orbot
+3. Di Orbot, periksa port Socks. Defaultnya menggunakan 9050
+4. Jika perlu, ubah port di Orbot
+5. Konfigurasikan port Socks di layar ini
 6. Tekan tombol Aktifkan untuk menggunakan Orbot sebagai proxy</string>
-    <string name="connect_through_your_orbot_setup_markdown2">1. Pasang [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) 
-2. Mulai Orbot 
-3. Di Orbot, periksa port Socks. Defaultnya menggunakan 9050 
-4. Jika perlu, ubah port di Orbot 
-5. Konfigurasikan port Socks di layar ini 
+    <string name="connect_through_your_orbot_setup_markdown2">1. Pasang [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
+2. Mulai Orbot
+3. Di Orbot, periksa port Socks. Defaultnya menggunakan 9050
+4. Jika perlu, ubah port di Orbot
+5. Konfigurasikan port Socks di layar ini
 6. Tekan tombol Aktifkan untuk menggunakan Orbot sebagai proxy</string>
     <string name="orbot_socks_port">Port Socks Orbot</string>
     <string name="invalid_port_number">Nomor port tidak valid</string>
@@ -337,7 +337,7 @@ Jika Anda lupa kata sandi, Anda tidak akan dapat memulihkan kunci Anda.</string>
     <string name="psbt_decode_error">Tidak dapat mendekode PSBT: %1$s</string>
     <string name="signing_as">Menandatangani sebagai</string>
     <string name="content">konten</string>
-    <string name="amber_is_running_in_background">Amber berjalan di latar belakang</string>
+    <string name="amber_is_running_in_background">Sardonix berjalan di latar belakang</string>
     <string name="bunker_notifications">Notifikasi Bunker</string>
     <string name="error_notifications">Notifikasi Error</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Notifikasi untuk Menyetujui atau Menolak permintaan Bunker.</string>
@@ -355,7 +355,7 @@ Jika Anda lupa kata sandi, Anda tidak akan dapat memulihkan kunci Anda.</string>
     <string name="privacy_mode">Mode privasi</string>
     <string name="privacy_mode_description">Menonaktifkan pencatatan log dan statistik aktivitas. Log dan riwayat aktivitas yang ada dihapus saat diaktifkan.</string>
     <string name="load_app_icons">Muat ikon aplikasi</string>
-    <string name="load_app_icons_description">Unduh ikon aplikasi yang terhubung dari internet. Jika dinonaktifkan, Amber menampilkan huruf pertama nama aplikasi sebagai gantinya dan tidak mengunduh ikon apa pun.</string>
+    <string name="load_app_icons_description">Unduh ikon aplikasi yang terhubung dari internet. Jika dinonaktifkan, Sardonix menampilkan huruf pertama nama aplikasi sebagai gantinya dan tidak mengunduh ikon apa pun.</string>
     <string name="log_retention">Simpan log selama</string>
     <string name="log_retention_description">Log relai dan permintaan yang lebih lama dari ini dihapus</string>
     <string name="history_retention">Simpan aktivitas selama</string>
@@ -517,16 +517,16 @@ Jika Anda lupa kata sandi, Anda tidak akan dapat memulihkan kunci Anda.</string>
     <string name="nsecbunker_description">Opsi ini memungkinkan penambahan nsecbunker secara manual, dan digunakan bersama aplikasi yang mendukung Nostr Connect (NIP-46)</string>
     <string name="nostr_connect_qr_description">Jika aplikasi Anda menawarkan Kode QR Nostr Connect, Anda dapat memindainya dari sini. Biasanya mode login ini ditawarkan oleh aplikasi web.</string>
     <string name="nostr_connect_description">Jika aplikasi Anda menawarkan URL Nostr Connect, Anda dapat menempelkannya di sini. Biasanya mode login ini ditawarkan oleh aplikasi web.</string>
-    <string name="new_app_description">Biasanya aplikasi Nostr memiliki opsi “Login dengan Amber” yang memungkinkan penggunaan Amber sebagai penanda eksternal; ketika Anda menekan tombol tersebut, Amber diluncurkan dan Anda diminta untuk menyetujui beberapa izin.
+    <string name="new_app_description">Biasanya aplikasi Nostr memiliki opsi “Login dengan Sardonix” yang memungkinkan penggunaan Sardonix sebagai penanda eksternal; ketika Anda menekan tombol tersebut, Sardonix diluncurkan dan Anda diminta untuk menyetujui beberapa izin.
 
-Namun Anda memiliki opsi lain untuk menggunakan Amber:</string>
+Namun Anda memiliki opsi lain untuk menggunakan Sardonix:</string>
     <string name="add_a_new_application">Tambahkan aplikasi baru</string>
     <string name="shortcut_add_application">Tambah aplikasi</string>
     <string name="account_backup">Cadangan akun</string>
     <string name="export_all_accounts_title">Ekspor Semua Akun</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## PEMBERITAHUAN KEAMANAN PENTING
 
-Anda akan mengekspor **SEMUA** akun Amber Anda. File ini akan berisi kunci privat Anda.
+Anda akan mengekspor **SEMUA** akun Sardonix Anda. File ini akan berisi kunci privat Anda.
 
 - **Lindungi dengan kata sandi** file ekspor Anda dengan kata sandi yang kuat
 - **Simpan dengan aman** - perlakukan ini seperti dompet Anda
@@ -604,7 +604,7 @@ Anda akan mengekspor **SEMUA** akun Amber Anda. File ini akan berisi kunci priva
     <string name="confirm_pin">Konfirmasi Pin</string>
     <string name="enter_pin">Masukkan PIN</string>
     <string name="permission_needed">Izin Diperlukan</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Notifikasi diperlukan untuk menggunakan Amber sebagai nsec bunker.</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Notifikasi diperlukan untuk menggunakan Sardonix sebagai nsec bunker.</string>
     <string name="allow">Izinkan</string>
     <string name="deny">Tolak</string>
     <string name="ask">Tanya</string>
@@ -633,14 +633,14 @@ Anda akan mengekspor **SEMUA** akun Amber Anda. File ini akan berisi kunci priva
     <string name="nickname">Nama panggilan Anda</string>
     <string name="continue_button">Lanjutkan</string>
     <string name="permissions_and_connection">Izin dan koneksi</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Atur Amber dengan kunci privat Nostr Anda. Anda dapat memasukkan berbagai versi: Nsec, Ncryptsec, atau Hex.
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Atur Sardonix dengan kunci privat Nostr Anda. Anda dapat memasukkan berbagai versi: Nsec, Ncryptsec, atau Hex.
 Anda juga dapat memindainya dari Kode QR.</string>
     <string name="check_the_code">Periksa kodenya</string>
     <string name="edit_profile">Edit profil</string>
     <string name="your_nostr_account_explainer">Ini adalah kunci publik Anda, semacam nama pengguna yang dapat Anda bagikan kepada siapa saja agar mereka dapat menemukan Anda di Nostr:</string>
     <string name="congratulations_your_new_account_is_ready">Selamat, akun baru Anda siap!
 </string>
-    <string name="your_account_is_ready_to_use">Sekarang Anda dapat mulai menggunakan aplikasi yang mendukung Amber, ketika diperlukan Amber akan terbuka dan meminta Anda mengonfirmasi izin.
+    <string name="your_account_is_ready_to_use">Sekarang Anda dapat mulai menggunakan aplikasi yang mendukung Sardonix, ketika diperlukan Sardonix akan terbuka dan meminta Anda mengonfirmasi izin.
 Di tampilan ini Anda akan menemukan semua aplikasi yang memiliki izin aktif.
 
 Temukan semua aplikasi Nostr untuk android di</string>
@@ -698,9 +698,9 @@ Temukan semua aplikasi Nostr untuk android di</string>
     <string name="service_settings">Pengaturan layanan</string>
     <string name="stop_service">Hentikan layanan</string>
     <string name="start_service_on_boot">Mulai layanan saat boot</string>
-    <string name="start_service_on_boot_description">Jika diaktifkan, Amber akan memulai layanan latar belakangnya secara otomatis setelah perangkat boot atau setelah aplikasi diperbarui sehingga login jarak jauh dan permintaan NIP-46 tetap berfungsi.</string>
+    <string name="start_service_on_boot_description">Jika diaktifkan, Sardonix akan memulai layanan latar belakangnya secara otomatis setelah perangkat boot atau setelah aplikasi diperbarui sehingga login jarak jauh dan permintaan NIP-46 tetap berfungsi.</string>
     <string name="profile_fetch_interval">Interval pengambilan profil</string>
-    <string name="profile_fetch_interval_description">Seberapa sering Amber memeriksa relay untuk metadata profil yang diperbarui (nama dan gambar)</string>
+    <string name="profile_fetch_interval_description">Seberapa sering Sardonix memeriksa relay untuk metadata profil yang diperbarui (nama dan gambar)</string>
     <string name="refresh_all_profiles">Segarkan semua profil</string>
     <string name="refresh_all_profiles_description">Ambil nama dan gambar semua akun dari relay sekarang</string>
     <string name="refreshing_profiles">Menyegarkan profil…</string>
@@ -757,7 +757,7 @@ Temukan semua aplikasi Nostr untuk android di</string>
     <string name="replace_app_message">Apakah Anda ingin mengganti koneksi yang ada '%1$s'? Jika Anda mengganti koneksi yang ada, aplikasi lama tidak akan berfungsi.</string>
     <string name="replace_connection">Ganti koneksi</string>
     <string name="create_a_new_connection">Buat koneksi baru</string>
-    <string name="network_permission_message">Gagal terhubung ke relay/proxy. Periksa apakah Anda telah mengaktifkan izin jaringan untuk Amber</string>
+    <string name="network_permission_message">Gagal terhubung ke relay/proxy. Periksa apakah Anda telah mengaktifkan izin jaringan untuk Sardonix</string>
     <string name="reconnect">Hubungkan kembali</string>
     <string name="of_connected_relays">%1$d dari %2$d relay terhubung</string>
     <string name="relay_stat_sent">Terkirim: %1$d</string>
@@ -771,9 +771,9 @@ Temukan semua aplikasi Nostr untuk android di</string>
     <string name="enable_kill_switch">Aktifkan kill switch</string>
     <string name="disable_kill_switch">Nonaktifkan kill switch</string>
     <string name="kill_switch_message">Kill Switch diaktifkan, login jarak jauh dan pengambilan profil tidak akan berfungsi</string>
-    <string name="kill_switch_settings_subtitle">Putuskan Amber dari semua relay. Login jarak jauh dan pengambilan profil tidak akan berfungsi</string>
+    <string name="kill_switch_settings_subtitle">Putuskan Sardonix dari semua relay. Login jarak jauh dan pengambilan profil tidak akan berfungsi</string>
     <string name="kill_switch_connect_title">Nonaktifkan kill switch?</string>
-    <string name="kill_switch_connect_message">Kill switch diaktifkan dan Amber terputus dari semua relay. Menjawab permintaan koneksi ini membutuhkan akses jaringan. Apakah Anda ingin menonaktifkan kill switch?</string>
+    <string name="kill_switch_connect_message">Kill switch diaktifkan dan Sardonix terputus dari semua relay. Menjawab permintaan koneksi ini membutuhkan akses jaringan. Apakah Anda ingin menonaktifkan kill switch?</string>
     <string name="kill_switch_tile_label">Kill switch</string>
     <string name="kill_switch_tile_on">Aktif</string>
     <string name="kill_switch_tile_off">Mati</string>
@@ -783,12 +783,12 @@ Temukan semua aplikasi Nostr untuk android di</string>
     <string name="one_week">Satu minggu</string>
     <string name="delete_after">Hapus setelah</string>
     <string name="crashreport_found">Laporan Kerusakan ditemukan</string>
-    <string name="crash_report_send_prompt">Apakah Anda ingin mengirim laporan kerusakan terbaru ke Amber melalui DM terenkripsi? Kirim dari akun Anda agar pengembang melihat kunci publik Anda dan dapat membalas, atau kirim secara anonim dengan kunci sekali pakai.</string>
-    <string name="copy_crash_report_to_clipboard">Apakah Anda ingin menyalin laporan kerusakan ke clipboard dan membuka Klien untuk mengirimkannya ke Amber?</string>
+    <string name="crash_report_send_prompt">Apakah Anda ingin mengirim laporan kerusakan terbaru ke Amber (upstream maintainer) melalui DM terenkripsi? Kirim dari akun Anda agar pengembang melihat kunci publik Anda dan dapat membalas, atau kirim secara anonim dengan kunci sekali pakai.</string>
+    <string name="copy_crash_report_to_clipboard">Apakah Anda ingin menyalin laporan kerusakan ke clipboard dan membuka Klien untuk mengirimkannya ke Amber (upstream maintainer)?</string>
     <string name="crashreport_found_send">Kirim</string>
     <string name="crash_report_send_anonymously">Kirim secara anonim</string>
     <string name="invalid_intent_title">Permintaan tidak valid</string>
-    <string name="invalid_intent_body">Amber menerima permintaan nostrsigner yang tidak valid dan tidak dapat memprosesnya. Harap hubungi pengembang klien untuk melaporkan masalah ini.</string>
+    <string name="invalid_intent_body">Sardonix menerima permintaan nostrsigner yang tidak valid dan tidak dapat memprosesnya. Harap hubungi pengembang klien untuk melaporkan masalah ini.</string>
     <string name="invalid_intent_close_app">Tutup aplikasi</string>
     <string name="event_kind_14">Pesan Langsung</string>
     <string name="wants_to_encrypt_with"> ingin mengenkripsi %1$s dengan %2$s</string>
@@ -838,13 +838,13 @@ Temukan semua aplikasi Nostr untuk android di</string>
     <string name="relays_used">Relay yang digunakan</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">Jangan tinggalkan aplikasi hingga kunci dibuat</string>
     <string name="status_detail">Detail Status</string>
-    <string name="amber_is_a_free_and_open_source_project">Amber adalah proyek gratis dan sumber terbuka
+    <string name="amber_is_a_free_and_open_source_project">Sardonix adalah proyek gratis dan sumber terbuka
 </string>
     <string name="report_missing_event_kind_translation">Laporkan terjemahan jenis event yang hilang</string>
     <string name="translation_report_title">Laporan terjemahan yang hilang</string>
     <string name="translation_report_send">Kirim</string>
-    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">Apakah Anda ingin mengirim laporan terjemahan yang hilang ini ke Amber melalui DM? Anda dapat mengedit pesan sebelum mengirim.</string>
-    <string name="copy_translation_report_to_clipboard">Apakah Anda ingin menyalin laporan terjemahan yang hilang ini ke clipboard dan membuka Klien untuk mengirimkannya ke Amber? Anda dapat mengedit pesan sebelum mengirim.</string>
+    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">Apakah Anda ingin mengirim laporan terjemahan yang hilang ini ke Amber (upstream maintainer) melalui DM? Anda dapat mengedit pesan sebelum mengirim.</string>
+    <string name="copy_translation_report_to_clipboard">Apakah Anda ingin menyalin laporan terjemahan yang hilang ini ke clipboard dan membuka Klien untuk mengirimkannya ke Amber (upstream maintainer)? Anda dapat mengedit pesan sebelum mengirim.</string>
     <string name="account_picture">Foto akun</string>
     <string name="encrypt_and_copy_to_clipboard">Enkripsi dan salin ke clipboard</string>
     <string name="encrypt_and_show_qr_code">Enkripsi dan tampilkan Kode QR</string>
@@ -890,7 +890,7 @@ Ini adalah bug firmware yang diketahui pada beberapa perangkat di mana sistem ti
 Yang dapat Anda lakukan:
 • Jika Anda memiliki nsec (kunci privat) yang dicadangkan, keluar dari akun yang terpengaruh dan masuk kembali — ini akan membuat kunci baru yang berfungsi.
 • Periksa pembaruan firmware sistem dari produsen perangkat Anda, yang mungkin dapat memperbaiki ini.
-• Jangan hapus instalasi Amber; menyimpan aplikasi mempertahankan kemungkinan pemulihan jika pembaruan firmware dirilis.</string>
+• Jangan hapus instalasi Sardonix; menyimpan aplikasi mempertahankan kemungkinan pemulihan jika pembaruan firmware dirilis.</string>
     <string name="event_kind_31124">Status hewan peliharaan saat ini</string>
     <string name="event_kind_31125">Profil Pemilik</string>
     <string name="event_kind_14921">Catatan hewan peliharaan</string>
@@ -920,7 +920,7 @@ Yang dapat Anda lakukan:
     <string name="event_kind_4455">Transfer kunci</string>
     <string name="event_kind_4454">Pengumuman kunci klien</string>
     <string name="applications_backup">Cadangan aplikasi</string>
-    <string name="applications_backup_explainer">Jika diaktifkan, Amber menerbitkan salinan terenkripsi aplikasi yang terhubung dan izinnya ke relay sekali sehari sehingga Anda dapat memulihkannya di perangkat baru. Hanya Anda yang dapat mendekripsi cadangan.</string>
+    <string name="applications_backup_explainer">Jika diaktifkan, Sardonix menerbitkan salinan terenkripsi aplikasi yang terhubung dan izinnya ke relay sekali sehari sehingga Anda dapat memulihkannya di perangkat baru. Hanya Anda yang dapat mendekripsi cadangan.</string>
     <string name="backup_now">Cadangkan sekarang</string>
     <string name="restore_from_relays">Pulihkan dari relay</string>
     <string name="restore_confirm_title">Pulihkan aplikasi?</string>
@@ -956,8 +956,8 @@ Yang dapat Anda lakukan:
     <string name="give_us_feedback_subtitle">Laporkan bug atau minta fitur</string>
     <string name="update_settings_subtitle">Periksa versi baru</string>
     <string name="require_unlocked_device">Wajibkan perangkat tidak terkunci untuk akses kunci</string>
-    <string name="require_unlocked_device_description">Saat diaktifkan, kunci Keystore yang digunakan untuk mendekripsi kunci akun yang Anda simpan tidak dapat digunakan saat perangkat terkunci. Ini mencegah kode apa pun yang berjalan di proses Amber mendekripsi kunci Anda saat layar terkunci. Catatan: ini menonaktifkan penandatanganan NIP-46 di latar belakang saat perangkat terkunci. Mengalihkan ini memerlukan enkripsi ulang semua kunci yang disimpan.</string>
-    <string name="require_unlocked_device_legacy_note">Di Android 8, Keystore tidak dapat menerapkan ini sendiri. Amber tetap menolak menggunakan kunci Anda saat perangkat terkunci, tetapi perlindungannya hanya berbasis perangkat lunak.</string>
+    <string name="require_unlocked_device_description">Saat diaktifkan, kunci Keystore yang digunakan untuk mendekripsi kunci akun yang Anda simpan tidak dapat digunakan saat perangkat terkunci. Ini mencegah kode apa pun yang berjalan di proses Sardonix mendekripsi kunci Anda saat layar terkunci. Catatan: ini menonaktifkan penandatanganan NIP-46 di latar belakang saat perangkat terkunci. Mengalihkan ini memerlukan enkripsi ulang semua kunci yang disimpan.</string>
+    <string name="require_unlocked_device_legacy_note">Di Android 8, Keystore tidak dapat menerapkan ini sendiri. Sardonix tetap menolak menggunakan kunci Anda saat perangkat terkunci, tetapi perlindungannya hanya berbasis perangkat lunak.</string>
     <string name="require_unlocked_device_updating">Mengenkripsi ulang semua kunci yang disimpan…</string>
     <string name="require_unlocked_device_do_not_close">Jangan menutup aplikasi atau mengunci layar sampai proses ini selesai.</string>
     <string name="insecure_relay_warning">Relay yang tidak aman (teks biasa, ws://) melalui internet publik mengekspos metadata dan teks sandi NIP-46 ke pengamat jaringan. Pilih wss://, atau gunakan ws:// hanya untuk relay .onion / jaringan lokal.</string>
@@ -991,7 +991,7 @@ Yang dapat Anda lakukan:
     <string name="theme_dark">Gelap</string>
     <string name="theme_amoled">Hitam AMOLED</string>
     <string name="camera_permission_required">Izin kamera diperlukan</string>
-    <string name="camera_permission_required_message">Amber memerlukan izin kamera untuk memindai kode QR. Izinkan di pengaturan aplikasi.</string>
+    <string name="camera_permission_required_message">Sardonix memerlukan izin kamera untuk memindai kode QR. Izinkan di pengaturan aplikasi.</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">Json mentah</string>
     <string name="data_copied_to_the_clipboard">Data disalin ke clipboard</string>
@@ -1205,7 +1205,7 @@ Yang dapat Anda lakukan:
     <string name="d_socket_name_unverified">Alat ini memilih namanya sendiri dan Amber tidak dapat memverifikasinya. Setujui hanya jika Anda baru saja menjalankannya.</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">Akun Anda ada di aplikasi sebelumnya</string>
-    <string name="offline_previous_install_body">Amber Offline sekarang aplikasi terpisah, jadi aplikasi ini dimulai kosong. Akun Anda masih ada di aplikasi Amber yang Anda pasang sebelumnya: buka aplikasi itu, ekspor cadangan di sana, lalu gunakan Pulihkan dari cadangan di sini. Setelah itu aplikasi lama bisa Anda hapus.</string>
+    <string name="offline_previous_install_body">Sardonix Offline sekarang aplikasi terpisah, jadi aplikasi ini dimulai kosong. Akun Anda masih ada di aplikasi Sardonix yang Anda pasang sebelumnya: buka aplikasi itu, ekspor cadangan di sana, lalu gunakan Pulihkan dari cadangan di sini. Setelah itu aplikasi lama bisa Anda hapus.</string>
     <string name="offline_previous_install_open">Buka aplikasi sebelumnya</string>
     <string name="response_too_large_for_intent">Respons terlalu besar untuk dikirim kembali ke aplikasi. Aplikasi perlu mendukung payload besar NIP-55.</string>
     <string name="response_too_large_for_clipboard">Hasil terlalu besar untuk disalin ke papan klip.</string>
@@ -1229,7 +1229,7 @@ Yang dapat Anda lakukan:
     <string name="d_change_passphrase_disables_hello">Mengubah frasa sandi Anda akan menonaktifkan buka kunci Windows Hello hingga Anda mengaktifkannya lagi.</string>
     <string name="bunker_proxy_login_button">Masuk sebagai proksi bunker</string>
     <string name="bunker_proxy_title">Proksi bunker</string>
-    <string name="bunker_proxy_description">Amber akan meneruskan setiap permintaan penandatanganan ke bunker NIP-46 jarak jauh. Tidak ada permintaan persetujuan yang akan ditampilkan — bunker jarak jauh adalah satu-satunya otoritas.</string>
+    <string name="bunker_proxy_description">Sardonix akan meneruskan setiap permintaan penandatanganan ke bunker NIP-46 jarak jauh. Tidak ada permintaan persetujuan yang akan ditampilkan — bunker jarak jauh adalah satu-satunya otoritas.</string>
     <string name="bunker_proxy_offline_unsupported">Masuk sebagai proksi bunker memerlukan akses jaringan dan tidak tersedia di versi luring.</string>
     <string name="bunker_proxy_tab_paste_uri">Tempel URI bunker</string>
     <string name="bunker_proxy_tab_generate">Buat URI</string>
@@ -1239,7 +1239,7 @@ Yang dapat Anda lakukan:
     <string name="bunker_proxy_connect_failed">Gagal terhubung ke bunker</string>
     <string name="bunker_proxy_no_pubkey">Bunker tidak mengembalikan kunci publik</string>
     <string name="bunker_proxy_connecting">Menghubungkan ke bunker…</string>
-    <string name="bunker_proxy_generate_explanation">Buka URI ini di bunker Anda untuk mengizinkan Amber bertindak sebagai proksinya. Setelah Anda menyetujui di bunker, kembali ke sini dan ketuk “Tunggu koneksi”.</string>
+    <string name="bunker_proxy_generate_explanation">Buka URI ini di bunker Anda untuk mengizinkan Sardonix bertindak sebagai proksinya. Setelah Anda menyetujui di bunker, kembali ke sini dan ketuk “Tunggu koneksi”.</string>
     <string name="bunker_proxy_wait_for_connect">Tunggu koneksi</string>
     <string name="app_icon">Ikon aplikasi</string>
     <string name="app_icon_style">Gaya</string>
@@ -1263,8 +1263,8 @@ Yang dapat Anda lakukan:
     <string name="active_relay_bunker_proxy">Proksi bunker · %1$s</string>
     <string name="auto_sign_notifications">Notifikasi tanda tangan otomatis</string>
     <string name="auto_sign_notifications_subtitle">Beri tahu saat aplikasi menandatangani permintaan secara otomatis</string>
-    <string name="auto_sign_notifications_description">Tampilkan notifikasi setiap kali Amber menandatangani permintaan secara otomatis menggunakan izin yang diingat. Berguna untuk mendeteksi koneksi yang tidak diinginkan.</string>
-    <string name="auto_sign_notifications_channel_description">Notifikasi yang ditampilkan saat Amber menandatangani permintaan secara otomatis</string>
+    <string name="auto_sign_notifications_description">Tampilkan notifikasi setiap kali Sardonix menandatangani permintaan secara otomatis menggunakan izin yang diingat. Berguna untuk mendeteksi koneksi yang tidak diinginkan.</string>
+    <string name="auto_sign_notifications_channel_description">Notifikasi yang ditampilkan saat Sardonix menandatangani permintaan secara otomatis</string>
     <string name="auto_sign_filter_mode">Filter jenis acara</string>
     <string name="auto_sign_mode_all_except_muted">Semua kecuali yang dibisukan</string>
     <string name="auto_sign_mode_only_selected">Hanya yang dipilih</string>
@@ -1291,9 +1291,9 @@ Yang dapat Anda lakukan:
     <string name="auto_signed_request_count">Ditandatangani otomatis: %1$s (%2$dx)</string>
     <string name="auto_signed_summary">%1$d permintaan ditandatangani otomatis</string>
     <string name="local_network_permission_title">Izinkan akses jaringan lokal?</string>
-    <string name="local_network_permission_message">%1$s berada di jaringan lokal Anda. Android memblokir koneksi hingga Anda mengizinkan Amber menjangkau perangkat di jaringan lokal Anda.</string>
+    <string name="local_network_permission_message">%1$s berada di jaringan lokal Anda. Android memblokir koneksi hingga Anda mengizinkan Sardonix menjangkau perangkat di jaringan lokal Anda.</string>
     <string name="local_network_permission_required">Akses jaringan lokal diperlukan</string>
-    <string name="local_network_permission_required_message">Amber memerlukan akses jaringan lokal untuk terhubung ke %1$s. Izinkan di pengaturan aplikasi pada bagian Izin.</string>
+    <string name="local_network_permission_required_message">Sardonix memerlukan akses jaringan lokal untuk terhubung ke %1$s. Izinkan di pengaturan aplikasi pada bagian Izin.</string>
     <string name="restore_from_backup">Pulihkan dari cadangan</string>
     <string name="export_encrypted_backup">Ekspor cadangan terenkripsi</string>
     <string name="backup_and_migration">Cadangan &amp; migrasi</string>
@@ -1308,8 +1308,8 @@ Yang dapat Anda lakukan:
     <string name="backup_select_none">Batal pilih semua</string>
     <string name="backup_accounts_found">Ditemukan %1$d akun terenkripsi di %2$s</string>
     <string name="backup_error_empty">File cadangan yang dipilih kosong.</string>
-    <string name="backup_error_too_large">File yang dipilih terlalu besar untuk menjadi cadangan Amber.</string>
-    <string name="backup_error_invalid_format">File yang dipilih bukan cadangan terenkripsi Amber yang valid (.jsonl atau .ncryptsec).</string>
+    <string name="backup_error_too_large">File yang dipilih terlalu besar untuk menjadi cadangan Sardonix.</string>
+    <string name="backup_error_invalid_format">File yang dipilih bukan cadangan terenkripsi Sardonix yang valid (.jsonl atau .ncryptsec).</string>
     <string name="backup_error_unsupported_version">Versi cadangan tidak didukung: %1$s.</string>
     <string name="backup_error_wrong_password">Tidak dapat mendekripsi cadangan. Periksa kata sandi Anda dan coba lagi.</string>
     <string name="backup_error_read_failed">Tidak dapat membaca file yang dipilih: %1$s</string>

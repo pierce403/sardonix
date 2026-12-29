@@ -465,7 +465,7 @@ private fun AppIconContentPreview() {
     AmberPreview {
         AppIconContent(
             draftSelection = AppIconSelection(style = AppIconStyle.DARK, color = AppIconColor.PURPLE),
-            appLabel = "Amber",
+            appLabel = "Sardonix",
             canApply = true,
             onStyleSelect = {},
             onColorSelect = {},

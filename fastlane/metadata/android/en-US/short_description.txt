@@ -1,1 +1,1 @@
-Nostr event signer for Android
+Keep Nostr keys on your phone and approve signing requests

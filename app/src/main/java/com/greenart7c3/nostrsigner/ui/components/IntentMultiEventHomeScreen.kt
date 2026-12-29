@@ -328,7 +328,7 @@ private fun IntentMultiEventHomeScreenPreview() {
                 .padding(16.dp),
             intents = persistentListOf(
                 previewSignIntent("preview-sign-1", "Hello Nostr!"),
-                previewSignIntent("preview-sign-2", "GM from Amber"),
+                previewSignIntent("preview-sign-2", "GM from Sardonix"),
                 previewIntent(
                     id = "preview-nip44-decrypt",
                     type = SignerType.NIP44_DECRYPT,

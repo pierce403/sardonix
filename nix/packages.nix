@@ -306,7 +306,7 @@ let
   ];
 
   commonMeta = {
-    homepage = "https://github.com/greenart7c3/Amber";
+    homepage = "https://github.com/pierce403/sardonix";
     license = lib.licenses.mit;
     platforms = [
       "x86_64-linux"

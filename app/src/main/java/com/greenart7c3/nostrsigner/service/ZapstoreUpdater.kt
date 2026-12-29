@@ -49,7 +49,7 @@ private val UPDATE_RELAY_URLS = listOf(
     "wss://offchain.pub",
     "wss://purplerelay.com",
 )
-private const val APP_IDENTIFIER = "com.greenart7c3.nostrsigner"
+private const val APP_IDENTIFIER = "com.pierce403.sardonix"
 private const val STABLE_CHANNEL = "main"
 
 private enum class CheckPhase {

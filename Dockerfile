@@ -55,7 +55,7 @@ RUN cp app/build/outputs/apk/${APK_TYPE%%-*}/release/app-${APK_TYPE}-release-uns
 # Download the official release APK. Since v6.3.0 the free flavor's assets
 # no longer carry the "free-" prefix.
 RUN mkdir -p /release_apk && \
-    URL=https://github.com/greenart7c3/Amber/releases/download/${VERSION} && \
+    URL=https://github.com/pierce403/sardonix/releases/download/${VERSION} && \
     { wget -q -O /release_apk/official.apk ${URL}/amber-${APK_TYPE}-${VERSION}.apk || \
       wget -q -O /release_apk/official.apk ${URL}/amber-${APK_TYPE#free-}-${VERSION}.apk; }
 

@@ -98,7 +98,7 @@ class SignerActivity : AppCompatActivity() {
         setContent {
             val themeMode by amber.themeMode.collectAsStateWithLifecycle()
             NostrSignerTheme(themeMode = themeMode) {
-                HttpClientManager.setDefaultUserAgent("Amber/${BuildConfig.VERSION_NAME}")
+                HttpClientManager.setDefaultUserAgent("Sardonix/${BuildConfig.VERSION_NAME}")
 
                 if (intent?.isLaunchFromHistory() == true) {
                     AmberLog.d(Amber.TAG, "Cleared intent history")

@@ -7,7 +7,7 @@ for the JVM) and mirrors the mobile UI and permission model.
 
 ## Install
 
-Every [GitHub release](https://github.com/greenart7c3/Amber/releases) ships
+When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonix/releases) will ship
 self-contained packages for Linux, macOS and Windows with the Java runtime
 bundled — **no Java installation is required**. Installer filenames use the
 `X.Y.Z` version (without any `-preN` suffix).

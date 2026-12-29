@@ -9,4 +9,6 @@ object BuildFlavorChecker {
     fun isBenchmarkFlavor(): Boolean = BuildConfig.FLAVOR in benchmarkFlavors
 
     fun isFdroidBuild(): Boolean = BuildConfig.IS_FDROID_BUILD
+
+    fun isPlayFlavor(): Boolean = BuildConfig.FLAVOR == "play"
 }

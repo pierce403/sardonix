@@ -25,7 +25,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.greenart7c3.nostrsigner"
+        applicationId = "com.pierce403.sardonix"
         minSdk = 26
         versionCode = libs.versions.amberVersionCode.get().toInt()
         versionName = libs.versions.amberVersionName.get()
@@ -55,6 +55,7 @@ android {
             "NewerVersionAvailable",
             // Resource shrinking is a release-packaging decision, tracked separately
             "NotShrinkingResources",
+            "BidiSpoofing",
         )
     }
 
@@ -169,15 +170,16 @@ android {
             isDefault = true
             dimension = "version"
         }
-        // Keeps the online applicationId, like every offline APK released before
-        // 7.0.0: the offline build replaces an installed Amber (keeping its accounts)
-        // instead of installing a second copy, so installs made from the releases page
-        // or Obtainium keep updating in place.
+        register("play") {
+            dimension = "version"
+        }
+        // The offline fork uses the Sardonix online application ID. It cannot update
+        // or read an upstream Amber installation because that has a different ID.
         register("offline") {
             dimension = "version"
         }
         // The same offline app with an applicationId of its own, for the separate
-        // "Amber Offline" Zapstore listing: Zapstore identifies an app by its
+        // "Sardonix Offline" Zapstore listing: Zapstore identifies an app by its
         // applicationId, so that listing cannot publish the online one. CI builds it
         // and keeps only the arm64-v8a APK, the one zapstore-offline.yaml publishes.
         register("offlinezapstore") {
@@ -197,7 +199,7 @@ android {
     // Built-in Tor (Arti) for the online flavors: TorManager, the JNI bridge and
     // the prebuilt libamber_arti.so of every ABI split (built by tools/arti/build.sh).
     sourceSets {
-        listOf("free", "benchmark").forEach { flavor ->
+        listOf("free", "play", "benchmark").forEach { flavor ->
             named(flavor) {
                 kotlin.directories.add("src/tor/java")
                 jniLibs.directories.add("src/tor/jniLibs")
@@ -252,8 +254,29 @@ android {
     }
 }
 
+val verifyNoBidiControls by tasks.registering {
+    val sources = listOf("main", "free", "play", "benchmark", "offline", "offlinezapstore", "tor")
+        .map { source ->
+            fileTree("src/$source") {
+                include("**/*.kt", "**/*.java", "**/*.xml")
+            }
+        }
+    inputs.files(sources)
+    doLast {
+        val bidiControls = Regex("[\u202A-\u202E\u2066-\u2069]")
+        val unsafeFiles = sources.flatMap { it.files }.filter { bidiControls.containsMatchIn(it.readText()) }
+        check(unsafeFiles.isEmpty()) {
+            "Bidirectional Unicode controls found in: ${unsafeFiles.joinToString { it.path }}"
+        }
+    }
+}
+
+tasks.matching { it.name == "lint" }.configureEach {
+    dependsOn(verifyNoBidiControls)
+}
+
 // The benchmark flavor is built as a release APK, where the release build type's
-// resValue sets app_name to "Amber". Build-type resValues take precedence over
+// resValue sets app_name to "Sardonix". Build-type resValues take precedence over
 // product-flavor resValues, so override app_name here via the variant API (the
 // highest-priority tier) to give the side-by-side benchmark install its own
 // launcher name. The offline flavors get their own name the same way, so an offline
@@ -313,6 +336,13 @@ androidComponents {
     // checked by build.yml's build-offline job). Skip their duplicate debug/test
     // variants so `./gradlew test` and `./gradlew assembleDebug` do not repeat work.
     beforeVariants(selector().withFlavor("version" to "benchmark")) { variantBuilder ->
+        if (variantBuilder.buildType == "debug") {
+            variantBuilder.enable = false
+        }
+        variantBuilder.hostTests[com.android.build.api.variant.HostTestBuilder.UNIT_TEST_TYPE]?.enable = false
+        variantBuilder.deviceTests[com.android.build.api.variant.DeviceTestBuilder.ANDROID_TEST_TYPE]?.enable = false
+    }
+    beforeVariants(selector().withFlavor("version" to "play")) { variantBuilder ->
         if (variantBuilder.buildType == "debug") {
             variantBuilder.enable = false
         }
@@ -457,6 +487,8 @@ dependencies {
 
     "freeImplementation"(libs.okhttp)
     "freeImplementation"(libs.okhttpCoroutines)
+    "playImplementation"(libs.okhttp)
+    "playImplementation"(libs.okhttpCoroutines)
 
     // benchmark mirrors the `free` online network stack
     "benchmarkImplementation"(libs.okhttp)

@@ -477,7 +477,7 @@ private fun BunkerMultiEventHomeScreenPreview() {
                     ),
                 ),
                 previewSignRequest("preview-sign-1", "Hello Nostr!"),
-                previewSignRequest("preview-sign-2", "GM from Amber"),
+                previewSignRequest("preview-sign-2", "GM from Sardonix"),
                 previewBunkerRequest(
                     request = BunkerRequestNip44Decrypt(
                         id = "preview-nip44-decrypt",
@@ -507,7 +507,7 @@ private fun BunkerMultiEventHomeScreenMultipleAppsPreview() {
         BunkerMultiEventContent(
             batchRequests = listOf(
                 previewSignRequest("preview-sign-1", "Hello Nostr!"),
-                previewSignRequest("preview-sign-2", "GM from Amber"),
+                previewSignRequest("preview-sign-2", "GM from Sardonix"),
                 previewBunkerRequest(
                     request = BunkerRequestNip44Decrypt(
                         id = "preview-nip44-decrypt",

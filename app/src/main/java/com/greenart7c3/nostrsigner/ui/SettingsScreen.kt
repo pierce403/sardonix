@@ -100,6 +100,8 @@ import com.greenart7c3.nostrsigner.commonsui.one_minute
 import com.greenart7c3.nostrsigner.commonsui.one_minute_short
 import com.greenart7c3.nostrsigner.commonsui.one_week
 import com.greenart7c3.nostrsigner.commonsui.one_week_short
+import com.greenart7c3.nostrsigner.commonsui.privacy_policy
+import com.greenart7c3.nostrsigner.commonsui.privacy_policy_uri
 import com.greenart7c3.nostrsigner.commonsui.relays
 import com.greenart7c3.nostrsigner.commonsui.relays_subtitle
 import com.greenart7c3.nostrsigner.commonsui.security
@@ -341,13 +343,15 @@ private fun GeneralSection(
             onClick = onThemeClick,
         )
         SettingsDivider()
-        SettingsItem(
-            title = stringResource(Res.string.app_icon),
-            subtitle = "${stringResource(appIcon.style.labelRes)} · ${stringResource(appIcon.color.labelRes)}",
-            painter = rememberVectorPainter(AmberIcons.Filled.Apps),
-            onClick = { onNav(Route.AppIcon.route) },
-        )
-        SettingsDivider()
+        if (!BuildFlavorChecker.isPlayFlavor()) {
+            SettingsItem(
+                title = stringResource(Res.string.app_icon),
+                subtitle = "${stringResource(appIcon.style.labelRes)} · ${stringResource(appIcon.color.labelRes)}",
+                painter = rememberVectorPainter(AmberIcons.Filled.Apps),
+                onClick = { onNav(Route.AppIcon.route) },
+            )
+            SettingsDivider()
+        }
         SettingsItem(
             title = stringResource(Res.string.language),
             subtitle = stringResource(Res.string.language_subtitle),
@@ -381,12 +385,14 @@ private fun GeneralSection(
 @Composable
 private fun HelpSection(state: SettingsUiState, onNav: (String) -> Unit, modifier: Modifier = Modifier) {
     SettingsSection(title = stringResource(Res.string.settings_section_help), modifier = modifier) {
-        SettingsItem(
-            title = stringResource(Res.string.give_us_feedback),
-            subtitle = stringResource(Res.string.give_us_feedback_subtitle),
-            painter = rememberVectorPainter(AmberIcons.Filled.Feedback),
-            onClick = { onNav(Route.Feedback.route) },
-        )
+        if (!BuildFlavorChecker.isPlayFlavor()) {
+            SettingsItem(
+                title = stringResource(Res.string.give_us_feedback),
+                subtitle = stringResource(Res.string.give_us_feedback_subtitle),
+                painter = rememberVectorPainter(AmberIcons.Filled.Feedback),
+                onClick = { onNav(Route.Feedback.route) },
+            )
+        }
         if (state.canUpdate) {
             val version = state.availableVersion
             val updateColor = if (version != null) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onBackground
@@ -431,8 +437,13 @@ private fun VersionFooter(modifier: Modifier = Modifier) {
                 withLink(LinkAnnotation.Url(getStringBlocking(Res.string.amber_github_uri), styles = linkStyles)) {
                     append("${getStringBlocking(Res.string.source_code)}\n\n")
                 }
-                withLink(LinkAnnotation.Url(getStringBlocking(Res.string.support_development_uri), styles = linkStyles)) {
-                    append(getStringBlocking(Res.string.support_development))
+                withLink(LinkAnnotation.Url(getStringBlocking(Res.string.privacy_policy_uri), styles = linkStyles)) {
+                    append("${getStringBlocking(Res.string.privacy_policy)}\n\n")
+                }
+                if (!BuildFlavorChecker.isPlayFlavor()) {
+                    withLink(LinkAnnotation.Url(getStringBlocking(Res.string.support_development_uri), styles = linkStyles)) {
+                        append(getStringBlocking(Res.string.support_development))
+                    }
                 }
             }
             toAnnotatedString()

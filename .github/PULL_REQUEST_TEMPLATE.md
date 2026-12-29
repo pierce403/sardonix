@@ -50,7 +50,7 @@ Notes / screenshots:
 
 If "Drafted with AI assistance" is ticked, a human must have reviewed the
 whole diff and tested the app by hand on a device before this PR was opened.
-See [`CONTRIBUTING-WITH-AI.md`](https://github.com/greenart7c3/Amber/blob/master/CONTRIBUTING-WITH-AI.md).
+See [`CONTRIBUTING-WITH-AI.md`](https://github.com/pierce403/sardonix/blob/master/CONTRIBUTING-WITH-AI.md).
 
 ## License
 

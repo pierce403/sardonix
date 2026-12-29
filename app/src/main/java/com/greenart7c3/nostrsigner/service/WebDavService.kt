@@ -53,7 +53,7 @@ class WebDavService(
     private fun clientBuilderWithoutRelayLoggingOrDecryptCache(): OkHttpClient.Builder = OkHttpClient.Builder()
         .socketFactory(TaggedSocketFactory(SocketFactory.getDefault()))
         .addInterceptor(TaggingInterceptor())
-        .addInterceptor(DefaultContentTypeInterceptor("Amber/${BuildConfig.VERSION_NAME}"))
+        .addInterceptor(DefaultContentTypeInterceptor("Sardonix/${BuildConfig.VERSION_NAME}"))
 
     private fun routeThroughTor(builder: OkHttpClient.Builder) {
         check(relayClient.isSocksProxyAlive("127.0.0.1", settingsStore.settings.proxyPort)) {

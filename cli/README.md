@@ -9,7 +9,7 @@ your phone) decides every request with its normal approval and permission flow.
 
 ## Install
 
-Every [GitHub release](https://github.com/greenart7c3/Amber/releases) ships a
+When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonix/releases) will ship a
 self-contained archive for Linux, macOS and Windows with a trimmed Java runtime
 bundled — **no Java installation is required**.
 

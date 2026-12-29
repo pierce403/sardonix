@@ -23,7 +23,7 @@ private val CHECK_TIMEOUT = 30.seconds
 class UpdateCheckWorker(appContext: Context, workerParams: WorkerParameters) : CoroutineWorker(appContext, workerParams) {
 
     override suspend fun doWork(): Result {
-        if (BuildFlavorChecker.isOfflineFlavor() || BuildFlavorChecker.isFdroidBuild()) return Result.success()
+        if (BuildFlavorChecker.isOfflineFlavor() || BuildFlavorChecker.isFdroidBuild() || BuildFlavorChecker.isPlayFlavor()) return Result.success()
 
         val amber = applicationContext.amber
         if (amber.settings.killSwitch.value || !amber.settings.autoCheckUpdates) return Result.success()
@@ -53,7 +53,7 @@ class UpdateCheckWorker(appContext: Context, workerParams: WorkerParameters) : C
 
     companion object {
         fun schedule(context: Context) {
-            if (BuildFlavorChecker.isOfflineFlavor() || BuildFlavorChecker.isFdroidBuild()) return
+            if (BuildFlavorChecker.isOfflineFlavor() || BuildFlavorChecker.isFdroidBuild() || BuildFlavorChecker.isPlayFlavor()) return
 
             val periodicRequest = PeriodicWorkRequestBuilder<UpdateCheckWorker>(1, TimeUnit.DAYS)
                 .addTag("updateCheckWork")

@@ -2,15 +2,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="account_backup_tips_md" tools:ignore="Typos">
  ## キーのバックアップと安全に関するヒント
- 
+
 
 あなたのアカウントはシークレットキーで保護されています。このキーは **nsec1** から始まる長いランダムな文字列です。シークレットキーにアクセスできる人は、あなたのアイデンティティを使ってコンテンツを投稿できます。
- 
+
 
 - 信頼していないウェブサイトやソフトウェアにシークレットキーを入力**しないでください**。
- 
-- Amber の開発者がシークレットキーを尋ねることは**絶対に**ありません。
- 
+
+- Sardonix の開発者がシークレットキーを尋ねることは**絶対に**ありません。
+
 - アカウントを復元できるよう、シークレットキーの安全なバックアップを**必ず**保管してください。パスワードマネージャーの使用をお勧めします。
 </string>
     <string name="secret_key_copied_to_clipboard">シークレットキー (nsec) をクリップボードにコピーしました</string>
@@ -47,7 +47,7 @@
     <string name="show_qr_code">QR コードを表示</string>
     <string name="account_backup_tips3_md" tools:ignore="Typos">
  セキュリティをさらに強化するために、キーをパスワードで暗号化できます。このキーは **ncryptsec1** から始まり、パスワードなしでは使用できません。
- 
+
 
 パスワードを忘れると、キーを復元することはできません。
 </string>
@@ -77,31 +77,31 @@
     <string name="would_like_your_permission_to_read_your_public_key_and_sign_events_on_your_behalf">あなたの公開鍵を読み取り、あなたに代わってイベントに署名する許可を求めています</string>
     <string name="connect_through_your_orbot_setup_markdown">
  ## Orbot で Tor 接続する
- 
+
 
 1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) をインストール
- 
+
 2. Orbot を起動
- 
+
 3. Orbot で Socks ポートを確認（デフォルトは 9050）
- 
+
 4. 必要に応じて Orbot でポートを変更
- 
+
 5. この画面で Socks ポートを設定
- 
+
 6. 「有効化」ボタンを押して Orbot をプロキシとして使用
 </string>
     <string name="connect_through_your_orbot_setup_markdown2">
  1. [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android) をインストール
- 
+
 2. Orbot を起動
- 
+
 3. Orbot で Socks ポートを確認（デフォルトは 9050）
- 
+
 4. 必要に応じて Orbot でポートを変更
- 
+
 5. この画面で Socks ポートを設定
- 
+
 6. 「有効化」ボタンを押して Orbot をプロキシとして使用
 </string>
     <string name="orbot_socks_port">Orbot Socks ポート</string>
@@ -361,7 +361,7 @@
     <string name="psbt_decode_error">PSBT をデコードできませんでした: %1$s</string>
     <string name="signing_as">署名アカウント</string>
     <string name="content">コンテンツ</string>
-    <string name="amber_is_running_in_background">Amber はバックグラウンドで動作しています</string>
+    <string name="amber_is_running_in_background">Sardonix はバックグラウンドで動作しています</string>
     <string name="bunker_notifications">Bunker 通知</string>
     <string name="error_notifications">エラー通知</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Bunker リクエストの承認または拒否に関する通知。</string>
@@ -379,7 +379,7 @@
     <string name="privacy_mode">プライバシーモード</string>
     <string name="privacy_mode_description">ログ記録とアクティビティ統計を無効にします。オンにすると既存のログとアクティビティ履歴が削除されます。</string>
     <string name="load_app_icons">アプリのアイコンを読み込む</string>
-    <string name="load_app_icons_description">接続済みアプリのアイコンをインターネットからダウンロードします。オフにすると、Amber は代わりにアプリ名の頭文字を表示し、アイコンを一切ダウンロードしません。</string>
+    <string name="load_app_icons_description">接続済みアプリのアイコンをインターネットからダウンロードします。オフにすると、Sardonix は代わりにアプリ名の頭文字を表示し、アイコンを一切ダウンロードしません。</string>
     <string name="log_retention">ログの保持期間</string>
     <string name="log_retention_description">これより古いリレーとリクエストのログは削除されます</string>
     <string name="history_retention">アクティビティの保持期間</string>
@@ -541,16 +541,16 @@
     <string name="nsecbunker_description">このオプションでは nsecbunker を手動で追加し、Nostr Connect (NIP-46) に対応したアプリで使用できます</string>
     <string name="nostr_connect_qr_description">アプリが Nostr Connect QR コードを提供している場合はここからスキャンできます。通常このログイン方法はウェブアプリで提供されます。</string>
     <string name="nostr_connect_description">アプリが Nostr Connect URL を提供している場合はここに貼り付けてください。通常このログイン方法はウェブアプリで提供されます。</string>
-    <string name="new_app_description">通常 Nostr アプリには「Amber でログイン」オプションがあり、Amber を外部署名者として使用できます。そのボタンを押すと Amber が起動し、権限の承認を求められます。
+    <string name="new_app_description">通常 Nostr アプリには「Sardonix でログイン」オプションがあり、Sardonix を外部署名者として使用できます。そのボタンを押すと Sardonix が起動し、権限の承認を求められます。
 
-Amber を使用する他の方法もあります:</string>
+Sardonix を使用する他の方法もあります:</string>
     <string name="add_a_new_application">新しいアプリケーションを追加</string>
     <string name="shortcut_add_application">アプリを追加</string>
     <string name="account_backup">アカウントバックアップ</string>
     <string name="export_all_accounts_title">すべてのアカウントをエクスポート</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## 重要なセキュリティに関するお知らせ
 
-**すべての** Amber アカウントをエクスポートしようとしています。このファイルにはプライベートキーが含まれます。
+**すべての** Sardonix アカウントをエクスポートしようとしています。このファイルにはプライベートキーが含まれます。
 
 - 強力なパスワードでエクスポートファイルを**パスワード保護**してください
 - **安全に保管**してください — ウォレットと同様に扱ってください
@@ -628,7 +628,7 @@ Amber を使用する他の方法もあります:</string>
     <string name="confirm_pin">PIN を確認</string>
     <string name="enter_pin">PIN を入力</string>
     <string name="permission_needed">権限が必要です</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Amber を nsec bunker として使用するには通知が必要です。</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Sardonix を nsec bunker として使用するには通知が必要です。</string>
     <string name="allow">許可</string>
     <string name="deny">拒否</string>
     <string name="ask">確認する</string>
@@ -657,14 +657,14 @@ Amber を使用する他の方法もあります:</string>
     <string name="nickname">ニックネーム</string>
     <string name="continue_button">続行</string>
     <string name="permissions_and_connection">権限と接続</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Nostr プライベートキーで Amber を設定します。Nsec、Ncryptsec、Hex など異なる形式で入力できます。
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Nostr プライベートキーで Sardonix を設定します。Nsec、Ncryptsec、Hex など異なる形式で入力できます。
 QR コードからスキャンすることもできます。</string>
     <string name="check_the_code">コードを確認</string>
     <string name="edit_profile">プロフィールを編集</string>
     <string name="your_nostr_account_explainer">これはあなたの公開鍵です。Nostr であなたを見つけるために誰とでも共有できるユーザー名のようなものです:</string>
     <string name="congratulations_your_new_account_is_ready">おめでとうございます、新しいアカウントの準備ができました！
 </string>
-    <string name="your_account_is_ready_to_use">Amber に対応したアプリの使用を開始できます。必要なときに Amber が起動し、権限の確認を求めます。
+    <string name="your_account_is_ready_to_use">Sardonix に対応したアプリの使用を開始できます。必要なときに Sardonix が起動し、権限の確認を求めます。
 このビューでは有効な権限を持つすべてのアプリが表示されます。
 
 Android 向け Nostr アプリをすべて見つけるには</string>
@@ -722,9 +722,9 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="service_settings">サービス設定</string>
     <string name="stop_service">サービスを停止</string>
     <string name="start_service_on_boot">起動時にサービスを開始</string>
-    <string name="start_service_on_boot_description">有効にすると、デバイス起動後やアプリ更新後に Amber がバックグラウンドサービスを自動的に開始し、リモートログインと NIP-46 リクエストが継続して機能します。</string>
+    <string name="start_service_on_boot_description">有効にすると、デバイス起動後やアプリ更新後に Sardonix がバックグラウンドサービスを自動的に開始し、リモートログインと NIP-46 リクエストが継続して機能します。</string>
     <string name="profile_fetch_interval">プロフィール取得間隔</string>
-    <string name="profile_fetch_interval_description">Amberが更新されたプロフィールメタデータ(名前と画像)をリレーで確認する頻度</string>
+    <string name="profile_fetch_interval_description">Sardonixが更新されたプロフィールメタデータ(名前と画像)をリレーで確認する頻度</string>
     <string name="refresh_all_profiles">すべてのプロフィールを更新</string>
     <string name="refresh_all_profiles_description">すべてのアカウントの名前と画像を今すぐリレーから取得します</string>
     <string name="refreshing_profiles">プロフィールを更新中…</string>
@@ -781,7 +781,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="replace_app_message">既存の接続 '%1$s' を置き換えますか？置き換えると古いアプリケーションは機能しなくなります。</string>
     <string name="replace_connection">接続を置き換える</string>
     <string name="create_a_new_connection">新しい接続を作成</string>
-    <string name="network_permission_message">Relay/プロキシへの接続に失敗しました。Amber のネットワーク権限が有効か確認してください</string>
+    <string name="network_permission_message">Relay/プロキシへの接続に失敗しました。Sardonix のネットワーク権限が有効か確認してください</string>
     <string name="reconnect">再接続</string>
     <string name="of_connected_relays">%2$d 個中 %1$d 個の relay が接続中</string>
     <string name="relay_stat_sent">送信: %1$d</string>
@@ -795,9 +795,9 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="enable_kill_switch">キルスイッチを有効にする</string>
     <string name="disable_kill_switch">キルスイッチを無効にする</string>
     <string name="kill_switch_message">キルスイッチが有効です。リモートログインとプロフィール取得は機能しません</string>
-    <string name="kill_switch_settings_subtitle">Amberをすべてのリレーから切断します。リモートログインとプロフィール取得は機能しません</string>
+    <string name="kill_switch_settings_subtitle">Sardonixをすべてのリレーから切断します。リモートログインとプロフィール取得は機能しません</string>
     <string name="kill_switch_connect_title">キルスイッチを無効にしますか？</string>
-    <string name="kill_switch_connect_message">キルスイッチが有効のため、Amberはすべてのリレーから切断されています。この接続リクエストに応答するにはネットワークへの接続が必要です。キルスイッチを無効にしますか？</string>
+    <string name="kill_switch_connect_message">キルスイッチが有効のため、Sardonixはすべてのリレーから切断されています。この接続リクエストに応答するにはネットワークへの接続が必要です。キルスイッチを無効にしますか？</string>
     <string name="kill_switch_tile_label">キルスイッチ</string>
     <string name="kill_switch_tile_on">オン</string>
     <string name="kill_switch_tile_off">オフ</string>
@@ -807,12 +807,12 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="one_week">1 週間</string>
     <string name="delete_after">削除するまでの期間</string>
     <string name="crashreport_found">クラッシュレポートが見つかりました</string>
-    <string name="crash_report_send_prompt">最近のクラッシュレポートを暗号化された DM で Amber に送信しますか？あなたのアカウントから送信すると開発者にあなたの公開鍵が表示され、返信を受け取れます。使い捨ての鍵で匿名で送信することもできます。</string>
-    <string name="copy_crash_report_to_clipboard">クラッシュレポートをクリップボードにコピーして、クライアントを開いて Amber に送信しますか？</string>
+    <string name="crash_report_send_prompt">最近のクラッシュレポートを暗号化された DM で Amber (upstream maintainer) に送信しますか？あなたのアカウントから送信すると開発者にあなたの公開鍵が表示され、返信を受け取れます。使い捨ての鍵で匿名で送信することもできます。</string>
+    <string name="copy_crash_report_to_clipboard">クラッシュレポートをクリップボードにコピーして、クライアントを開いて Amber (upstream maintainer) に送信しますか？</string>
     <string name="crashreport_found_send">送信する</string>
     <string name="crash_report_send_anonymously">匿名で送信</string>
     <string name="invalid_intent_title">無効なリクエスト</string>
-    <string name="invalid_intent_body">Amber が不正な nostrsigner リクエストを受け取り、処理できません。この問題をクライアント開発者に報告してください。</string>
+    <string name="invalid_intent_body">Sardonix が不正な nostrsigner リクエストを受け取り、処理できません。この問題をクライアント開発者に報告してください。</string>
     <string name="invalid_intent_close_app">アプリを閉じる</string>
     <string name="event_kind_14">ダイレクトメッセージ</string>
     <string name="wants_to_encrypt_with"> %1$s を %2$s で暗号化しようとしています</string>
@@ -862,13 +862,13 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="relays_used">使用中の relay</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">キーが生成されるまでアプリを離れないでください</string>
     <string name="status_detail">ステータス詳細</string>
-    <string name="amber_is_a_free_and_open_source_project">Amber は無料のオープンソースプロジェクトです
+    <string name="amber_is_a_free_and_open_source_project">Sardonix は無料のオープンソースプロジェクトです
 </string>
     <string name="report_missing_event_kind_translation">イベントカインドの翻訳が不足していることを報告</string>
     <string name="translation_report_title">翻訳不足レポート</string>
     <string name="translation_report_send">送信する</string>
-    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">この翻訳不足レポートを DM で Amber に送信しますか？送信前にメッセージを編集できます。</string>
-    <string name="copy_translation_report_to_clipboard">この翻訳不足レポートをクリップボードにコピーして、クライアントを開いて Amber に送信しますか？送信前にメッセージを編集できます。</string>
+    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">この翻訳不足レポートを DM で Amber (upstream maintainer) に送信しますか？送信前にメッセージを編集できます。</string>
+    <string name="copy_translation_report_to_clipboard">この翻訳不足レポートをクリップボードにコピーして、クライアントを開いて Amber (upstream maintainer) に送信しますか？送信前にメッセージを編集できます。</string>
     <string name="account_picture">アカウント画像</string>
     <string name="encrypt_and_copy_to_clipboard">暗号化してクリップボードにコピー</string>
     <string name="encrypt_and_show_qr_code">暗号化して QR コードを表示</string>
@@ -914,7 +914,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
 対処方法:
 • nsec（プライベートキー）がバックアップされている場合は、影響を受けるアカウントからログアウトして再ログインしてください — 新しい動作するキーが作成されます。
 • デバイスメーカーからシステムファームウェアのアップデートを確認してください。修正される可能性があります。
-• Amber をアンインストールしないでください。アプリをインストールしたままにしておくと、ファームウェアアップデートがリリースされた場合に復元できる可能性が残ります。</string>
+• Sardonix をアンインストールしないでください。アプリをインストールしたままにしておくと、ファームウェアアップデートがリリースされた場合に復元できる可能性が残ります。</string>
     <string name="event_kind_31124">現在のペットの状態</string>
     <string name="event_kind_31125">オーナープロフィール</string>
     <string name="event_kind_14921">ペット記録</string>
@@ -944,7 +944,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="event_kind_4455">キー転送</string>
     <string name="event_kind_4454">クライアントキーアナウンス</string>
     <string name="applications_backup">アプリケーションバックアップ</string>
-    <string name="applications_backup_explainer">有効にすると、Amber は接続されたアプリケーションとその権限の暗号化されたコピーを 1 日 1 回 relay に公開します。これにより新しいデバイスで復元できます。バックアップを復号できるのはあなただけです。</string>
+    <string name="applications_backup_explainer">有効にすると、Sardonix は接続されたアプリケーションとその権限の暗号化されたコピーを 1 日 1 回 relay に公開します。これにより新しいデバイスで復元できます。バックアップを復号できるのはあなただけです。</string>
     <string name="backup_now">今すぐバックアップ</string>
     <string name="restore_from_relays">Relay から復元</string>
     <string name="restore_confirm_title">アプリケーションを復元しますか？</string>
@@ -980,8 +980,8 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="give_us_feedback_subtitle">バグを報告または機能をリクエスト</string>
     <string name="update_settings_subtitle">新しいバージョンを確認</string>
     <string name="require_unlocked_device">キーアクセスにデバイスのロック解除を要求する</string>
-    <string name="require_unlocked_device_description">有効にすると、保存されたアカウントキーを復号化するために使用されるKeystoreキーは、デバイスがロックされている間は使用できなくなります。これにより、画面がロックされている間にAmberのプロセスで実行されているコードがキーを復号化するのを防ぎます。注：これにより、デバイスがロックされている間、バックグラウンドでのNIP-46署名が無効になります。これを切り替えるには、すべての保存されたキーの再暗号化が必要です。</string>
-    <string name="require_unlocked_device_legacy_note">Android 8 では Keystore 自体はこれを強制できません。デバイスのロック中、Amber は引き続きキーの使用を拒否しますが、保護はソフトウェアのみによるものです。</string>
+    <string name="require_unlocked_device_description">有効にすると、保存されたアカウントキーを復号化するために使用されるKeystoreキーは、デバイスがロックされている間は使用できなくなります。これにより、画面がロックされている間にSardonixのプロセスで実行されているコードがキーを復号化するのを防ぎます。注：これにより、デバイスがロックされている間、バックグラウンドでのNIP-46署名が無効になります。これを切り替えるには、すべての保存されたキーの再暗号化が必要です。</string>
+    <string name="require_unlocked_device_legacy_note">Android 8 では Keystore 自体はこれを強制できません。デバイスのロック中、Sardonix は引き続きキーの使用を拒否しますが、保護はソフトウェアのみによるものです。</string>
     <string name="require_unlocked_device_updating">保存されたすべてのキーを再暗号化しています…</string>
     <string name="require_unlocked_device_do_not_close">処理が完了するまで、アプリを閉じたり画面をロックしたりしないでください。</string>
     <string name="insecure_relay_warning">公開インターネットを介した安全でない（クリアテキスト、ws://）リレーは、NIP-46のメタデータと暗号文をネットワークオブザーバーにさらします。wss://を優先するか、.onion / ローカルネットワークリレーの場合のみws://を使用してください。</string>
@@ -1015,7 +1015,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="theme_dark">ダーク</string>
     <string name="theme_amoled">AMOLEDブラック</string>
     <string name="camera_permission_required">カメラの権限が必要です</string>
-    <string name="camera_permission_required_message">AmberでQRコードをスキャンするにはカメラの権限が必要です。アプリの設定で許可してください。</string>
+    <string name="camera_permission_required_message">SardonixでQRコードをスキャンするにはカメラの権限が必要です。アプリの設定で許可してください。</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">生の JSON</string>
     <string name="data_copied_to_the_clipboard">データをクリップボードにコピーしました</string>
@@ -1229,7 +1229,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="d_socket_name_unverified">このツールは名前を自分で決めており、Amber はそれを確認できません。いま自分で起動した場合にのみ承認してください。</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">アカウントは以前のアプリにあります</string>
-    <string name="offline_previous_install_body">Amber Offline は別のアプリになったため、空の状態で起動しました。アカウントは以前にインストールした Amber アプリに残っています。そのアプリを開いてバックアップをエクスポートし、ここで「バックアップから復元」を使ってください。その後、古いアプリはアンインストールできます。</string>
+    <string name="offline_previous_install_body">Sardonix Offline は別のアプリになったため、空の状態で起動しました。アカウントは以前にインストールした Sardonix アプリに残っています。そのアプリを開いてバックアップをエクスポートし、ここで「バックアップから復元」を使ってください。その後、古いアプリはアンインストールできます。</string>
     <string name="offline_previous_install_open">以前のアプリを開く</string>
     <string name="response_too_large_for_intent">応答が大きすぎてアプリに返送できません。アプリが NIP-55 の大容量ペイロードに対応している必要があります。</string>
     <string name="response_too_large_for_clipboard">結果が大きすぎてクリップボードにコピーできません。</string>
@@ -1253,7 +1253,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="d_change_passphrase_disables_hello">パスフレーズを変更すると、再度有効にするまで Windows Hello でのロック解除はオフになります。</string>
     <string name="bunker_proxy_login_button">バンカープロキシとしてログイン</string>
     <string name="bunker_proxy_title">バンカープロキシ</string>
-    <string name="bunker_proxy_description">Amber はすべての署名リクエストをリモートの NIP-46 バンカーに転送します。承認プロンプトは表示されず、リモートバンカーが唯一の承認元となります。</string>
+    <string name="bunker_proxy_description">Sardonix はすべての署名リクエストをリモートの NIP-46 バンカーに転送します。承認プロンプトは表示されず、リモートバンカーが唯一の承認元となります。</string>
     <string name="bunker_proxy_offline_unsupported">バンカープロキシログインにはネットワーク接続が必要であり、オフライン版では利用できません。</string>
     <string name="bunker_proxy_tab_paste_uri">バンカー URI を貼り付け</string>
     <string name="bunker_proxy_tab_generate">URI を生成</string>
@@ -1263,7 +1263,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="bunker_proxy_connect_failed">バンカーへの接続に失敗しました</string>
     <string name="bunker_proxy_no_pubkey">バンカーから公開鍵が返されませんでした</string>
     <string name="bunker_proxy_connecting">バンカーに接続中…</string>
-    <string name="bunker_proxy_generate_explanation">バンカーでこの URI を開き、Amber がプロキシとして動作することを許可してください。バンカー側で承認したら、ここに戻って「接続を待機」をタップしてください。</string>
+    <string name="bunker_proxy_generate_explanation">バンカーでこの URI を開き、Sardonix がプロキシとして動作することを許可してください。バンカー側で承認したら、ここに戻って「接続を待機」をタップしてください。</string>
     <string name="bunker_proxy_wait_for_connect">接続を待機</string>
     <string name="app_icon">アプリアイコン</string>
     <string name="app_icon_style">スタイル</string>
@@ -1287,8 +1287,8 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="active_relay_bunker_proxy">バンカープロキシ · %1$s</string>
     <string name="auto_sign_notifications">自動署名の通知</string>
     <string name="auto_sign_notifications_subtitle">アプリがリクエストを自動署名したときに通知する</string>
-    <string name="auto_sign_notifications_description">記憶された権限で Amber がリクエストを自動署名するたびに通知を表示します。不要な接続に気付くのに役立ちます。</string>
-    <string name="auto_sign_notifications_channel_description">Amber がリクエストを自動署名したときに表示される通知</string>
+    <string name="auto_sign_notifications_description">記憶された権限で Sardonix がリクエストを自動署名するたびに通知を表示します。不要な接続に気付くのに役立ちます。</string>
+    <string name="auto_sign_notifications_channel_description">Sardonix がリクエストを自動署名したときに表示される通知</string>
     <string name="auto_sign_filter_mode">イベント kind フィルター</string>
     <string name="auto_sign_mode_all_except_muted">ミュート以外すべて</string>
     <string name="auto_sign_mode_only_selected">選択したもののみ</string>
@@ -1315,7 +1315,7 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="auto_signed_request_count">自動署名: %1$s (%2$d回)</string>
     <string name="auto_signed_summary">%1$d 件の自動署名リクエスト</string>
     <string name="local_network_permission_title">ローカルネットワークへのアクセスを許可しますか？</string>
-    <string name="local_network_permission_message">%1$s はローカルネットワーク上にあります。Amber がローカルネットワーク上のデバイスに接続することを許可するまで、Android によって接続がブロックされます。</string>
+    <string name="local_network_permission_message">%1$s はローカルネットワーク上にあります。Sardonix がローカルネットワーク上のデバイスに接続することを許可するまで、Android によって接続がブロックされます。</string>
     <string name="local_network_permission_required">ローカルネットワークへのアクセスが必要です</string>
     <string name="local_network_permission_required_message">%1$s に接続するにはローカルネットワークへのアクセスが必要です。アプリの設定の「権限」で許可してください。</string>
     <string name="restore_from_backup">バックアップから復元</string>
@@ -1332,8 +1332,8 @@ Android 向け Nostr アプリをすべて見つけるには</string>
     <string name="backup_select_none">選択を解除</string>
     <string name="backup_accounts_found">%2$s に %1$d 件の暗号化アカウントが見つかりました</string>
     <string name="backup_error_empty">選択されたバックアップファイルは空です。</string>
-    <string name="backup_error_too_large">選択されたファイルは Amber バックアップとしては大きすぎます。</string>
-    <string name="backup_error_invalid_format">選択されたファイルは有効な Amber 暗号化バックアップ (.jsonl または .ncryptsec) ではありません。</string>
+    <string name="backup_error_too_large">選択されたファイルは Sardonix バックアップとしては大きすぎます。</string>
+    <string name="backup_error_invalid_format">選択されたファイルは有効な Sardonix 暗号化バックアップ (.jsonl または .ncryptsec) ではありません。</string>
     <string name="backup_error_unsupported_version">サポートされていないバックアップバージョン: %1$s。</string>
     <string name="backup_error_wrong_password">バックアップを復号できませんでした。パスワードを確認してもう一度お試しください。</string>
     <string name="backup_error_read_failed">選択されたファイルを読み取れませんでした: %1$s</string>

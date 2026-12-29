@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="account_backup_tips_md" tools:ignore="Typos">## 密钥备份和安全提示 
+    <string name="account_backup_tips_md" tools:ignore="Typos">## 密钥备份和安全提示
 
-您的账户由私钥保障。私钥是以 **nsec1** 开头的随机长字符串。任何可以访问您的私钥的人都可以使用您的身份发布内容。 
+您的账户由私钥保障。私钥是以 **nsec1** 开头的随机长字符串。任何可以访问您的私钥的人都可以使用您的身份发布内容。
 
-- **不要**把你的私钥填进任何您无法信任的网站或软件。 
-- Amber 的开发者**永远**不会索要您的私钥。 
+- **不要**把你的私钥填进任何您无法信任的网站或软件。
+- Sardonix 的开发者**永远**不会索要您的私钥。
 - 为了能恢复您的账户**务必**保存好您的私钥安全备份。我们建议使用密码管理器。</string>
     <string name="secret_key_copied_to_clipboard">私钥 (nsec) 已复制到剪贴板</string>
     <string name="biometric_authentication_failed">身份验证失败</string>
@@ -41,7 +41,7 @@
     <string name="show_qr_code">显示二维码</string>
     <string name="account_backup_tips3_md" tools:ignore="Typos">
  为了增强安全性，您可以使用密码加密您的密钥。此密钥以 **ncryptsec1** 开头，没有密码将无法使用。
- 
+
 
 如果您忘记密码，将无法恢复您的密钥。
 </string>
@@ -71,31 +71,31 @@
     <string name="would_like_your_permission_to_read_your_public_key_and_sign_events_on_your_behalf">想要获取权限读取公钥并签署事件</string>
     <string name="connect_through_your_orbot_setup_markdown">
  ## 通过 Tor 使用 Orbot 连接
- 
+
 
 1. 安装 [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
- 
+
 2. 启动 Orbot
- 
+
 3. 在 Orbot 中，检查 Socks 端口。默认使用 9050
- 
+
 4. 如有必要，在 Orbot 中更改端口
- 
+
 5. 在此界面中配置 Socks 端口
- 
+
 6. 按下"激活"按钮以将 Orbot 用作代理
 </string>
     <string name="connect_through_your_orbot_setup_markdown2">
  1. 安装 [Orbot](https://play.google.com/store/apps/details?id=org.torproject.android)
- 
+
 2. 启动 Orbot
- 
+
 3. 在 Orbot 中，检查 Socks 端口。默认使用 9050
- 
+
 4. 如有必要，在 Orbot 中更改端口
- 
+
 5. 在此界面中配置 Socks 端口
- 
+
 6. 按下"激活"按钮以将 Orbot 用作代理
 </string>
     <string name="orbot_socks_port">Orbot SOCKS 端口</string>
@@ -355,7 +355,7 @@
     <string name="psbt_decode_error">无法解码 PSBT：%1$s</string>
     <string name="signing_as">签署为</string>
     <string name="content">内容</string>
-    <string name="amber_is_running_in_background">Amber 正在后台运行</string>
+    <string name="amber_is_running_in_background">Sardonix 正在后台运行</string>
     <string name="bunker_notifications">Bunker 通知</string>
     <string name="error_notifications">错误通知</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Bunker 请求核查通知</string>
@@ -373,7 +373,7 @@
     <string name="privacy_mode">隐私模式</string>
     <string name="privacy_mode_description">禁用日志和活动统计。开启时将删除现有日志和活动历史。</string>
     <string name="load_app_icons">加载应用图标</string>
-    <string name="load_app_icons_description">从互联网下载已连接应用的图标。关闭后，Amber 将改为显示应用名称的首字母，不会下载任何图标。</string>
+    <string name="load_app_icons_description">从互联网下载已连接应用的图标。关闭后，Sardonix 将改为显示应用名称的首字母，不会下载任何图标。</string>
     <string name="log_retention">日志保留时间</string>
     <string name="log_retention_description">早于此时间的中继和请求日志将被删除</string>
     <string name="history_retention">活动保留时间</string>
@@ -535,16 +535,16 @@
     <string name="nsecbunker_description">该选项允许手动添加 nsecBunker 并使用任何支持 Nostr Connect (NIP-46) 的应用</string>
     <string name="nostr_connect_qr_description">如果应用提供了一个 Nostr Connect 二维码则可以在此扫描它。通常这种登录方式在网页应用中使用。</string>
     <string name="nostr_connect_description">如果应用提供了一个 Nostr Connect 链接则可以在此粘贴它。通常这种登录方式在网页应用中使用。</string>
-    <string name="new_app_description">Nostr 应用通常的「使用 Amber 登录」选项允许使用 Amber 作为外部签名器；当使用这个选项的时候会启动 Amber 并要求批复一些权限。
+    <string name="new_app_description">Nostr 应用通常的「使用 Sardonix 登录」选项允许使用 Sardonix 作为外部签名器；当使用这个选项的时候会启动 Sardonix 并要求批复一些权限。
 
-但还有其他方式来使用 Amber：</string>
+但还有其他方式来使用 Sardonix：</string>
     <string name="add_a_new_application">添加新应用</string>
     <string name="shortcut_add_application">添加应用</string>
     <string name="account_backup">账户备份</string>
     <string name="export_all_accounts_title">导出所有账户</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## 重要安全提示
 
-您即将导出**所有**Amber 账户。 该文件将包含您的私钥。
+您即将导出**所有**Sardonix 账户。 该文件将包含您的私钥。
 
 - 请**使用强密码保护**导出文件
 - **安全存储** - 把它当作钱包一样保管
@@ -622,7 +622,7 @@
     <string name="confirm_pin">确认 Pin</string>
     <string name="enter_pin">输入 PIN</string>
     <string name="permission_needed">需要权限</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">使用 Amber 作为 nsecBunker 时需要启用通知</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">使用 Sardonix 作为 nsecBunker 时需要启用通知</string>
     <string name="allow">允许</string>
     <string name="deny">拒绝</string>
     <string name="ask">询问</string>
@@ -651,14 +651,14 @@
     <string name="nickname">昵称</string>
     <string name="continue_button">继续</string>
     <string name="permissions_and_connection">权限与连接</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">使用 Nostr 私钥来设置 Amber。可输入：Nsec、Ncryptsec 或 Hex 私钥。
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">使用 Nostr 私钥来设置 Sardonix。可输入：Nsec、Ncryptsec 或 Hex 私钥。
 也可以通过二维码扫猫读取。</string>
     <string name="check_the_code">检查代码</string>
     <string name="edit_profile">编辑资料</string>
     <string name="your_nostr_account_explainer">这是可供共享的账户公钥，便于他人在 Nostr 中找到你。</string>
     <string name="congratulations_your_new_account_is_ready">大功告成！新账户已准备就绪！
 </string>
-    <string name="your_account_is_ready_to_use">现在可以开始通过 Amber 来使用 Nostr 应用，当需要时 Amber 会启动并去请求批复权限。
+    <string name="your_account_is_ready_to_use">现在可以开始通过 Sardonix 来使用 Nostr 应用，当需要时 Sardonix 会启动并去请求批复权限。
 该界面下能够找到所有拥有活动权限的应用。
 
 前往发现所有 Nostr 应用：</string>
@@ -716,9 +716,9 @@
     <string name="service_settings">服务设置</string>
     <string name="stop_service">停止服务</string>
     <string name="start_service_on_boot">开启时启动服务</string>
-    <string name="start_service_on_boot_description">启用后，Amber将在设备启动后或应用更新后自动启动后台服务，可以使远程登录和 NIP-46 请求继续保持运行。</string>
+    <string name="start_service_on_boot_description">启用后，Sardonix将在设备启动后或应用更新后自动启动后台服务，可以使远程登录和 NIP-46 请求继续保持运行。</string>
     <string name="profile_fetch_interval">个人资料获取间隔</string>
-    <string name="profile_fetch_interval_description">Amber 检查中继以获取更新的个人资料元数据(名称和图片)的频率</string>
+    <string name="profile_fetch_interval_description">Sardonix 检查中继以获取更新的个人资料元数据(名称和图片)的频率</string>
     <string name="refresh_all_profiles">刷新所有个人资料</string>
     <string name="refresh_all_profiles_description">立即从中继获取所有账户的名称和图片</string>
     <string name="refreshing_profiles">正在刷新个人资料…</string>
@@ -775,7 +775,7 @@
     <string name="replace_app_message">确定要替换已经存在的链接「%1$s」吗？如果选择替换已有链接，旧应用将会停止工作。</string>
     <string name="replace_connection">替换连接</string>
     <string name="create_a_new_connection">创建新连接</string>
-    <string name="network_permission_message">无法连接到中继或代理，请检查是否授予了 Amber 网络权限。</string>
+    <string name="network_permission_message">无法连接到中继或代理，请检查是否授予了 Sardonix 网络权限。</string>
     <string name="reconnect">重新连接</string>
     <string name="of_connected_relays">已连接中继：%1$d/%2$d</string>
     <string name="relay_stat_sent">已发送：%1$d</string>
@@ -789,9 +789,9 @@
     <string name="enable_kill_switch">启用 Kill Switch</string>
     <string name="disable_kill_switch">禁用 Kill Switch</string>
     <string name="kill_switch_message">Kill Switch 已启用，远程登录和资料获取将无法使用</string>
-    <string name="kill_switch_settings_subtitle">将 Amber 与所有中继断开连接。远程登录和资料获取将无法使用</string>
+    <string name="kill_switch_settings_subtitle">将 Sardonix 与所有中继断开连接。远程登录和资料获取将无法使用</string>
     <string name="kill_switch_connect_title">禁用 Kill Switch？</string>
-    <string name="kill_switch_connect_message">Kill Switch 已启用，Amber 已与所有中继断开连接。回应此连接请求需要网络访问。是否禁用 Kill Switch？</string>
+    <string name="kill_switch_connect_message">Kill Switch 已启用，Sardonix 已与所有中继断开连接。回应此连接请求需要网络访问。是否禁用 Kill Switch？</string>
     <string name="kill_switch_tile_label">Kill Switch</string>
     <string name="kill_switch_tile_on">开启</string>
     <string name="kill_switch_tile_off">关闭</string>
@@ -801,12 +801,12 @@
     <string name="one_week">一周</string>
     <string name="delete_after">删除于</string>
     <string name="crashreport_found">找到崩溃报告</string>
-    <string name="crash_report_send_prompt">是否要通过加密私信将最近的崩溃报告发送给 Amber？从您的账户发送，开发者会看到您的公钥并可以回复您；或者使用一次性密钥匿名发送。</string>
-    <string name="copy_crash_report_to_clipboard">想要复制崩溃报告到剪贴板并打开客户端发送给 Amber 吗？</string>
+    <string name="crash_report_send_prompt">是否要通过加密私信将最近的崩溃报告发送给 Amber (upstream maintainer)？从您的账户发送，开发者会看到您的公钥并可以回复您；或者使用一次性密钥匿名发送。</string>
+    <string name="copy_crash_report_to_clipboard">想要复制崩溃报告到剪贴板并打开客户端发送给 Amber (upstream maintainer) 吗？</string>
     <string name="crashreport_found_send">发送</string>
     <string name="crash_report_send_anonymously">匿名发送</string>
     <string name="invalid_intent_title">无效的请求</string>
-    <string name="invalid_intent_body">Amber 收到了一个无法处理的错误格式 Nostr 签名器请求。请联系客户端开发者报告此问题。</string>
+    <string name="invalid_intent_body">Sardonix 收到了一个无法处理的错误格式 Nostr 签名器请求。请联系客户端开发者报告此问题。</string>
     <string name="invalid_intent_close_app">关闭应用</string>
     <string name="event_kind_14">私信</string>
     <string name="wants_to_encrypt_with"> 将要使用 %2$s 加密 %1$s</string>
@@ -856,12 +856,12 @@
     <string name="relays_used">已使用的中继</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">在密钥生成之前不要离开应用</string>
     <string name="status_detail">状态详情</string>
-    <string name="amber_is_a_free_and_open_source_project">Amber 是一个自由且开放源代码的项目</string>
+    <string name="amber_is_a_free_and_open_source_project">Sardonix 是一个自由且开放源代码的项目</string>
     <string name="report_missing_event_kind_translation">报告缺失的事件类型翻译</string>
     <string name="translation_report_title">报告译文缺失</string>
     <string name="translation_report_send">发送</string>
-    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">您想要将此译文缺失报告通过消息发送给 Amber 吗？您可以在发送之前编辑此消息。</string>
-    <string name="copy_translation_report_to_clipboard">您想要将此译文缺失报告复制到剪贴板并打开客户端发送给 Amber 吗？你可以在发送之前编辑此消息。</string>
+    <string name="would_you_like_to_send_the_translation_report_to_amber_in_a_dm">您想要将此译文缺失报告通过消息发送给 Amber (upstream maintainer) 吗？您可以在发送之前编辑此消息。</string>
+    <string name="copy_translation_report_to_clipboard">您想要将此译文缺失报告复制到剪贴板并打开客户端发送给 Amber (upstream maintainer) 吗？你可以在发送之前编辑此消息。</string>
     <string name="account_picture">账户资料图片</string>
     <string name="encrypt_and_copy_to_clipboard">加密并复制到剪贴板</string>
     <string name="encrypt_and_show_qr_code">加密并显示二维码</string>
@@ -907,7 +907,7 @@
 你能做什么：
 •如果您已备份了 nsec（私钥），请先退出受影响的账户然后重新登录以生成一个新的有效密钥。
 •从设备制造商获取系统固件更新，可能会得到修复。
-•不要卸载 Amber；保留好应用以便于在获得固件更新后恢复账户访问。</string>
+•不要卸载 Sardonix；保留好应用以便于在获得固件更新后恢复账户访问。</string>
     <string name="event_kind_31124">当前宠物状态</string>
     <string name="event_kind_31125">所有者个人资料</string>
     <string name="event_kind_14921">宠物记录</string>
@@ -937,7 +937,7 @@
     <string name="event_kind_4455">密钥转移</string>
     <string name="event_kind_4454">客户端密钥宣告</string>
     <string name="applications_backup">应用备份</string>
-    <string name="applications_backup_explainer">启用后，Amber 每天将您已连接的应用及其权限的加密副本发布到 relay，以便您在新设备上恢复。只有您才能解密此备份。</string>
+    <string name="applications_backup_explainer">启用后，Sardonix 每天将您已连接的应用及其权限的加密副本发布到 relay，以便您在新设备上恢复。只有您才能解密此备份。</string>
     <string name="backup_now">立即备份</string>
     <string name="restore_from_relays">从 relay 恢复</string>
     <string name="restore_confirm_title">恢复应用？</string>
@@ -973,8 +973,8 @@
     <string name="give_us_feedback_subtitle">报告错误或请求功能</string>
     <string name="update_settings_subtitle">检查新版本</string>
     <string name="require_unlocked_device">访问密钥需要解锁设备</string>
-    <string name="require_unlocked_device_description">启用后，在设备锁定期间，将无法使用用于解密存储的帐户密钥的密钥库密钥。这可以防止在屏幕锁定期间 Amber 进程中运行的任何代码解密您的密钥。注意：这会在设备锁定期间禁用后台 NIP-46 签名。切换此设置需要重新加密所有存储的密钥。</string>
-    <string name="require_unlocked_device_legacy_note">在 Android 8 上，密钥库本身无法强制执行此设置。设备锁定期间，Amber 仍会拒绝使用您的密钥，但这种保护仅由软件实现。</string>
+    <string name="require_unlocked_device_description">启用后，在设备锁定期间，将无法使用用于解密存储的帐户密钥的密钥库密钥。这可以防止在屏幕锁定期间 Sardonix 进程中运行的任何代码解密您的密钥。注意：这会在设备锁定期间禁用后台 NIP-46 签名。切换此设置需要重新加密所有存储的密钥。</string>
+    <string name="require_unlocked_device_legacy_note">在 Android 8 上，密钥库本身无法强制执行此设置。设备锁定期间，Sardonix 仍会拒绝使用您的密钥，但这种保护仅由软件实现。</string>
     <string name="require_unlocked_device_updating">正在重新加密所有存储的密钥…</string>
     <string name="require_unlocked_device_do_not_close">在此完成之前，请不要关闭应用或锁定屏幕。</string>
     <string name="insecure_relay_warning">通过公共互联网进行的不安全（明文，ws://）中继会将 NIP-46 元数据和密文暴露给网络观察者。建议优先使用 wss://，或仅对 .onion / 本地网络中继使用 ws://。</string>
@@ -1008,7 +1008,7 @@
     <string name="theme_dark">深色</string>
     <string name="theme_amoled">AMOLED 纯黑</string>
     <string name="camera_permission_required">需要相机权限</string>
-    <string name="camera_permission_required_message">Amber 需要相机权限才能扫描二维码。请在应用设置中允许。</string>
+    <string name="camera_permission_required_message">Sardonix 需要相机权限才能扫描二维码。请在应用设置中允许。</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">原始 JSON</string>
     <string name="data_copied_to_the_clipboard">数据已复制到剪贴版</string>
@@ -1222,7 +1222,7 @@
     <string name="d_socket_name_unverified">此工具的名称由其自行设定，Amber 无法验证。仅当您刚刚启动它时才批准。</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">你的账户在之前的应用里</string>
-    <string name="offline_previous_install_body">Amber Offline 现在是独立的应用，因此启动后是空的。你的账户仍在之前安装的 Amber 应用里：打开它，在那里导出备份，然后在这里使用「从备份恢复」。之后你就可以卸载旧应用了。</string>
+    <string name="offline_previous_install_body">Sardonix Offline 现在是独立的应用，因此启动后是空的。你的账户仍在之前安装的 Sardonix 应用里：打开它，在那里导出备份，然后在这里使用「从备份恢复」。之后你就可以卸载旧应用了。</string>
     <string name="offline_previous_install_open">打开之前的应用</string>
     <string name="response_too_large_for_intent">响应内容过大，无法返回给应用。该应用需要支持 NIP-55 大负载传输。</string>
     <string name="response_too_large_for_clipboard">结果内容过大，无法复制到剪贴板。</string>
@@ -1246,7 +1246,7 @@
     <string name="d_change_passphrase_disables_hello">更改密码短语会关闭 Windows Hello 解锁，直到您重新启用为止。</string>
     <string name="bunker_proxy_login_button">以 Bunker 代理身份登录</string>
     <string name="bunker_proxy_title">Bunker 代理</string>
-    <string name="bunker_proxy_description">Amber 会将所有签名请求转发至远程 NIP-46 Bunker，不会显示批准提示——远程 Bunker 是唯一的授权方。</string>
+    <string name="bunker_proxy_description">Sardonix 会将所有签名请求转发至远程 NIP-46 Bunker，不会显示批准提示——远程 Bunker 是唯一的授权方。</string>
     <string name="bunker_proxy_offline_unsupported">以 Bunker 代理身份登录需要网络连接，离线版本不支持此功能。</string>
     <string name="bunker_proxy_tab_paste_uri">粘贴 Bunker URI</string>
     <string name="bunker_proxy_tab_generate">生成 URI</string>
@@ -1256,7 +1256,7 @@
     <string name="bunker_proxy_connect_failed">连接 Bunker 失败</string>
     <string name="bunker_proxy_no_pubkey">Bunker 未返回公钥</string>
     <string name="bunker_proxy_connecting">正在连接到 Bunker…</string>
-    <string name="bunker_proxy_generate_explanation">在您的 Bunker 中打开此 URI 以授权 Amber 作为其代理。在 Bunker 中批准后，返回此处并点击“等待连接”。</string>
+    <string name="bunker_proxy_generate_explanation">在您的 Bunker 中打开此 URI 以授权 Sardonix 作为其代理。在 Bunker 中批准后，返回此处并点击“等待连接”。</string>
     <string name="bunker_proxy_wait_for_connect">等待连接</string>
     <string name="app_icon">应用图标</string>
     <string name="app_icon_style">样式</string>
@@ -1280,8 +1280,8 @@
     <string name="active_relay_bunker_proxy">Bunker 代理 · %1$s</string>
     <string name="auto_sign_notifications">自动签名通知</string>
     <string name="auto_sign_notifications_subtitle">应用自动签名请求时发送通知</string>
-    <string name="auto_sign_notifications_description">每当 Amber 使用已记住的权限自动签名请求时显示通知。有助于发现不需要的连接。</string>
-    <string name="auto_sign_notifications_channel_description">Amber 自动签名请求时显示的通知</string>
+    <string name="auto_sign_notifications_description">每当 Sardonix 使用已记住的权限自动签名请求时显示通知。有助于发现不需要的连接。</string>
+    <string name="auto_sign_notifications_channel_description">Sardonix 自动签名请求时显示的通知</string>
     <string name="auto_sign_filter_mode">事件类型过滤</string>
     <string name="auto_sign_mode_all_except_muted">除已静音外全部</string>
     <string name="auto_sign_mode_only_selected">仅选定类型</string>
@@ -1308,9 +1308,9 @@
     <string name="auto_signed_request_count">已自动签名：%1$s（%2$d 次）</string>
     <string name="auto_signed_summary">%1$d 个自动签名请求</string>
     <string name="local_network_permission_title">允许访问本地网络？</string>
-    <string name="local_network_permission_message">%1$s 位于你的本地网络中。在你允许 Amber 访问本地网络上的设备之前，Android 会阻止此连接。</string>
+    <string name="local_network_permission_message">%1$s 位于你的本地网络中。在你允许 Sardonix 访问本地网络上的设备之前，Android 会阻止此连接。</string>
     <string name="local_network_permission_required">需要本地网络访问权限</string>
-    <string name="local_network_permission_required_message">Amber 需要本地网络访问权限才能连接到 %1$s。请在应用设置的“权限”中允许。</string>
+    <string name="local_network_permission_required_message">Sardonix 需要本地网络访问权限才能连接到 %1$s。请在应用设置的“权限”中允许。</string>
     <string name="restore_from_backup">从备份恢复</string>
     <string name="export_encrypted_backup">导出加密备份</string>
     <string name="backup_and_migration">备份与迁移</string>
@@ -1325,8 +1325,8 @@
     <string name="backup_select_none">全不选</string>
     <string name="backup_accounts_found">在 %2$s 中找到 %1$d 个加密账户</string>
     <string name="backup_error_empty">所选备份文件为空。</string>
-    <string name="backup_error_too_large">所选文件过大，不是有效的 Amber 备份。</string>
-    <string name="backup_error_invalid_format">所选文件不是有效的 Amber 加密备份（.jsonl 或 .ncryptsec）。</string>
+    <string name="backup_error_too_large">所选文件过大，不是有效的 Sardonix 备份。</string>
+    <string name="backup_error_invalid_format">所选文件不是有效的 Sardonix 加密备份（.jsonl 或 .ncryptsec）。</string>
     <string name="backup_error_unsupported_version">不支持的备份版本：%1$s。</string>
     <string name="backup_error_wrong_password">无法解密备份。请检查密码后重试。</string>
     <string name="backup_error_read_failed">无法读取所选文件：%1$s</string>
