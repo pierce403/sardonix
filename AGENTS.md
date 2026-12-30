@@ -2,7 +2,7 @@
 
 These instructions apply to every coding agent working in this repository (Codex, OpenCode, Claude Code, …). `CLAUDE.md` only points here.
 
-Sardonix is a fork of the Amber Nostr event signer (NIP-46 / NIP-55). Android uses application ID `com.pierce403.sardonix`; the Kotlin namespace remains `com.greenart7c3.nostrsigner` for source compatibility. `settings.gradle.kts` includes five product modules — `:app` (Android), `:desktop`, `:cli` (a NIP-46 client for scripts and agents), `:common`, the logic the apps and the CLI share, and `:commonsui`, the string resources the apps share (see [Modules](#modules)) — plus four build-time tool modules, `:unused-code`, `:architecture-tests`, `:detekt-rules` and `:fuzz-tests`.
+Sardonyx is a fork of the Amber Nostr event signer (NIP-46 / NIP-55). Android uses application ID `com.pierce403.sardonyx`; the Kotlin namespace remains `com.greenart7c3.nostrsigner` for source compatibility. `settings.gradle.kts` includes five product modules — `:app` (Android), `:desktop`, `:cli` (a NIP-46 client for scripts and agents), `:common`, the logic the apps and the CLI share, and `:commonsui`, the string resources the apps share (see [Modules](#modules)) — plus four build-time tool modules, `:unused-code`, `:architecture-tests`, `:detekt-rules` and `:fuzz-tests`.
 
 ## Toolchain
 
@@ -35,7 +35,7 @@ Required order when pushing: `ktlintCheck` → `detektAll` → `lint` → `test`
 
 ## Releases / version bumps
 
-The version and verification procedure below is inherited from upstream Amber. It is not a Sardonix release procedure: do not reuse the upstream GPG key, verification block, or Amber artifact names for a Sardonix release. Establish owner-controlled signing, a version plan and Sardonix release notes first. No Sardonix release has been published.
+The version and verification procedure below is inherited from upstream Amber. It is not a Sardonyx release procedure: do not reuse the upstream GPG key, verification block, or Amber artifact names for a Sardonyx release. Establish owner-controlled signing, a version plan and Sardonyx release notes first. No Sardonyx release has been published.
 
 When asked to "bump the version" / cut a release, do **all** the following in a single change — never omit the verification block:
 
@@ -57,7 +57,7 @@ When asked to "bump the version" / cut a release, do **all** the following in a 
 | Flavor           | Notes                                                                                                                                                        |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `free` (default) | Online: OkHttp, Coil, built-in Tor (Arti, `src/tor`), relay connectivity. Owns `INTERNET`/network permissions.                                               |
-| `offline`        | No network stack. `app/src/offline/AndroidManifest.xml` removes network permissions; launcher name "Sardonix Offline". Uses the Sardonix online application ID and does not replace an upstream Amber install. |
+| `offline`        | No network stack. `app/src/offline/AndroidManifest.xml` removes network permissions; launcher name "Sardonyx Offline". Uses the Sardonyx online application ID and does not replace an upstream Amber install. |
 | `offlinezapstore` | The offline app with `applicationIdSuffix=.offline` for a separate Zapstore listing. It shares the offline manifest and sources. |
 | `play`           | Online Play edition with Tor. Its manifest removes `REQUEST_INSTALL_PACKAGES`, and its updater is disabled. Build the AAB with `:app:bundlePlayRelease`. |
 | `benchmark`      | Mirrors `free` network deps; `applicationIdSuffix=.benchmark`, `versionNameSuffix=-BENCHMARK`; CI builds a signed release per push for side-by-side install. |

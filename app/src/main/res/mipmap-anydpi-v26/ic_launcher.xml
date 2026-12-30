@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-    <background android:drawable="@color/sardonix_icon_background"/>
-    <foreground android:drawable="@drawable/ic_sardonix_foreground"/>
-    <monochrome android:drawable="@drawable/ic_sardonix_monochrome"/>
+    <background android:drawable="@color/sardonyx_icon_background"/>
+    <foreground android:drawable="@drawable/ic_sardonyx_foreground"/>
+    <monochrome android:drawable="@drawable/ic_sardonyx_monochrome"/>
 </adaptive-icon>

@@ -1,12 +1,12 @@
-# Sardonix: Nostr event signer for Android
+# Sardonyx: Nostr event signer for Android
 
-Sardonix is a Nostr event signer for Android, forked from [Amber](https://github.com/greenart7c3/Amber). It allows users to keep their nsec segregated in a single, dedicated app. The goal of Sardonix is to have your smartphone act as a NIP-46 signing device without any need for servers or additional hardware. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface," as the rationale of said NIP states. In addition to native apps, Sardonix aims to support all current nostr web applications without requiring any extensions or web servers.
+Sardonyx is a Nostr event signer for Android, forked from [Amber](https://github.com/greenart7c3/Amber). It allows users to keep their nsec segregated in a single, dedicated app. The goal of Sardonyx is to have your smartphone act as a NIP-46 signing device without any need for servers or additional hardware. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface," as the rationale of said NIP states. In addition to native apps, Sardonyx aims to support all current nostr web applications without requiring any extensions or web servers.
 
 <div align="center">
 
-[![CI](https://img.shields.io/github/actions/workflow/status/pierce403/sardonix/build.yml?labelColor=27303D)](https://github.com/pierce403/sardonix/actions/workflows/build.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Ftotal.json&labelColor=27303D)](#test-coverage)
-[![License: MIT](https://img.shields.io/github/license/pierce403/sardonix?labelColor=27303D&color=0877d2)](/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/pierce403/sardonyx/build.yml?labelColor=27303D)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Ftotal.json&labelColor=27303D)](#test-coverage)
+[![License: MIT](https://img.shields.io/github/license/pierce403/sardonyx?labelColor=27303D&color=0877d2)](/LICENSE)
 
 </div>
 
@@ -30,19 +30,19 @@ The inherited Amber CLI (`amber`) is a command-line NIP-46 client for Linux, mac
 
 ## Privacy
 
-Read the [Sardonix privacy policy](docs/PRIVACY.md) and [Google Play preparation notes](docs/PLAY_PUBLICATION.md). The Android app has a new application ID and does not replace upstream Amber.
+Read the [Sardonyx privacy policy](docs/PRIVACY.md) and [Google Play preparation notes](docs/PLAY_PUBLICATION.md). The Android app has a new application ID and does not replace upstream Amber.
 
 ## Builds and distribution
 
-Sardonix has not published a signed release yet. The Android upload candidate is built with `./gradlew :app:bundlePlayRelease`; see the [Play preparation guide](docs/PLAY_PUBLICATION.md). The inherited [desktop](desktop/README.md) and [CLI](cli/README.md) modules can be built from source, but their installers and command names still use Amber branding.
+Sardonyx has not published a signed release yet. The Android upload candidate is built with `./gradlew :app:bundlePlayRelease`; see the [Play preparation guide](docs/PLAY_PUBLICATION.md). The inherited [desktop](desktop/README.md) and [CLI](cli/README.md) modules can be built from source, but their installers and command names still use Amber branding.
 
 # Contributing
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. If an AI coding assistant wrote a large part of your change, also read [CONTRIBUTING-WITH-AI.md](CONTRIBUTING-WITH-AI.md).
 
-Issues for Sardonix can be filed in [this repository](https://github.com/pierce403/sardonix/issues).
+Issues for Sardonyx can be filed in [this repository](https://github.com/pierce403/sardonyx/issues).
 
-[GitHub issues](https://github.com/pierce403/sardonix/issues) and [pull requests](https://github.com/pierce403/sardonix/pulls) here are also welcome. Translations can be provided by editing the `strings.xml` files under `commonsui/src/commonMain/composeResources/values-<locale>/` (shared by the Android and desktop apps) and opening a pull request.
+[GitHub issues](https://github.com/pierce403/sardonyx/issues) and [pull requests](https://github.com/pierce403/sardonyx/pulls) here are also welcome. Translations can be provided by editing the `strings.xml` files under `commonsui/src/commonMain/composeResources/values-<locale>/` (shared by the Android and desktop apps) and opening a pull request.
 
 You can also send patches through Nostr using [GitStr](https://github.com/fiatjaf/gitstr) to [this nostr address](https://patch34.pages.dev/naddr1qvzqqqrhnypzqateqake4lc2fn77lflzq30jfpk8uhvtccalc66989er8cdmljceqqz5zmtzv4eqsrpqjs)
 
@@ -54,19 +54,19 @@ Line coverage measured with [Kover](https://github.com/Kotlin/kotlinx-kover) on 
 
 | Module                    | Line coverage |
 | ------------------------- | ------------- |
-| `:app` (Android)          | [![app coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Fapp.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:desktop`                | [![desktop coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Fdesktop.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:cli`                    | [![cli coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Fcli.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:common`                 | [![common coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Fcommon.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:commonsui`              | [![commonsui coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Fcommonsui.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
-| **Total (merged report)** | [![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonix%2Fcoverage-badges%2Ftotal.json)](https://github.com/pierce403/sardonix/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:app` (Android)          | [![app coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fapp.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:desktop`                | [![desktop coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fdesktop.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:cli`                    | [![cli coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcli.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:common`                 | [![common coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommon.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:commonsui`              | [![commonsui coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommonsui.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| **Total (merged report)** | [![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Ftotal.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
 
-Every [CI run](https://github.com/pierce403/sardonix/actions/workflows/build.yml) checks the per-module minimums with `koverVerify` and attaches the full HTML report as the **Coverage report** artifact. To generate it locally, run `./gradlew koverXmlReport koverHtmlReport` and open `build/reports/kover/html/index.html`.
+Every [CI run](https://github.com/pierce403/sardonyx/actions/workflows/build.yml) checks the per-module minimums with `koverVerify` and attaches the full HTML report as the **Coverage report** artifact. To generate it locally, run `./gradlew koverXmlReport koverHtmlReport` and open `build/reports/kover/html/index.html`.
 
 
 # Security and Verification
 
-The original Amber release-verification guide and GPG key belong to the upstream project and do not verify Sardonix builds. Sardonix release signing and verification instructions must be published with its first signed release. The [upstream guide](VERIFY_RELEASES.md) remains in this fork for historical reference.
+The original Amber release-verification guide and GPG key belong to the upstream project and do not verify Sardonyx builds. Sardonyx release signing and verification instructions must be published with its first signed release. The [upstream guide](VERIFY_RELEASES.md) remains in this fork for historical reference.
 
 # Verifying Reproducibility of Amber
 
@@ -126,8 +126,8 @@ jpackage only builds for the OS it runs on, so rebuild on Windows x64:
 2. Build the release:
 
 ``` powershell
-git clone https://github.com/pierce403/sardonix.git
-cd sardonix
+git clone https://github.com/pierce403/sardonyx.git
+cd sardonyx
 git checkout vX.Y.Z
 New-Item keystore.properties
 .\gradlew.bat :desktop:packageMsi :desktop:packageExe
@@ -148,8 +148,8 @@ Rebuild on a Mac of the same architecture as the download (`arm64` for Apple sil
 2. Build and compare:
 
 ``` bash
-git clone https://github.com/pierce403/sardonix.git
-cd sardonix
+git clone https://github.com/pierce403/sardonyx.git
+cd sardonyx
 git checkout vX.Y.Z
 touch keystore.properties
 ./gradlew :desktop:packageDmg
@@ -159,14 +159,14 @@ python3 desktopdiff.py ~/Downloads/Amber-X.Y.Z-macos-arm64.dmg desktop/build/com
 # Certificate fingerprint for AppVerifier
 
 ``` bash
-com.pierce403.sardonix
+com.pierce403.sardonyx
 E8:AB:8C:69:33:3B:68:63:6D:D4:6C:E2:42:40:8C:79:55:3A:7F:D9:05:5D:05:4D:61:DA:AB:AB:AD:A5:3B:BF
 ```
 
 ## fdroid
 
 ``` bash
-com.pierce403.sardonix
+com.pierce403.sardonyx
 56:DC:63:19:96:A5:5C:22:84:79:04:48:C7:DC:9F:1D:D0:5D:F5:96:B2:CE:48:82:31:36:33:F5:60:2E:5F:E4
 ```
 

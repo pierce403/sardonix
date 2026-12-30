@@ -5,7 +5,7 @@
 Ваш аккаунт защищён секретным ключом. Ключ — это длинная случайная строка, начинающаяся с **nsec1**. Любой, кто получит доступ к вашему секретному ключу, сможет публиковать контент от вашего имени.
 
 - **Не** вводите свой секретный ключ на сайтах или в программах, которым вы не доверяете.
-- Разработчики Sardonix **никогда** не попросят вас сообщить секретный ключ.
+- Разработчики Sardonyx **никогда** не попросят вас сообщить секретный ключ.
 - **Создайте** надёжную резервную копию секретного ключа для восстановления аккаунта. Рекомендуем использовать менеджер паролей.</string>
     <string name="secret_key_copied_to_clipboard">Секретный ключ (nsec) скопирован в буфер обмена</string>
     <string name="biometric_authentication_failed">Аутентификация не удалась</string>
@@ -337,7 +337,7 @@
     <string name="psbt_decode_error">Не удалось декодировать PSBT: %1$s</string>
     <string name="signing_as">Подписывается как</string>
     <string name="content">содержимое</string>
-    <string name="amber_is_running_in_background">Sardonix работает в фоновом режиме</string>
+    <string name="amber_is_running_in_background">Sardonyx работает в фоновом режиме</string>
     <string name="bunker_notifications">Уведомления Bunker</string>
     <string name="error_notifications">Уведомления об ошибках</string>
     <string name="notifications_for_approving_or_rejecting_bunker_requests">Уведомления для одобрения или отклонения запросов Bunker.</string>
@@ -355,7 +355,7 @@
     <string name="privacy_mode">Конфиденциальный режим</string>
     <string name="privacy_mode_description">Отключает ведение журнала и статистику активности. При включении существующие журналы и история активности удаляются.</string>
     <string name="load_app_icons">Загружать значки приложений</string>
-    <string name="load_app_icons_description">Загружает из интернета значки подключённых приложений. Если выключено, Sardonix вместо значка показывает первую букву названия приложения и не загружает значки.</string>
+    <string name="load_app_icons_description">Загружает из интернета значки подключённых приложений. Если выключено, Sardonyx вместо значка показывает первую букву названия приложения и не загружает значки.</string>
     <string name="log_retention">Хранить журналы</string>
     <string name="log_retention_description">Журналы ретрансляторов и запросов старше этого срока удаляются</string>
     <string name="history_retention">Хранить активность</string>
@@ -517,16 +517,16 @@
     <string name="nsecbunker_description">Этот вариант позволяет вручную добавить nsecbunker и использовать его с любым приложением, поддерживающим Nostr Connect (NIP-46)</string>
     <string name="nostr_connect_qr_description">Если ваше приложение предоставляет QR-код Nostr Connect, вы можете отсканировать его здесь. Обычно этот способ входа предлагают веб-приложения.</string>
     <string name="nostr_connect_description">Если ваше приложение предоставляет URL Nostr Connect, вы можете вставить его здесь. Обычно этот способ входа предлагают веб-приложения.</string>
-    <string name="new_app_description">Обычно Nostr-приложения предлагают кнопку «Войти через Sardonix», которая позволяет использовать Sardonix как внешний подписчик; при нажатии этой кнопки запускается Sardonix и предлагает одобрить некоторые разрешения.
+    <string name="new_app_description">Обычно Nostr-приложения предлагают кнопку «Войти через Sardonyx», которая позволяет использовать Sardonyx как внешний подписчик; при нажатии этой кнопки запускается Sardonyx и предлагает одобрить некоторые разрешения.
 
-Но у вас есть и другие варианты использования Sardonix:</string>
+Но у вас есть и другие варианты использования Sardonyx:</string>
     <string name="add_a_new_application">Добавить новое приложение</string>
     <string name="shortcut_add_application">Добавить приложение</string>
     <string name="account_backup">Резервная копия аккаунта</string>
     <string name="export_all_accounts_title">Экспортировать все аккаунты</string>
     <string name="export_all_accounts_warning" tools:ignore="Typos">## ВАЖНОЕ УВЕДОМЛЕНИЕ БЕЗОПАСНОСТИ
 
-Вы собираетесь экспортировать **ВСЕ** аккаунты Sardonix. Этот файл будет содержать ваши закрытые ключи.
+Вы собираетесь экспортировать **ВСЕ** аккаунты Sardonyx. Этот файл будет содержать ваши закрытые ключи.
 
 - **Защитите паролем** файл экспорта с надёжным паролем
 - **Храните надёжно** — относитесь к нему как к кошельку
@@ -604,7 +604,7 @@
     <string name="confirm_pin">Подтвердите PIN</string>
     <string name="enter_pin">Введите PIN</string>
     <string name="permission_needed">Требуется разрешение</string>
-    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Для использования Sardonix в качестве nsec bunker необходимы уведомления.</string>
+    <string name="notifications_are_needed_to_use_amber_as_a_nsec_bunker">Для использования Sardonyx в качестве nsec bunker необходимы уведомления.</string>
     <string name="allow">Разрешить</string>
     <string name="deny">Запретить</string>
     <string name="ask">Спросить</string>
@@ -636,14 +636,14 @@
     <string name="nickname">Ваш псевдоним</string>
     <string name="continue_button">Продолжить</string>
     <string name="permissions_and_connection">Разрешения и подключение</string>
-    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Настройте Sardonix с вашим закрытым ключом Nostr. Вы можете ввести его в разных форматах: Nsec, Ncryptsec или Hex.
+    <string name="setup_amber_with_your_nostr_private_key_you_can_enter_different_versions_nsec_ncryptsec_or_hex_you_can_also_scan_it_from_a_qr_code">Настройте Sardonyx с вашим закрытым ключом Nostr. Вы можете ввести его в разных форматах: Nsec, Ncryptsec или Hex.
 Вы также можете отсканировать его с QR-кода.</string>
     <string name="check_the_code">Проверить код</string>
     <string name="edit_profile">Редактировать профиль</string>
     <string name="your_nostr_account_explainer">Это ваш публичный ключ — что-то вроде имени пользователя, которым вы можете поделиться с кем угодно, чтобы вас нашли в Nostr:</string>
     <string name="congratulations_your_new_account_is_ready">Поздравляем, ваш новый аккаунт готов!
 </string>
-    <string name="your_account_is_ready_to_use">Теперь вы можете начать использовать приложения с поддержкой Sardonix; при необходимости Sardonix откроется и попросит подтвердить разрешения.
+    <string name="your_account_is_ready_to_use">Теперь вы можете начать использовать приложения с поддержкой Sardonyx; при необходимости Sardonyx откроется и попросит подтвердить разрешения.
 Здесь вы найдёте все приложения с активными разрешениями.
 
 Откройте для себя все Nostr-приложения для Android на</string>
@@ -701,9 +701,9 @@
     <string name="service_settings">Настройки службы</string>
     <string name="stop_service">Остановить службу</string>
     <string name="start_service_on_boot">Запускать службу при загрузке</string>
-    <string name="start_service_on_boot_description">При включении Sardonix будет автоматически запускать фоновую службу после загрузки устройства или после обновления приложения, чтобы удалённый вход и запросы NIP-46 продолжали работать.</string>
+    <string name="start_service_on_boot_description">При включении Sardonyx будет автоматически запускать фоновую службу после загрузки устройства или после обновления приложения, чтобы удалённый вход и запросы NIP-46 продолжали работать.</string>
     <string name="profile_fetch_interval">Интервал получения профиля</string>
-    <string name="profile_fetch_interval_description">Как часто Sardonix проверяет реле на наличие обновлённых метаданных профиля (имя и изображение)</string>
+    <string name="profile_fetch_interval_description">Как часто Sardonyx проверяет реле на наличие обновлённых метаданных профиля (имя и изображение)</string>
     <string name="refresh_all_profiles">Обновить все профили</string>
     <string name="refresh_all_profiles_description">Сейчас загрузить с реле имя и изображение всех аккаунтов</string>
     <string name="refreshing_profiles">Обновление профилей…</string>
@@ -760,7 +760,7 @@
     <string name="replace_app_message">Хотите заменить существующее подключение '%1$s'? При замене существующего подключения старое приложение перестанет работать.</string>
     <string name="replace_connection">Заменить подключение</string>
     <string name="create_a_new_connection">Создать новое подключение</string>
-    <string name="network_permission_message">Не удалось подключиться к relay/прокси. Проверьте, включено ли разрешение на доступ к сети для Sardonix</string>
+    <string name="network_permission_message">Не удалось подключиться к relay/прокси. Проверьте, включено ли разрешение на доступ к сети для Sardonyx</string>
     <string name="reconnect">Переподключиться</string>
     <string name="of_connected_relays">%1$d из %2$d подключённых relay-серверов</string>
     <string name="relay_stat_sent">Отправлено: %1$d</string>
@@ -774,9 +774,9 @@
     <string name="enable_kill_switch">Включить аварийный выключатель</string>
     <string name="disable_kill_switch">Отключить аварийный выключатель</string>
     <string name="kill_switch_message">Аварийный выключатель включён, удалённый вход и получение профиля не будут работать</string>
-    <string name="kill_switch_settings_subtitle">Отключает Sardonix от всех реле. Удалённый вход и получение профиля не будут работать</string>
+    <string name="kill_switch_settings_subtitle">Отключает Sardonyx от всех реле. Удалённый вход и получение профиля не будут работать</string>
     <string name="kill_switch_connect_title">Отключить аварийный выключатель?</string>
-    <string name="kill_switch_connect_message">Аварийный выключатель включён, и Sardonix отключён от всех реле. Для ответа на этот запрос подключения нужен доступ к сети. Отключить аварийный выключатель?</string>
+    <string name="kill_switch_connect_message">Аварийный выключатель включён, и Sardonyx отключён от всех реле. Для ответа на этот запрос подключения нужен доступ к сети. Отключить аварийный выключатель?</string>
     <string name="kill_switch_tile_label">Аварийный выключатель</string>
     <string name="kill_switch_tile_on">Вкл.</string>
     <string name="kill_switch_tile_off">Выкл.</string>
@@ -791,7 +791,7 @@
     <string name="crashreport_found_send">Отправить</string>
     <string name="crash_report_send_anonymously">Отправить анонимно</string>
     <string name="invalid_intent_title">Некорректный запрос</string>
-    <string name="invalid_intent_body">Sardonix получил некорректный запрос nostrsigner и не может его обработать. Пожалуйста, сообщите об этой проблеме разработчику клиента.</string>
+    <string name="invalid_intent_body">Sardonyx получил некорректный запрос nostrsigner и не может его обработать. Пожалуйста, сообщите об этой проблеме разработчику клиента.</string>
     <string name="invalid_intent_close_app">Закрыть приложение</string>
     <string name="event_kind_14">Личное сообщение</string>
     <string name="wants_to_encrypt_with"> хочет зашифровать %1$s с помощью %2$s</string>
@@ -841,7 +841,7 @@
     <string name="relays_used">Используемые relay-серверы</string>
     <string name="do_not_leave_the_app_until_the_key_is_generated">Не покидайте приложение до завершения генерации ключа</string>
     <string name="status_detail">Подробности статуса</string>
-    <string name="amber_is_a_free_and_open_source_project">Sardonix — свободный проект с открытым исходным кодом
+    <string name="amber_is_a_free_and_open_source_project">Sardonyx — свободный проект с открытым исходным кодом
 </string>
     <string name="report_missing_event_kind_translation">Сообщить об отсутствующем переводе типа события</string>
     <string name="translation_report_title">Отчёт об отсутствующем переводе</string>
@@ -893,7 +893,7 @@
 Что можно сделать:
 • Если у вас есть резервная копия nsec (закрытого ключа), выйдите из затронутого аккаунта и войдите снова — это создаст новый рабочий ключ.
 • Проверьте наличие обновлений прошивки от производителя устройства, которые могут исправить эту проблему.
-• Не удаляйте Sardonix; сохранение приложения даёт возможность восстановления в случае выпуска обновления прошивки.</string>
+• Не удаляйте Sardonyx; сохранение приложения даёт возможность восстановления в случае выпуска обновления прошивки.</string>
     <string name="event_kind_31124">Текущее состояние питомца</string>
     <string name="event_kind_31125">Профиль владельца</string>
     <string name="event_kind_14921">Записи о питомце</string>
@@ -923,7 +923,7 @@
     <string name="event_kind_4455">Передача ключа</string>
     <string name="event_kind_4454">Объявление ключа клиента</string>
     <string name="applications_backup">Резервное копирование приложений</string>
-    <string name="applications_backup_explainer">При включении Sardonix публикует зашифрованную копию ваших подключённых приложений и их разрешений на relay-серверы раз в день, чтобы вы могли восстановить их на новом устройстве. Расшифровать резервную копию можете только вы.</string>
+    <string name="applications_backup_explainer">При включении Sardonyx публикует зашифрованную копию ваших подключённых приложений и их разрешений на relay-серверы раз в день, чтобы вы могли восстановить их на новом устройстве. Расшифровать резервную копию можете только вы.</string>
     <string name="backup_now">Создать резервную копию сейчас</string>
     <string name="restore_from_relays">Восстановить с relay-серверов</string>
     <string name="restore_confirm_title">Восстановить приложения?</string>
@@ -959,8 +959,8 @@
     <string name="give_us_feedback_subtitle">Сообщить об ошибке или запросить функцию</string>
     <string name="update_settings_subtitle">Проверить наличие новых версий</string>
     <string name="require_unlocked_device">Требовать разблокировки устройства для доступа к ключам</string>
-    <string name="require_unlocked_device_description">Если этот параметр включен, ключ Keystore, используемый для расшифровки сохраненных ключей вашей учетной записи, нельзя использовать, пока устройство заблокировано. Это предотвращает расшифровку ваших ключей любым кодом, запущенным в процессе Sardonix, пока экран заблокирован. Примечание: это отключает фоновую подпись NIP-46, пока устройство заблокировано. Переключение этого параметра требует повторного шифрования всех сохраненных ключей.</string>
-    <string name="require_unlocked_device_legacy_note">На Android 8 Keystore не может обеспечить это сам. Sardonix по-прежнему отказывается использовать ваши ключи, пока устройство заблокировано, но защита только программная.</string>
+    <string name="require_unlocked_device_description">Если этот параметр включен, ключ Keystore, используемый для расшифровки сохраненных ключей вашей учетной записи, нельзя использовать, пока устройство заблокировано. Это предотвращает расшифровку ваших ключей любым кодом, запущенным в процессе Sardonyx, пока экран заблокирован. Примечание: это отключает фоновую подпись NIP-46, пока устройство заблокировано. Переключение этого параметра требует повторного шифрования всех сохраненных ключей.</string>
+    <string name="require_unlocked_device_legacy_note">На Android 8 Keystore не может обеспечить это сам. Sardonyx по-прежнему отказывается использовать ваши ключи, пока устройство заблокировано, но защита только программная.</string>
     <string name="require_unlocked_device_updating">Повторное шифрование всех сохраненных ключей…</string>
     <string name="require_unlocked_device_do_not_close">Не закрывайте приложение и не блокируйте экран, пока процесс не завершится.</string>
     <string name="insecure_relay_warning">Незащищенное (открытый текст, ws://) реле через общедоступный Интернет раскрывает метаданные NIP-46 и зашифрованный текст сетевым наблюдателям. Предпочитайте wss:// или используйте ws:// только для реле .onion / локальной сети.</string>
@@ -994,7 +994,7 @@
     <string name="theme_dark">Тёмная</string>
     <string name="theme_amoled">Чёрная AMOLED</string>
     <string name="camera_permission_required">Требуется разрешение на камеру</string>
-    <string name="camera_permission_required_message">Sardonix нужно разрешение на использование камеры для сканирования QR-кодов. Разрешите его в настройках приложения.</string>
+    <string name="camera_permission_required_message">Sardonyx нужно разрешение на использование камеры для сканирования QR-кодов. Разрешите его в настройках приложения.</string>
     <!-- Desktop app -->
     <string name="copy_raw_json">Исходный JSON</string>
     <string name="data_copied_to_the_clipboard">Данные скопированы в буфер обмена</string>
@@ -1208,7 +1208,7 @@
     <string name="d_socket_name_unverified">Этот инструмент сам выбрал своё имя, и Amber не может его проверить. Одобряйте, только если вы только что его запустили.</string>
     <!-- Onboarding notice: the offline flavor has its own application id since 7.0.0 -->
     <string name="offline_previous_install_title">Ваши аккаунты в прежнем приложении</string>
-    <string name="offline_previous_install_body">Sardonix Offline теперь отдельное приложение, поэтому оно запустилось пустым. Ваши аккаунты остались в приложении Sardonix, установленном раньше: откройте его, экспортируйте там резервную копию и воспользуйтесь пунктом «Восстановить из резервной копии» здесь. После этого старое приложение можно удалить.</string>
+    <string name="offline_previous_install_body">Sardonyx Offline теперь отдельное приложение, поэтому оно запустилось пустым. Ваши аккаунты остались в приложении Sardonyx, установленном раньше: откройте его, экспортируйте там резервную копию и воспользуйтесь пунктом «Восстановить из резервной копии» здесь. После этого старое приложение можно удалить.</string>
     <string name="offline_previous_install_open">Открыть прежнее приложение</string>
     <string name="response_too_large_for_intent">Ответ слишком большой, чтобы вернуть его в приложение. Приложение должно поддерживать большие полезные нагрузки NIP-55.</string>
     <string name="response_too_large_for_clipboard">Результат слишком большой для копирования в буфер обмена.</string>
@@ -1232,7 +1232,7 @@
     <string name="d_change_passphrase_disables_hello">Смена пароль-фразы отключает разблокировку через Windows Hello, пока вы не включите её снова.</string>
     <string name="bunker_proxy_login_button">Войти как бункер-прокси</string>
     <string name="bunker_proxy_title">Бункер-прокси</string>
-    <string name="bunker_proxy_description">Sardonix будет перенаправлять каждый запрос подписи удалённому бункеру NIP-46. Окна подтверждения показываться не будут — единственным источником одобрения является удалённый бункер.</string>
+    <string name="bunker_proxy_description">Sardonyx будет перенаправлять каждый запрос подписи удалённому бункеру NIP-46. Окна подтверждения показываться не будут — единственным источником одобрения является удалённый бункер.</string>
     <string name="bunker_proxy_offline_unsupported">Вход в качестве бункер-прокси требует доступа к сети и недоступен в офлайн-сборке.</string>
     <string name="bunker_proxy_tab_paste_uri">Вставить URI бункера</string>
     <string name="bunker_proxy_tab_generate">Создать URI</string>
@@ -1242,7 +1242,7 @@
     <string name="bunker_proxy_connect_failed">Не удалось подключиться к бункеру</string>
     <string name="bunker_proxy_no_pubkey">Бункер не вернул публичный ключ</string>
     <string name="bunker_proxy_connecting">Подключение к бункеру…</string>
-    <string name="bunker_proxy_generate_explanation">Откройте этот URI в своём бункере, чтобы разрешить Sardonix работать в качестве прокси. После подтверждения в бункере вернитесь сюда и нажмите «Ждать подключения».</string>
+    <string name="bunker_proxy_generate_explanation">Откройте этот URI в своём бункере, чтобы разрешить Sardonyx работать в качестве прокси. После подтверждения в бункере вернитесь сюда и нажмите «Ждать подключения».</string>
     <string name="bunker_proxy_wait_for_connect">Ждать подключения</string>
     <string name="app_icon">Значок приложения</string>
     <string name="app_icon_style">Стиль</string>
@@ -1266,8 +1266,8 @@
     <string name="active_relay_bunker_proxy">Бункер-прокси · %1$s</string>
     <string name="auto_sign_notifications">Уведомления об автоподписи</string>
     <string name="auto_sign_notifications_subtitle">Уведомлять, когда приложения автоматически подписывают запросы</string>
-    <string name="auto_sign_notifications_description">Показывать уведомление каждый раз, когда Sardonix автоматически подписывает запрос по сохранённому разрешению. Помогает замечать нежелательные подключения.</string>
-    <string name="auto_sign_notifications_channel_description">Уведомления, показываемые при автоматической подписи запросов в Sardonix</string>
+    <string name="auto_sign_notifications_description">Показывать уведомление каждый раз, когда Sardonyx автоматически подписывает запрос по сохранённому разрешению. Помогает замечать нежелательные подключения.</string>
+    <string name="auto_sign_notifications_channel_description">Уведомления, показываемые при автоматической подписи запросов в Sardonyx</string>
     <string name="auto_sign_filter_mode">Фильтр типов событий</string>
     <string name="auto_sign_mode_all_except_muted">Все, кроме заглушённых</string>
     <string name="auto_sign_mode_only_selected">Только выбранные</string>
@@ -1294,9 +1294,9 @@
     <string name="auto_signed_request_count">Автоподпись: %1$s (%2$d×)</string>
     <string name="auto_signed_summary">Автоматически подписано запросов: %1$d</string>
     <string name="local_network_permission_title">Разрешить доступ к локальной сети?</string>
-    <string name="local_network_permission_message">%1$s находится в вашей локальной сети. Android блокирует подключение, пока вы не разрешите Sardonix доступ к устройствам в локальной сети.</string>
+    <string name="local_network_permission_message">%1$s находится в вашей локальной сети. Android блокирует подключение, пока вы не разрешите Sardonyx доступ к устройствам в локальной сети.</string>
     <string name="local_network_permission_required">Требуется доступ к локальной сети</string>
-    <string name="local_network_permission_required_message">Для подключения к %1$s Sardonix требуется доступ к локальной сети. Разрешите его в настройках приложения в разделе Разрешения.</string>
+    <string name="local_network_permission_required_message">Для подключения к %1$s Sardonyx требуется доступ к локальной сети. Разрешите его в настройках приложения в разделе Разрешения.</string>
     <string name="restore_from_backup">Восстановить из резервной копии</string>
     <string name="export_encrypted_backup">Экспортировать зашифрованную копию</string>
     <string name="backup_and_migration">Резервное копирование и перенос</string>
@@ -1311,8 +1311,8 @@
     <string name="backup_select_none">Снять выбор</string>
     <string name="backup_accounts_found">Найдено %1$d зашифрованных аккаунтов в %2$s</string>
     <string name="backup_error_empty">Выбранный файл резервной копии пуст.</string>
-    <string name="backup_error_too_large">Выбранный файл слишком велик для резервной копии Sardonix.</string>
-    <string name="backup_error_invalid_format">Выбранный файл не является допустимой зашифрованной резервной копией Sardonix (.jsonl или .ncryptsec).</string>
+    <string name="backup_error_too_large">Выбранный файл слишком велик для резервной копии Sardonyx.</string>
+    <string name="backup_error_invalid_format">Выбранный файл не является допустимой зашифрованной резервной копией Sardonyx (.jsonl или .ncryptsec).</string>
     <string name="backup_error_unsupported_version">Неподдерживаемая версия резервной копии: %1$s.</string>
     <string name="backup_error_wrong_password">Не удалось расшифровать резервную копию. Проверьте пароль и попробуйте снова.</string>
     <string name="backup_error_read_failed">Не удалось прочитать выбранный файл: %1$s</string>

@@ -45,7 +45,7 @@ class AmberMainActivity : AppCompatActivity() {
         val launchReferrer = safeReferrer()
         intent?.let { mainViewModel.onNewIntent(it, callingPackage, launchReferrer, handleRoute = savedInstanceState == null) }
         setContent {
-            HttpClientManager.setDefaultUserAgent("Sardonix/${BuildConfig.VERSION_NAME}")
+            HttpClientManager.setDefaultUserAgent("Sardonyx/${BuildConfig.VERSION_NAME}")
 
             if (intent?.isLaunchFromHistory() == true) {
                 AmberLog.d(Amber.TAG, "Cleared intent history")

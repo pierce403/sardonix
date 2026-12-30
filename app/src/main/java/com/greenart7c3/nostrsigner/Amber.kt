@@ -347,7 +347,7 @@ class Amber :
         LocalPreferences.presetProxyFromPrefs(this)
         settings = LocalPreferences.loadSettingsAtStartup(this)
         isSettingsLoaded = true
-        HttpClientManager.setDefaultUserAgent("Sardonix/${BuildConfig.VERSION_NAME}")
+        HttpClientManager.setDefaultUserAgent("Sardonyx/${BuildConfig.VERSION_NAME}")
         settings.language?.let { AppLanguage.apply(it) }
         ProcessLifecycleOwner.get().lifecycle.addObserver(processLifecycleObserver)
         if (!BuildFlavorChecker.isOfflineFlavor()) {

@@ -404,7 +404,7 @@ private fun buildNostrConnectUri(
     val query = listOfNotNull(
         relayParams.takeIf { it.isNotEmpty() },
         "secret=$secret",
-        "name=SardonixProxy",
+        "name=SardonyxProxy",
     ).joinToString(separator = "&")
     return "nostrconnect://${keyPair.pubKey.toHexKey()}?$query"
 }

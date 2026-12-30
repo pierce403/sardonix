@@ -25,7 +25,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.pierce403.sardonix"
+        applicationId = "com.pierce403.sardonyx"
         minSdk = 26
         versionCode = libs.versions.amberVersionCode.get().toInt()
         versionName = libs.versions.amberVersionName.get()
@@ -173,13 +173,13 @@ android {
         register("play") {
             dimension = "version"
         }
-        // The offline fork uses the Sardonix online application ID. It cannot update
+        // The offline fork uses the Sardonyx online application ID. It cannot update
         // or read an upstream Amber installation because that has a different ID.
         register("offline") {
             dimension = "version"
         }
         // The same offline app with an applicationId of its own, for the separate
-        // "Sardonix Offline" Zapstore listing: Zapstore identifies an app by its
+        // "Sardonyx Offline" Zapstore listing: Zapstore identifies an app by its
         // applicationId, so that listing cannot publish the online one. CI builds it
         // and keeps only the arm64-v8a APK, the one zapstore-offline.yaml publishes.
         register("offlinezapstore") {
@@ -276,7 +276,7 @@ tasks.matching { it.name == "lint" }.configureEach {
 }
 
 // The benchmark flavor is built as a release APK, where the release build type's
-// resValue sets app_name to "Sardonix". Build-type resValues take precedence over
+// resValue sets app_name to "Sardonyx". Build-type resValues take precedence over
 // product-flavor resValues, so override app_name here via the variant API (the
 // highest-priority tier) to give the side-by-side benchmark install its own
 // launcher name. The offline flavors get their own name the same way, so an offline

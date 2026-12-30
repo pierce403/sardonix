@@ -1,11 +1,11 @@
-repository: https://github.com/pierce403/sardonix
-release_source: https://github.com/pierce403/sardonix
+repository: https://github.com/pierce403/sardonyx
+release_source: https://github.com/pierce403/sardonyx
 match: '^amber-arm64-v8a-.*\.apk$'
 
-name: Sardonix
+name: Sardonyx
 summary: Nostr event signer for Android
 description: |
-  Sardonix is a Nostr event signer for Android. It allows users to keep their nsec segregated in a single, dedicated app. The goal of Sardonix is to have your smartphone act as a NIP-46 signing device without any need for servers or additional hardware. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface," as the rationale of said NIP states. In addition to native apps, Sardonix aims to support all current nostr web applications without requiring any extensions or web servers.
+  Sardonyx is a Nostr event signer for Android. It allows users to keep their nsec segregated in a single, dedicated app. The goal of Sardonyx is to have your smartphone act as a NIP-46 signing device without any need for servers or additional hardware. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface," as the rationale of said NIP states. In addition to native apps, Sardonyx aims to support all current nostr web applications without requiring any extensions or web servers.
 license: MIT
 
 icon: ./fastlane/metadata/android/en-US/images/icon.png

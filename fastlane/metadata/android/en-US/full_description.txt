@@ -1,9 +1,9 @@
-Sardonix is an open source Nostr event signer for Android, based on Amber. Keep Nostr private keys in one app and approve requests from compatible apps through NIP-55 or from connected clients through NIP-46.
+Sardonyx is an open source Nostr event signer for Android, based on Amber. Keep Nostr private keys in one app and approve requests from compatible apps through NIP-55 or from connected clients through NIP-46.
 
-Create or import multiple accounts, review the permissions each app requests, and choose whether to approve individual requests or remember a permission. The online app can connect to Nostr relays, including through built-in Tor. Encrypted account and application backups help you move your settings to another device. Sardonix can also review and sign Bitcoin PSBTs when an authorized client requests it.
+Create or import multiple accounts, review the permissions each app requests, and choose whether to approve individual requests or remember a permission. The online app can connect to Nostr relays, including through built-in Tor. Encrypted account and application backups help you move your settings to another device. Sardonyx can also review and sign Bitcoin PSBTs when an authorized client requests it.
 
-Sardonix has no account registration or ads. Signing keys stay on your device unless you choose to export them. Nostr events and encrypted bunker messages are sent to relays you use. Review the privacy policy for details.
+Sardonyx has no account registration or ads. Signing keys stay on your device unless you choose to export them. Nostr events and encrypted bunker messages are sent to relays you use. Review the privacy policy for details.
 
 The Play edition receives app updates through Google Play. It does not install app packages or check Zapstore for updates.
 
-Source code: https://github.com/pierce403/sardonix
+Source code: https://github.com/pierce403/sardonyx

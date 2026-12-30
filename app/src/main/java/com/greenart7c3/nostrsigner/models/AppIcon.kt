@@ -82,7 +82,7 @@ data class AppIconSelection(
     @get:DrawableRes
     val foregroundDrawableRes: Int
         get() = when (style) {
-            AppIconStyle.DEFAULT -> R.drawable.ic_sardonix_foreground
+            AppIconStyle.DEFAULT -> R.drawable.ic_sardonyx_foreground
             AppIconStyle.SILVER, AppIconStyle.DARK -> gemForegroundFor(color)
             AppIconStyle.CLASSIC -> R.drawable.ic_launcher_classic_foreground
             AppIconStyle.FILLED -> R.drawable.ic_launcher_foreground_white

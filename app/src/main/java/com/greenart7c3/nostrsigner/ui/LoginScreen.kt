@@ -242,8 +242,8 @@ private fun SourceCodeFooter() {
 }
 
 private val OFFLINE_APP_PACKAGES = listOf(
-    "com.pierce403.sardonix",
-    "com.pierce403.sardonix.offline",
+    "com.pierce403.sardonyx",
+    "com.pierce403.sardonyx.offline",
     "com.greenart7c3.nostrsigner",
     "com.greenart7c3.nostrsigner.offline",
 )

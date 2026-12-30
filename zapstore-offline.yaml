@@ -1,11 +1,11 @@
-repository: https://github.com/pierce403/sardonix
-release_source: https://github.com/pierce403/sardonix
+repository: https://github.com/pierce403/sardonyx
+release_source: https://github.com/pierce403/sardonyx
 match: '^amber-offlinezapstore-arm64-v8a-.*\.apk$'
 
-name: Sardonix Offline
+name: Sardonyx Offline
 summary: Nostr event signer for Android, without network access
 description: |
-  Sardonix is a Nostr event signer for Android. It allows users to keep their nsec segregated in a single, dedicated app. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface."
+  Sardonyx is a Nostr event signer for Android. It allows users to keep their nsec segregated in a single, dedicated app. "Private keys should be exposed to as few systems as possible as each system adds to the attack surface."
 license: MIT
 
 icon: ./fastlane/metadata/android/en-US/images/icon.png

@@ -3,9 +3,9 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <queries>
-        <package android:name="com.pierce403.sardonix.debug" />
-        <package android:name="com.pierce403.sardonix" />
-        <package android:name="com.pierce403.sardonix.offline" />
+        <package android:name="com.pierce403.sardonyx.debug" />
+        <package android:name="com.pierce403.sardonyx" />
+        <package android:name="com.pierce403.sardonyx.offline" />
         <package android:name="com.greenart7c3.nostrsigner.debug" />
         <package android:name="com.greenart7c3.nostrsigner" />
         <!-- The offline flavors check these two for an older install that still has the accounts -->

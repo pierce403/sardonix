@@ -49,7 +49,7 @@ object HttpClientManager {
     private var defaultHttpClient: OkHttpClient? = null
     private var defaultHttpClientWithoutProxy: OkHttpClient? = null
     private var localHttpClient: OkHttpClient? = null
-    private var userAgent: String = "Sardonix/${BuildConfig.VERSION_NAME}"
+    private var userAgent: String = "Sardonyx/${BuildConfig.VERSION_NAME}"
 
     private var currentProxy: Proxy? = null
 

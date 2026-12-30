@@ -36,10 +36,10 @@ license header with the original author(s) and source.
 - Add or improve translations (see [Translations](#translations)).
 - Report bugs, suggest features, or open issues on
   [gitworkshop.dev](https://gitworkshop.dev/greenart7c3@greenart7c3.com/Amber)
-  or [GitHub issues](https://github.com/pierce403/sardonix/issues).
+  or [GitHub issues](https://github.com/pierce403/sardonyx/issues).
 - Send patches over Nostr with [ngit](https://ngit.dev) or
   [GitStr](https://github.com/fiatjaf/gitstr) (the address is in the README),
-  or open a [GitHub pull request](https://github.com/pierce403/sardonix/pulls).
+  or open a [GitHub pull request](https://github.com/pierce403/sardonyx/pulls).
 
 ## Proof of testing
 
@@ -104,7 +104,7 @@ implementation suggestions unless they matter to the request.
 ## Security issues
 
 **Do not file security vulnerabilities as public issues.** Use
-[GitHub private vulnerability reporting](https://github.com/pierce403/sardonix/security/advisories/new).
+[GitHub private vulnerability reporting](https://github.com/pierce403/sardonyx/security/advisories/new).
 See [SECURITY.md](SECURITY.md) for scope, response times, and the disclosure
 policy.
 
@@ -119,7 +119,7 @@ Prerequisites:
 Clone and build:
 
 ```bash
-git clone https://github.com/pierce403/sardonix.git
+git clone https://github.com/pierce403/sardonyx.git
 cd Amber
 ./gradlew installFreeDebug        # install the online debug build
 ./gradlew installOfflineDebug     # install the offline debug build

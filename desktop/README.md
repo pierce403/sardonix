@@ -7,7 +7,7 @@ for the JVM) and mirrors the mobile UI and permission model.
 
 ## Install
 
-When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonix/releases) will ship
+When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonyx/releases) will ship
 self-contained packages for Linux, macOS and Windows with the Java runtime
 bundled — **no Java installation is required**. Installer filenames use the
 `X.Y.Z` version (without any `-preN` suffix).

@@ -9,7 +9,7 @@ your phone) decides every request with its normal approval and permission flow.
 
 ## Install
 
-When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonix/releases) will ship a
+When this fork publishes them, [GitHub releases](https://github.com/pierce403/sardonyx/releases) will ship a
 self-contained archive for Linux, macOS and Windows with a trimmed Java runtime
 bundled — **no Java installation is required**.
 

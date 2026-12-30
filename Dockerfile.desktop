@@ -29,7 +29,7 @@ RUN test -n "$VERSION" || { echo "Pass --build-arg VERSION=vX.Y.Z"; exit 1; }
 # Download the official release. Installers are named after the plain X.Y.Z
 # version (v6.7.0-pre1 ships as 6.7.0).
 RUN mkdir -p /official && \
-    URL=https://github.com/pierce403/sardonix/releases/download/${VERSION} && \
+    URL=https://github.com/pierce403/sardonyx/releases/download/${VERSION} && \
     v=${VERSION#v} && v=${v%%-*} && \
     curl -fsSL -o /official/Amber.tar.xz ${URL}/Amber-${v}-linux-x86_64.tar.xz && \
     curl -fsSL -o /official/Amber.AppImage ${URL}/Amber-${v}-x86_64.AppImage && \

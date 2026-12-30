@@ -306,7 +306,7 @@ let
   ];
 
   commonMeta = {
-    homepage = "https://github.com/pierce403/sardonix";
+    homepage = "https://github.com/pierce403/sardonyx";
     license = lib.licenses.mit;
     platforms = [
       "x86_64-linux"

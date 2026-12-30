@@ -27,7 +27,7 @@ This covers all artifacts built from this repository, including both the
 
 Use GitHub's private vulnerability reporting instead:
 
-👉 [Report a vulnerability](https://github.com/pierce403/sardonix/security/advisories/new)
+👉 [Report a vulnerability](https://github.com/pierce403/sardonyx/security/advisories/new)
 
 This keeps the details private until a fix is ready and coordinates disclosure
 between you and the maintainers.

@@ -535,7 +535,7 @@ class EventNotificationConsumerTest {
             consumer.consume(event, NormalizedRelayUrl("wss://relay2.com"))
 
             assertEquals(1, responses.size)
-            assertEquals("Sardonix is locked. Unlock your device and try again.", responses.single().error)
+            assertEquals("Sardonyx is locked. Unlock your device and try again.", responses.single().error)
             assertEquals(event.createdAt, notificationCache[event.id])
         } finally {
             LocalKeyAccountIndex.replaceAll(emptyMap())
