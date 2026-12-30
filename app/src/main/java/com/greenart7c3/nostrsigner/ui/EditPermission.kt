@@ -42,6 +42,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import com.greenart7c3.nostrsigner.R
 import com.greenart7c3.nostrsigner.common.SignerType
+import com.greenart7c3.nostrsigner.common.formatBunkerUri
 import com.greenart7c3.nostrsigner.common.rememberUntil
 import com.greenart7c3.nostrsigner.commonsui.Permission
 import com.greenart7c3.nostrsigner.commonsui.Res
@@ -149,11 +150,11 @@ fun EditPermission(
 private fun bunkerUriOf(
     app: PermissionsApp,
     accountHex: String,
-): String {
-    val relays = app.relays.joinToString("&") { "relay=${it.url}" }
-    val secret = if (app.useSecret) "&secret=${app.secret}" else ""
-    return "bunker://${app.localPubKey.ifEmpty { accountHex }}?$relays$secret"
-}
+): String = formatBunkerUri(
+    signerPubKey = app.localPubKey.ifEmpty { accountHex },
+    relays = app.relays,
+    secret = app.secret.takeIf { app.useSecret },
+)
 
 private fun alwaysAllowed(added: List<Permission>): List<PermissionGrant> = added.map {
     PermissionGrant(

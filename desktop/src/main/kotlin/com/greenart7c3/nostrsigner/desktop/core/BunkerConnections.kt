@@ -3,6 +3,7 @@ package com.greenart7c3.nostrsigner.desktop.core
 import com.greenart7c3.nostrsigner.common.EncryptionType
 import com.greenart7c3.nostrsigner.common.NostrConnectUri
 import com.greenart7c3.nostrsigner.common.SignerType
+import com.greenart7c3.nostrsigner.common.formatBunkerUri
 import com.greenart7c3.nostrsigner.common.generateBunkerPrivKey
 import com.greenart7c3.nostrsigner.common.localPubKeyFromPrivKey
 import com.greenart7c3.nostrsigner.commonsui.Permission
@@ -89,6 +90,9 @@ suspend fun BunkerEngine.createBunkerConnection(
     )
     AmberDesktop.store(account.npub).upsert(app)
     checkForNewRelaysAndUpdateAllFilters()
-    val relayParams = uriRelays.joinToString(separator = "&") { "relay=${it.url}" }
-    return "bunker://${localPubKeyFromPrivKey(connPrivKey)}?$relayParams&secret=$secret"
+    return formatBunkerUri(
+        signerPubKey = localPubKeyFromPrivKey(connPrivKey),
+        relays = uriRelays,
+        secret = secret,
+    )
 }

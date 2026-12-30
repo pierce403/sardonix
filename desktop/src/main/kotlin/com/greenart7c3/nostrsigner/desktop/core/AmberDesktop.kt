@@ -134,8 +134,8 @@ object AmberDesktop {
 
     val settings: DesktopSettings get() = SettingsStore.settings.value
 
-    fun newBunkerRelays(): List<NormalizedRelayUrl> = buildList {
-        val local = if (settings.localBunkerServer) LocalBunkerRelay.relayUrl() else null
+    fun newBunkerRelays(includeLocalRelay: Boolean = false): List<NormalizedRelayUrl> = buildList {
+        val local = if (includeLocalRelay && settings.localBunkerServer) LocalBunkerRelay.relayUrl() else null
         if (local != null) add(local)
         addAll(BunkerRelays.defaultRelays())
     }.distinct()

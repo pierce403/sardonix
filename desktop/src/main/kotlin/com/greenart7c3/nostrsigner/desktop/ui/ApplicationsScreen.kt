@@ -25,6 +25,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -70,13 +71,17 @@ import com.greenart7c3.nostrsigner.commonsui.d_relays_label
 import com.greenart7c3.nostrsigner.commonsui.d_sort_alphabetically
 import com.greenart7c3.nostrsigner.commonsui.d_sort_most_recent
 import com.greenart7c3.nostrsigner.commonsui.getStringBlocking
+import com.greenart7c3.nostrsigner.commonsui.include_local_bunker_relay
+import com.greenart7c3.nostrsigner.commonsui.include_local_bunker_relay_sub
 import com.greenart7c3.nostrsigner.commonsui.no_relays_added
 import com.greenart7c3.nostrsigner.commonsui.relays
 import com.greenart7c3.nostrsigner.desktop.core.AmberDesktop
 import com.greenart7c3.nostrsigner.desktop.core.AppWithPermissions
+import com.greenart7c3.nostrsigner.desktop.core.BunkerRelays
 import com.greenart7c3.nostrsigner.desktop.core.DateTimes
 import com.greenart7c3.nostrsigner.desktop.core.DeleteAfterType
 import com.greenart7c3.nostrsigner.desktop.core.DesktopAccount
+import com.greenart7c3.nostrsigner.desktop.core.LocalBunkerRelay
 import com.greenart7c3.nostrsigner.desktop.core.SettingsStore
 import com.greenart7c3.nostrsigner.desktop.core.addNostrConnect
 import com.greenart7c3.nostrsigner.desktop.core.createBunkerConnection
@@ -290,49 +295,20 @@ private fun NewBunkerDialog(
     account: DesktopAccount,
     onDismiss: () -> Unit,
 ) {
-    var name by remember { mutableStateOf("") }
-    var relays by remember { mutableStateOf(AmberDesktop.newBunkerRelays().map { it.url }) }
-    var deleteAfter by remember { mutableStateOf(DeleteAfterType.NEVER) }
-    var bunkerUri by remember { mutableStateOf<String?>(null) }
+    val state = remember { NewBunkerDialogState(AmberDesktop.newBunkerRelays().map { it.url }) }
+    val localBunkerEnabled = SettingsStore.settings.collectAsState().value.localBunkerServer
+    val localRelayUrl = localBunkerEnabled.takeIf { it }?.let { configuredLocalRelayUrl() }
     val scope = rememberCoroutineScope()
     val copyText = rememberCopyText()
 
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (bunkerUri == null) stringResource(Res.string.d_add_nsecbunker) else stringResource(Res.string.d_bunker_created)) },
-        text = {
-            Column(
-                Modifier.verticalScroll(rememberScrollState()),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                val uri = bunkerUri
-                if (uri == null) {
-                    NewBunkerFormFields(
-                        name = name,
-                        deleteAfter = deleteAfter,
-                        relays = relays,
-                        onNameChange = { name = it },
-                        onDeleteAfterChange = { deleteAfter = it },
-                        onRelaysChange = { relays = it },
-                    )
-                } else {
-                    BunkerCreatedContent(uri)
-                }
-            }
-        },
+        title = { Text(if (state.bunkerUri == null) stringResource(Res.string.d_add_nsecbunker) else stringResource(Res.string.d_bunker_created)) },
+        text = { NewBunkerDialogBody(state = state, localRelayUrl = localRelayUrl) },
         confirmButton = {
             NewBunkerConfirmButton(
-                uri = bunkerUri,
-                onCreate = {
-                    createBunker(
-                        account = account,
-                        name = name,
-                        relays = relays,
-                        deleteAfter = deleteAfter,
-                        scope = scope,
-                        onCreated = { bunkerUri = it },
-                    )
-                },
+                uri = state.bunkerUri,
+                onCreate = { createBunker(account, state.name, state.relays, state.deleteAfter, scope) { state.bunkerUri = it } },
                 onCopy = { uri ->
                     copyText(uri)
                     Toaster.toast(getStringBlocking(Res.string.d_copied_clipboard))
@@ -341,11 +317,58 @@ private fun NewBunkerDialog(
         },
         dismissButton = {
             AmberTextButton(
-                text = if (bunkerUri == null) stringResource(Res.string.cancel) else stringResource(Res.string.d_close),
+                text = if (state.bunkerUri == null) stringResource(Res.string.cancel) else stringResource(Res.string.d_close),
                 onClick = onDismiss,
             )
         },
     )
+}
+
+private class NewBunkerDialogState(initialRelays: List<String>) {
+    var name by mutableStateOf("")
+    var relays by mutableStateOf(initialRelays)
+    var includeLocalRelay by mutableStateOf(false)
+    var deleteAfter by mutableStateOf(DeleteAfterType.NEVER)
+    var bunkerUri by mutableStateOf<String?>(null)
+}
+
+@Composable
+private fun NewBunkerDialogBody(
+    state: NewBunkerDialogState,
+    localRelayUrl: String?,
+) {
+    Column(
+        Modifier.verticalScroll(rememberScrollState()),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        val uri = state.bunkerUri
+        if (uri != null) {
+            BunkerCreatedContent(uri)
+        } else {
+            NewBunkerFormFields(
+                name = state.name,
+                deleteAfter = state.deleteAfter,
+                relays = state.relays,
+                onNameChange = { state.name = it },
+                onDeleteAfterChange = { state.deleteAfter = it },
+                onRelaysChange = { updated ->
+                    state.relays = updated
+                    if (localRelayUrl != null && localRelayUrl !in updated) state.includeLocalRelay = false
+                },
+            )
+            if (localRelayUrl != null) {
+                Spacer(Modifier.height(12.dp))
+                DesktopIncludeLocalRelayRow(
+                    relayUrl = localRelayUrl,
+                    checked = state.includeLocalRelay,
+                    onCheckedChange = { checked ->
+                        state.includeLocalRelay = checked
+                        state.relays = updateDesktopLocalRelay(state.relays, localRelayUrl, checked)
+                    },
+                )
+            }
+        }
+    }
 }
 
 @Composable
@@ -396,6 +419,53 @@ private fun NewBunkerFormFields(
             relays = relays,
             onChange = onRelaysChange,
             modifier = Modifier.fillMaxWidth(),
+        )
+    }
+}
+
+private fun configuredLocalRelayUrl(): String = LocalBunkerRelay.relayUrl()?.url ?: "ws://127.0.0.1:${BunkerRelays.localBunkerPort()}/"
+
+private fun updateDesktopLocalRelay(
+    relays: List<String>,
+    localRelayUrl: String,
+    checked: Boolean,
+): List<String> {
+    if (checked) {
+        if (LocalBunkerRelay.relayUrl() == null) {
+            LocalBunkerRelay.start(BunkerRelays.localBunkerPort())
+        }
+        val activeUrl = LocalBunkerRelay.relayUrl()?.url ?: localRelayUrl
+        return if (activeUrl in relays) relays else listOf(activeUrl) + relays
+    }
+    val activeUrl = LocalBunkerRelay.relayUrl()?.url
+    return relays.filterNot { it == localRelayUrl || it == activeUrl }
+}
+
+@Composable
+private fun DesktopIncludeLocalRelayRow(
+    relayUrl: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = stringResource(Res.string.include_local_bunker_relay),
+                style = MaterialTheme.typography.bodyMedium,
+            )
+            Text(
+                text = stringResource(Res.string.include_local_bunker_relay_sub, relayUrl),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
         )
     }
 }

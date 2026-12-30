@@ -182,7 +182,7 @@ class StringsTest {
         assertEquals("Favourite relays list", string("en-GB", Res.string.event_kind_10012))
         assertEquals("Favorite relays list", string("en", Res.string.event_kind_10012))
         assertEquals(
-            "Closing the window minimises Amber to the system tray so it keeps answering requests.",
+            "Closing the window minimises Sardonyx to the system tray so it keeps answering requests.",
             string("en-GB", Res.string.d_keep_in_tray_sub),
         )
     }
@@ -200,7 +200,7 @@ class StringsTest {
 
     @Test
     fun `an apostrophe in the XML renders as an apostrophe`() {
-        assertTrue(string("en", Res.string.d_socket_name_unverified).contains("Amber can't verify it"))
+        assertTrue(string("en", Res.string.d_socket_name_unverified).contains("Sardonyx can't verify it"))
         assertTrue(string("fr", Res.string.d_socket_name_unverified).contains("N'approuvez"))
     }
 
@@ -215,7 +215,7 @@ class StringsTest {
     @Test
     fun `line breaks and apostrophes in the XML text are shown as written`() {
         assertTrue(string("en", Res.string.account_backup_tips_md).contains("\n\nYour account is secured"))
-        assertTrue(string("en", Res.string.d_socket_name_unverified).contains("Amber can't verify it"))
+        assertTrue(string("en", Res.string.d_socket_name_unverified).contains("Sardonyx can't verify it"))
     }
 
     @Test
@@ -334,7 +334,7 @@ class StringsTest {
     @Test
     fun theUnverifiedSocketNameWarningIsTranslatedEverywhere() {
         assertEquals(
-            "This tool chose its name itself and Amber can't verify it. Approve only if you just started it.",
+            "This tool chose its name itself and Sardonyx can't verify it. Approve only if you just started it.",
             string("en", Res.string.d_socket_name_unverified),
         )
         assertTranslatedEverywhere(Res.string.d_socket_name_unverified)

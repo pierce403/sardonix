@@ -25,7 +25,13 @@ object SharedFiles {
 
     private fun deleteSharesEarlierVersionsWroteToTheServedCacheRoot(cacheDir: File) {
         cacheDir.listFiles()?.filter { file ->
-            file.isFile && (file.name.endsWith(".ncryptsec") || file.name == "amber-logs.txt" || (file.name.startsWith("amber-update-") && file.name.endsWith(".apk")))
+            file.isFile &&
+                (
+                    file.name.endsWith(".ncryptsec") ||
+                        file.name == "amber-logs.txt" ||
+                        file.name == "sardonyx-logs.txt" ||
+                        ((file.name.startsWith("amber-update-") || file.name.startsWith("sardonyx-update-")) && file.name.endsWith(".apk"))
+                    )
         }?.forEach { it.delete() }
     }
 }

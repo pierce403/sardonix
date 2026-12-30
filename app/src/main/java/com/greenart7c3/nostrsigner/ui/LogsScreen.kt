@@ -88,7 +88,7 @@ private suspend fun shareLogs(context: Context, logs: List<LogEntry>) {
             val repeats = if (log.repeatCount > 1) " (x${log.repeatCount})" else ""
             "$time | ${log.url} | ${log.type} | ${log.message}$repeats"
         }
-    val logsFile = File(SharedFiles.freshShareDir(context), "amber-logs.txt")
+    val logsFile = File(SharedFiles.freshShareDir(context), "sardonyx-logs.txt")
     logsFile.writeText(logsText)
     val logsUri =
         FileProvider.getUriForFile(

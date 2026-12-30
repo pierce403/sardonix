@@ -109,7 +109,7 @@ data class AppIconSelection(
 
     companion object {
         const val ALIAS_PACKAGE = "com.greenart7c3.nostrsigner"
-        private val DarkIconBackground = Color(0xFF141418)
+        private val DarkIconBackground = Color(0xFF161224)
         private val SilverGradientBrush = Brush.linearGradient(
             colors = listOf(Color(0xFFEFEFEF), Color(0xFFD1D1D1), Color(0xFFB5B5B5)),
         )

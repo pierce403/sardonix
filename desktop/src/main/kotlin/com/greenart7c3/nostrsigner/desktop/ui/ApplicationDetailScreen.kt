@@ -47,6 +47,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.greenart7c3.nostrsigner.common.formatBunkerUri
 import com.greenart7c3.nostrsigner.common.generateBunkerPrivKey
 import com.greenart7c3.nostrsigner.common.localPubKeyFromPrivKey
 import com.greenart7c3.nostrsigner.commonsui.Permission
@@ -303,9 +304,11 @@ private fun ColumnScope.BunkerConnectionSection(
 
 private fun bunkerUriFor(account: DesktopAccount, app: AppRecord): String {
     val connectionPubKey = if (app.localKey.isNotEmpty()) localPubKeyFromPrivKey(app.localKey) else account.hexKey
-    val relayParams = app.relays.joinToString(separator = "&") { "relay=$it" }
-    val localSecret = if (app.useSecret) "&secret=${app.secret}" else ""
-    return "bunker://$connectionPubKey?$relayParams$localSecret"
+    return formatBunkerUri(
+        signerPubKey = connectionPubKey,
+        relays = app.normalizedRelays(),
+        secret = app.secret.takeIf { app.useSecret },
+    )
 }
 
 @Composable

@@ -248,7 +248,8 @@ private fun ConnectButtons(
             modifier = Modifier.weight(1f),
             onClick = onCancel,
             colors = ButtonDefaults.buttonColors(
-                containerColor = Color(0xFFFF6B00),
+                containerColor = Color(0xFF4E405E),
+                contentColor = Color.White,
             ),
             text = stringResource(Res.string.cancel),
         )
@@ -405,9 +406,7 @@ private fun CenteredButton(
         contentAlignment = Alignment.Center,
     ) {
         ElevatedButton(
-            colors = ButtonDefaults.buttonColors().copy(
-                contentColor = Color.Black,
-            ),
+            colors = ButtonDefaults.buttonColors(),
             shape = RoundedCornerShape(20),
             content = {
                 Text(text)

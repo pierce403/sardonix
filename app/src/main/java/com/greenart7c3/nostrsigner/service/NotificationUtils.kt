@@ -172,6 +172,7 @@ object NotificationUtils {
         contentPendingIntent: PendingIntent,
     ): NotificationCompat.Builder = NotificationCompat.Builder(applicationContext, channelId)
         .setSmallIcon(R.drawable.ic_notification)
+        .setColor(applicationContext.getColor(R.color.sardonyx_primary))
         .setContentTitle(messageTitle)
         .setContentText(messageBody)
         .setGroup(bunkerGroup?.id)
@@ -276,6 +277,7 @@ object NotificationUtils {
         val builder =
             NotificationCompat.Builder(applicationContext, channel.id)
                 .setSmallIcon(R.drawable.ic_notification)
+                .setColor(applicationContext.getColor(R.color.sardonyx_primary))
                 .setContentTitle(getStringBlocking(Res.string.update_available, version))
                 .setContentText(getStringBlocking(Res.string.update_available_notification_body))
                 .setContentIntent(pendingIntent)
@@ -318,6 +320,7 @@ object NotificationUtils {
                 channelId,
             )
                 .setSmallIcon(R.drawable.ic_notification)
+                .setColor(applicationContext.getColor(R.color.sardonyx_primary))
                 .setContentTitle(messageTitle)
                 .setContentText(getStringBlocking(Res.string.new_event_to_sign))
                 .setLargeIcon(picture?.bitmap)
@@ -337,6 +340,7 @@ object NotificationUtils {
                 channelId,
             )
                 .setSmallIcon(R.drawable.ic_notification)
+                .setColor(applicationContext.getColor(R.color.sardonyx_primary))
                 .setContentTitle(messageTitle)
                 .setContentText(messageBody)
                 .setLargeIcon(picture?.bitmap)

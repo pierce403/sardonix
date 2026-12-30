@@ -47,7 +47,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.ClipEntry
 import androidx.compose.ui.platform.Clipboard
 import androidx.compose.ui.platform.LocalClipboard
@@ -190,11 +189,10 @@ private fun TranslationReportButtons(
             ) {
                 Icon(
                     imageVector = Icons.Outlined.Done,
-                    tint = Color.Black,
                     contentDescription = stringResource(Res.string.translation_report_send),
                 )
                 Spacer(Modifier.size(4.dp))
-                Text(stringResource(Res.string.translation_report_send), color = Color.Black)
+                Text(stringResource(Res.string.translation_report_send))
             }
         }
     }

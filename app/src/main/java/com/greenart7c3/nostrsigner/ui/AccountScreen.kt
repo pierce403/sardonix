@@ -30,7 +30,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.rememberNavController
@@ -322,12 +321,10 @@ fun InformationDialog(
                     Icon(
                         imageVector = Icons.Outlined.Close,
                         contentDescription = null,
-                        tint = Color.Black,
                     )
                     Spacer(Modifier.width(5.dp))
                     Text(
                         text = stringResource(Res.string.no),
-                        color = Color.Black,
                     )
                 }
             }
@@ -344,12 +341,10 @@ fun InformationDialog(
                     Icon(
                         imageVector = Icons.Outlined.Done,
                         contentDescription = null,
-                        tint = Color.Black,
                     )
                     Spacer(Modifier.width(5.dp))
                     Text(
                         text = stringResource(Res.string.yes),
-                        color = Color.Black,
                     )
                 }
             }
@@ -381,12 +376,10 @@ fun InformationDialog(
                     Icon(
                         imageVector = Icons.Outlined.Done,
                         contentDescription = null,
-                        tint = Color.Black,
                     )
                     Spacer(Modifier.width(5.dp))
                     Text(
                         text = stringResource(Res.string.ok),
-                        color = Color.Black,
                     )
                 }
             }

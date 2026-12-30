@@ -410,7 +410,7 @@ class BunkerResponder(
         val isBrandNewConnection = saved == null && bunkerRequest.request is BunkerRequestConnect
         val fallbackRelays = if (isBrandNewConnection) {
             localBunkerRelay.startIfEnabled()
-            localBunkerRelay.newBunkerRelays()
+            localBunkerRelay.newBunkerRelays(includeLocalRelay = true)
         } else {
             settingsStore.settings.defaultRelays
         }

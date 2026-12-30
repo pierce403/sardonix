@@ -29,6 +29,7 @@ import com.vitorpamplona.quartz.nip01Core.relay.sockets.WebsocketBuilder
 import com.vitorpamplona.quartz.nip01Core.signers.NostrSignerInternal
 import com.vitorpamplona.quartz.nip46RemoteSigner.BunkerResponse
 import com.vitorpamplona.quartz.nip46RemoteSigner.NostrConnectEvent
+import com.vitorpamplona.quartz.nip46RemoteSigner.NostrConnectURI
 import com.vitorpamplona.quartz.utils.TimeUtils
 import java.io.File
 import java.net.ServerSocket
@@ -155,10 +156,10 @@ class BunkerOverLocalRelayTest {
             val account = AccountManager.addAccount(KeyPair(), name = "local-relay-e2e")
             val engine = AmberDesktop.engine
             engine.checkForNewRelaysAndUpdateAllFilters()
-            val bunkerUri = engine.createBunkerConnection(account, "local-relay-e2e-app", AmberDesktop.newBunkerRelays())
+            val bunkerUri = engine.createBunkerConnection(account, "local-relay-e2e-app", AmberDesktop.newBunkerRelays(includeLocalRelay = true))
             assertEquals(
                 "with local-only defaults the bunker URI references the local relay alone",
-                listOf("relay=${relay.url}"),
+                listOf("relay=${NostrConnectURI.encode(relay.url)}"),
                 bunkerUri.substringAfter("?").substringBefore("&secret=").split("&"),
             )
             val signerPubKey = bunkerUri.removePrefix("bunker://").substringBefore("?")
@@ -201,7 +202,7 @@ class BunkerOverLocalRelayTest {
             val account = AccountManager.addAccount(KeyPair(), name = "port-guard")
             val engine = AmberDesktop.engine
             engine.checkForNewRelaysAndUpdateAllFilters()
-            engine.createBunkerConnection(account, "port-guard-app", AmberDesktop.newBunkerRelays())
+            engine.createBunkerConnection(account, "port-guard-app", AmberDesktop.newBunkerRelays(includeLocalRelay = true))
 
             val probe2 = ServerSocket(0)
             val port2 = probe2.localPort
@@ -239,13 +240,24 @@ class BunkerOverLocalRelayTest {
                     localBunkerServer = true,
                 )
             }
+            assertEquals(
+                listOf("wss://relay.one.example/", "wss://relay.two.example/"),
+                AmberDesktop.newBunkerRelays().map { it.url },
+            )
+            assertEquals(
+                listOf(local.url, "wss://relay.one.example/", "wss://relay.two.example/"),
+                AmberDesktop.newBunkerRelays(includeLocalRelay = true).map { it.url },
+            )
             fun removedInTheDialog(relay: NormalizedRelayUrl) = relay == local || relay.url == "wss://relay.one.example/"
-            val selected = AmberDesktop.newBunkerRelays().filterNot { removedInTheDialog(it) }
+            val selected = AmberDesktop.newBunkerRelays(includeLocalRelay = true).filterNot { removedInTheDialog(it) }
             assertEquals(listOf("wss://relay.two.example/"), selected.map { it.url })
 
             val account = AccountManager.addAccount(KeyPair(), name = "selected-relays")
             val bunkerUri = AmberDesktop.engine.createBunkerConnection(account, "selected-relays-app", selected)
-            assertEquals(listOf("relay=wss://relay.two.example/"), bunkerUri.substringAfter("?").substringBefore("&secret=").split("&"))
+            assertEquals(
+                listOf("relay=${NostrConnectURI.encode("wss://relay.two.example/")}"),
+                bunkerUri.substringAfter("?").substringBefore("&secret=").split("&"),
+            )
             val app = AmberDesktop.store(account.npub).apps.value.first { it.app.name == "selected-relays-app" }
             assertEquals(listOf("wss://relay.two.example/"), app.app.relays)
         } finally {

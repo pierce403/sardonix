@@ -170,7 +170,7 @@ internal object FileChooser {
         SwingUtilities.invokeLater {
             val chooser = JFileChooser().apply {
                 dialogTitle = title
-                fileFilter = FileNameExtensionFilter("Amber Backup (*.jsonl, *.ncryptsec)", "jsonl", "ncryptsec")
+                fileFilter = FileNameExtensionFilter("Sardonyx Backup (*.jsonl, *.ncryptsec)", "jsonl", "ncryptsec")
                 if (!open && defaultFileName.isNotBlank()) {
                     selectedFile = File(currentDirectory, defaultFileName)
                 }

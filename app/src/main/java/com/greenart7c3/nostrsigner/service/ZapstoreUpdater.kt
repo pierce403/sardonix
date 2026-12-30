@@ -357,7 +357,7 @@ class ZapstoreUpdater(
         @Suppress("USELESS_ELVIS")
         val body = response.body ?: return null
         val contentLength = body.contentLength()
-        val apkFile = File(SharedFiles.updatesDir(context), "amber-update-${release.version}.apk")
+        val apkFile = File(SharedFiles.updatesDir(context), "sardonyx-update-${release.version}.apk")
 
         val digest = MessageDigest.getInstance("SHA-256")
         var bytesRead = 0L

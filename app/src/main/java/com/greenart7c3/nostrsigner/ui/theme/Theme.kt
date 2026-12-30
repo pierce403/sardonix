@@ -42,26 +42,44 @@ val Size35dp = 35.dp
 val ButtonBorder = RoundedCornerShape(20.dp)
 val Size20Modifier = Modifier.size(20.dp)
 
-val primaryColor = Color(0xFFFFCA62)
-val primaryVariant = Color(0xFFC8541A)
-val secondaryColor = Color(0xFFFFCA62)
-val orange = Color(0xFFFF6B00)
+val primaryColor = Color(0xFFB83342)
+val primaryVariant = Color(0xFF9E2B39)
+val secondaryColor = Color(0xFFE07A82)
+val orange = Color(0xFF8F2433)
 val connectedColorLight = Color(0xFF1B5E20)
 val connectedColorDark = Color(0xFF81C784)
 
+private val obsidianBackground = Color(0xFF14111F)
+private val darkPrimary = Color(0xFFCC4250)
+
 private val DarkColorPalette =
     darkColorScheme(
-        primary = primaryColor,
-        onPrimary = Color.Black,
-        secondary = primaryVariant,
-        tertiary = secondaryColor,
-        primaryContainer = secondaryColor,
-        onPrimaryContainer = Color.Black,
-        secondaryContainer = secondaryColor,
-        onSecondaryContainer = Color.Black,
+        primary = darkPrimary,
+        onPrimary = Color.White,
+        secondary = secondaryColor,
+        onSecondary = Color(0xFF2B0910),
+        tertiary = Color(0xFFD9917E),
+        onTertiary = Color(0xFF2C120C),
+        primaryContainer = Color(0xFF5C1925),
+        onPrimaryContainer = Color(0xFFFFDAD9),
+        secondaryContainer = Color(0xFF452333),
+        onSecondaryContainer = Color(0xFFFFDAD9),
+        background = obsidianBackground,
+        onBackground = Color(0xFFF5EEF2),
+        surface = Color(0xFF1C172B),
+        onSurface = Color(0xFFF5EEF2),
+        surfaceVariant = Color(0xFF28213A),
+        onSurfaceVariant = Color(0xFFCBBEC9),
+        surfaceContainerLowest = Color(0xFF0F0C18),
+        surfaceContainerLow = Color(0xFF181425),
+        surfaceContainer = Color(0xFF1F1A2F),
+        surfaceContainerHigh = Color(0xFF27213B),
+        surfaceContainerHighest = Color(0xFF322B4A),
+        outline = Color(0xFF514663),
+        outlineVariant = Color(0xFF362E47),
     )
 
-private val amoledOutline = Color(0xFF3D3D3D)
+private val amoledOutline = Color(0xFF3D344A)
 
 private val AmoledColorPalette =
     DarkColorPalette.copy(
@@ -82,13 +100,25 @@ private val AmoledColorPalette =
 private val LightColorPalette =
     lightColorScheme(
         primary = primaryColor,
-        onPrimary = Color.Black,
+        onPrimary = Color.White,
         secondary = primaryVariant,
-        tertiary = secondaryColor,
-        primaryContainer = secondaryColor,
-        secondaryContainer = secondaryColor,
-        surface = Color(0xFFFFDE9E),
-        surfaceContainer = Color(0xFFFFDE9E),
+        onSecondary = Color.White,
+        tertiary = Color(0xFF8C4A3E),
+        onTertiary = Color.White,
+        primaryContainer = Color(0xFFF7CDD2),
+        onPrimaryContainer = Color(0xFF420912),
+        secondaryContainer = Color(0xFFF3D1D6),
+        onSecondaryContainer = Color(0xFF3B0C14),
+        background = Color(0xFFFFFBFA),
+        onBackground = Color(0xFF1D1419),
+        surface = Color(0xFFF8E3E6),
+        onSurface = Color(0xFF1D1419),
+        surfaceVariant = Color(0xFFF3E0E3),
+        onSurfaceVariant = Color(0xFF57434A),
+        surfaceContainerLow = Color(0xFFFCF0F2),
+        surfaceContainer = Color(0xFFF8E3E6),
+        surfaceContainerHigh = Color(0xFFF2D6DA),
+        surfaceContainerHighest = Color(0xFFEBC8CD),
     )
 
 private val LocalDarkTheme = staticCompositionLocalOf { false }

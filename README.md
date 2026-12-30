@@ -50,16 +50,16 @@ By contributing to this repository, you agree to license your work under the MIT
 
 ## Test coverage
 
-Line coverage measured with [Kover](https://github.com/Kotlin/kotlinx-kover) on every push to `master` (generated code excluded):
+Line coverage measured with [Kover](https://github.com/Kotlin/kotlinx-kover) on every push to `main` (generated code excluded):
 
 | Module                    | Line coverage |
 | ------------------------- | ------------- |
-| `:app` (Android)          | [![app coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fapp.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:desktop`                | [![desktop coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fdesktop.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:cli`                    | [![cli coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcli.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:common`                 | [![common coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommon.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
-| `:commonsui`              | [![commonsui coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommonsui.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
-| **Total (merged report)** | [![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Ftotal.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amaster) |
+| `:app` (Android)          | [![app coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fapp.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
+| `:desktop`                | [![desktop coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fdesktop.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
+| `:cli`                    | [![cli coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcli.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
+| `:common`                 | [![common coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommon.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
+| `:commonsui`              | [![commonsui coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Fcommonsui.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
+| **Total (merged report)** | [![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpierce403%2Fsardonyx%2Fcoverage-badges%2Ftotal.json)](https://github.com/pierce403/sardonyx/actions/workflows/build.yml?query=branch%3Amain) |
 
 Every [CI run](https://github.com/pierce403/sardonyx/actions/workflows/build.yml) checks the per-module minimums with `koverVerify` and attaches the full HTML report as the **Coverage report** artifact. To generate it locally, run `./gradlew koverXmlReport koverHtmlReport` and open `build/reports/kover/html/index.html`.
 

@@ -144,7 +144,11 @@ private fun AccountStore.savedSocketApplication(req: PendingBunkerRequest): AppW
 
 private fun approvalRelays(req: PendingBunkerRequest, savedApplication: AppWithPermissions?): List<NormalizedRelayUrl> {
     if (req.isLocalSocket) return emptyList()
-    val newConnectionRelays = if (req.isNostrConnectUri) req.relays.ifEmpty { AmberDesktop.newBunkerRelays() } else AmberDesktop.newBunkerRelays()
+    val newConnectionRelays = if (req.isNostrConnectUri) {
+        req.relays.ifEmpty { AmberDesktop.newBunkerRelays(includeLocalRelay = true) }
+    } else {
+        AmberDesktop.newBunkerRelays(includeLocalRelay = true)
+    }
     return savedApplication?.app?.normalizedRelays()?.ifEmpty { BunkerRelays.defaultRelays() } ?: newConnectionRelays
 }
 

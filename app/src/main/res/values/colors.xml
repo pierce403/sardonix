@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="black">#FF000000</color>
+    <color name="sardonyx_obsidian">#FF14111F</color>
+    <color name="sardonyx_primary">#FFB83342</color>
+    <color name="sardonyx_surface_light">#FFF8E3E6</color>
 </resources>

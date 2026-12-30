@@ -44,7 +44,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.ClipEntry
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalContext
@@ -189,11 +188,10 @@ private fun CrashReportButtons(
             ) {
                 Icon(
                     imageVector = Icons.Outlined.Done,
-                    tint = Color.Black,
                     contentDescription = stringResource(Res.string.crashreport_found_send),
                 )
                 Spacer(Modifier.size(4.dp))
-                Text(stringResource(Res.string.crashreport_found_send), color = Color.Black)
+                Text(stringResource(Res.string.crashreport_found_send))
             }
         }
     }

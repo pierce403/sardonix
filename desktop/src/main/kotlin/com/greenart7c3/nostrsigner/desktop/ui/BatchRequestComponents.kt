@@ -317,7 +317,7 @@ private fun DesktopBulkActionRow(
             text = stringResource(Res.string.batch_approve_all),
             style = MaterialTheme.typography.labelMedium,
             fontWeight = FontWeight.SemiBold,
-            color = if (dark) primaryColor else Color(0xFF7A4900),
+            color = if (dark) MaterialTheme.colorScheme.secondary else primaryVariant,
             modifier = Modifier
                 .clip(RoundedCornerShape(8.dp))
                 .background(primaryColor.copy(alpha = 0.2f))
@@ -602,7 +602,7 @@ private fun DesktopCountPill(
     val bg = if (state == DesktopGroupState.ALL_DENIED) MaterialTheme.colorScheme.errorContainer else primaryColor.copy(alpha = 0.22f)
     val fg = when (state) {
         DesktopGroupState.ALL_DENIED -> MaterialTheme.colorScheme.onErrorContainer
-        else -> if (dark) primaryColor else Color(0xFF6B4100)
+        else -> if (dark) MaterialTheme.colorScheme.secondary else primaryVariant
     }
     val borderMod = if (state == DesktopGroupState.PARTIAL) Modifier.border(1.dp, primaryColor, RoundedCornerShape(999.dp)) else Modifier
     Text(
@@ -626,8 +626,8 @@ private fun DesktopApproveDenyToggle(
         DesktopGroupState.ALL_DENIED -> Color.Transparent
     }
     val approveFg = when (state) {
-        DesktopGroupState.ALL_APPROVED -> Color(0xFF201A0B)
-        DesktopGroupState.PARTIAL -> if (dark) primaryColor else Color(0xFF5C3900)
+        DesktopGroupState.ALL_APPROVED -> Color.White
+        DesktopGroupState.PARTIAL -> if (dark) MaterialTheme.colorScheme.secondary else primaryVariant
         DesktopGroupState.ALL_DENIED -> MaterialTheme.colorScheme.onSurfaceVariant
     }
     val denyBg = if (state == DesktopGroupState.ALL_DENIED) MaterialTheme.colorScheme.error else Color.Transparent
@@ -759,7 +759,7 @@ private fun <T> DesktopInlineOptionStrip(
                     text = optionLabel(option),
                     style = MaterialTheme.typography.labelSmall,
                     fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal,
-                    color = if (isSelected) Color(0xFF201A0B) else MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = if (isSelected) Color.White else MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier
                         .clip(RoundedCornerShape(5.dp))
                         .background(if (isSelected) primaryColor else Color.Transparent)
@@ -854,7 +854,7 @@ private fun DesktopItemApprovalToggle(
             Icon(
                 imageVector = Icons.Default.Check,
                 contentDescription = stringResource(Res.string.approve),
-                tint = if (approved) Color(0xFF201A0B) else MaterialTheme.colorScheme.onSurfaceVariant,
+                tint = if (approved) Color.White else MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.size(15.dp),
             )
         }
@@ -938,7 +938,7 @@ private fun InspectorDecisionBanner(
 ) {
     val bg = if (approved) primaryColor.copy(alpha = 0.16f) else MaterialTheme.colorScheme.errorContainer
     val fg = if (approved) {
-        if (isDesktopDark()) primaryColor else Color(0xFF5C3900)
+        if (isDesktopDark()) MaterialTheme.colorScheme.secondary else primaryVariant
     } else {
         MaterialTheme.colorScheme.onErrorContainer
     }

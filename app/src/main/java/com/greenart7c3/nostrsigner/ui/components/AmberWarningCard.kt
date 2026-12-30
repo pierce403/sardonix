@@ -13,7 +13,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.greenart7c3.nostrsigner.ui.theme.AmberPreview
@@ -42,7 +41,7 @@ fun AmberWarningCard(
             Text(
                 text = message,
                 modifier = Modifier.wrapContentSize(),
-                color = Color.Black,
+                color = MaterialTheme.colorScheme.onPrimary,
             )
             TextButton(
                 onClick = onClick,
@@ -50,7 +49,7 @@ fun AmberWarningCard(
                     Text(
                         text = buttonText,
                         fontWeight = FontWeight.Bold,
-                        color = Color.Black,
+                        color = MaterialTheme.colorScheme.onPrimary,
                     )
                 },
             )

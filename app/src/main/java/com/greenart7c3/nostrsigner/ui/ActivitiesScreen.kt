@@ -266,7 +266,7 @@ fun ActivityRow(
             Icon(
                 if (activity.accepted) Icons.Default.Check else Icons.Default.Close,
                 contentDescription = null,
-                tint = if (activity.accepted) Color(0xFF1D8802) else Color(0xFFFF6B00),
+                tint = if (activity.accepted) Color(0xFF1D8802) else Color(0xFFD14957),
                 modifier = Modifier.padding(start = 10.dp, top = 4.dp, bottom = 16.dp),
             )
         }

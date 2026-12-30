@@ -20,6 +20,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -55,6 +56,8 @@ import com.greenart7c3.nostrsigner.commonsui.copy_to_clipboard
 import com.greenart7c3.nostrsigner.commonsui.create
 import com.greenart7c3.nostrsigner.commonsui.create_nsecbunker_description
 import com.greenart7c3.nostrsigner.commonsui.delete_after
+import com.greenart7c3.nostrsigner.commonsui.include_local_bunker_relay
+import com.greenart7c3.nostrsigner.commonsui.include_local_bunker_relay_sub
 import com.greenart7c3.nostrsigner.commonsui.kill_switch_message
 import com.greenart7c3.nostrsigner.commonsui.name
 import com.greenart7c3.nostrsigner.commonsui.name_cannot_be_empty
@@ -68,6 +71,7 @@ import com.greenart7c3.nostrsigner.commonsui.wss
 import com.greenart7c3.nostrsigner.commonsui.your_nsec_bunker_has_been_created
 import com.greenart7c3.nostrsigner.models.Account
 import com.greenart7c3.nostrsigner.okhttp.OkHttpWebSocket
+import com.greenart7c3.nostrsigner.service.LocalBunkerRelayServer
 import com.greenart7c3.nostrsigner.ui.actions.onAddRelay
 import com.greenart7c3.nostrsigner.ui.components.AmberButton
 import com.greenart7c3.nostrsigner.ui.components.TitleExplainer
@@ -102,52 +106,64 @@ fun NewNsecBunkerScreen(
         focusRequester.requestFocus()
     }
 
-    LaunchedEffect(localBunkerRelay) {
-        val localRelay = withContext(Dispatchers.IO) {
-            localBunkerRelay.startIfEnabled()
-        }
-        if (localRelay != null && localRelay !in form.relays) {
-            form.relays.add(0, localRelay)
-        }
-    }
-
     if (form.isLoading.value) {
         CenterCircularProgressIndicator(
             modifier = Modifier,
             text = stringResource(Res.string.testing_relay),
         )
     } else {
-        Column(
-            modifier = modifier
-                .fillMaxSize(),
-        ) {
-            Text(stringResource(Res.string.create_nsecbunker_description))
+        NewBunkerFormBody(
+            form = form,
+            localBunkerRelay = localBunkerRelay,
+            focusRequester = focusRequester,
+            onAddRelay = { form.addRelay(scope, { accountRepository.getSavedRelays(account) }, relayClient.factory, context) },
+            onCreate = {
+                val deleteAfter = deleteAfterToSeconds(parseDeleteAfterType(form.deleteAfterIndex))
+                viewModel.create(account, form.name.text, form.relays.toList(), form.secret, deleteAfter) {
+                    navController.navigate("NewNsecBunkerCreated/${form.secret}")
+                }
+            },
+            modifier = modifier,
+        )
+    }
+}
 
-            BunkerNameField(name = form.name, onNameChange = { form.name = it }, focusRequester = focusRequester)
-
-            DeleteAfterSetting(selectedIndex = form.deleteAfterIndex, onSelect = { form.deleteAfterIndex = it })
-
-            RelayUrlField(
-                text = form.relayText.value.text,
-                onTextChange = { form.relayText.value = TextFieldValue(it) },
-                onAdd = {
-                    form.addRelay(scope, { accountRepository.getSavedRelays(account) }, relayClient.factory, context)
-                },
-            )
-
-            BunkerRelayList(relays = form.relays, onRemove = { form.relays.removeAt(it) })
-
-            CreateBunkerButton(
-                hasRelays = form.relays.isNotEmpty(),
-                hasName = form.name.text.isNotBlank(),
-                onCreate = {
-                    val deleteAfter = deleteAfterToSeconds(parseDeleteAfterType(form.deleteAfterIndex))
-                    viewModel.create(account, form.name.text, form.relays.toList(), form.secret, deleteAfter) {
-                        navController.navigate("NewNsecBunkerCreated/${form.secret}")
-                    }
-                },
+@Composable
+private fun NewBunkerFormBody(
+    form: NewBunkerForm,
+    localBunkerRelay: LocalBunkerRelayServer,
+    focusRequester: FocusRequester,
+    onAddRelay: () -> Unit,
+    onCreate: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val scope = rememberCoroutineScope()
+    val localRelayUrl = remember(localBunkerRelay) { localBunkerRelay.configuredRelayUrl() }
+    Column(modifier = modifier.fillMaxSize()) {
+        Text(stringResource(Res.string.create_nsecbunker_description))
+        BunkerNameField(name = form.name, onNameChange = { form.name = it }, focusRequester = focusRequester)
+        DeleteAfterSetting(selectedIndex = form.deleteAfterIndex, onSelect = { form.deleteAfterIndex = it })
+        if (localRelayUrl != null) {
+            IncludeLocalRelayRow(
+                relayUrl = localRelayUrl.url,
+                checked = form.includeLocalRelay,
+                onCheckedChange = { form.setIncludeLocalRelay(it, localBunkerRelay, localRelayUrl, scope) },
             )
         }
+        RelayUrlField(
+            text = form.relayText.value.text,
+            onTextChange = { form.relayText.value = TextFieldValue(it) },
+            onAdd = onAddRelay,
+        )
+        BunkerRelayList(
+            relays = form.relays,
+            onRemove = { form.removeRelay(it, localBunkerRelay, localRelayUrl) },
+        )
+        CreateBunkerButton(
+            hasRelays = form.relays.isNotEmpty(),
+            hasName = form.name.text.isNotBlank(),
+            onCreate = onCreate,
+        )
     }
 }
 
@@ -157,9 +173,42 @@ private class NewBunkerForm(initialRelays: List<NormalizedRelayUrl>) {
     var name by mutableStateOf(TextFieldValue(AnnotatedString("")))
     val relays = mutableStateListOf(*initialRelays.toTypedArray())
     var deleteAfterIndex by mutableIntStateOf(DeleteAfterType.NEVER.screenCode)
+    var includeLocalRelay by mutableStateOf(false)
 
     val relayText = mutableStateOf(TextFieldValue(""))
     val isLoading = mutableStateOf(false)
+
+    fun setIncludeLocalRelay(
+        checked: Boolean,
+        localBunkerRelay: LocalBunkerRelayServer,
+        localRelayUrl: NormalizedRelayUrl,
+        scope: CoroutineScope,
+    ) {
+        includeLocalRelay = checked
+        if (checked) {
+            scope.launch {
+                val started = withContext(Dispatchers.IO) { localBunkerRelay.startIfEnabled() }
+                if (started != null && started !in relays) {
+                    relays.add(0, started)
+                } else if (started == null) {
+                    includeLocalRelay = false
+                }
+            }
+        } else {
+            relays.removeAll { it == localRelayUrl || it == localBunkerRelay.relayUrl() }
+        }
+    }
+
+    fun removeRelay(
+        index: Int,
+        localBunkerRelay: LocalBunkerRelayServer,
+        localRelayUrl: NormalizedRelayUrl?,
+    ) {
+        val removed = relays.removeAt(index)
+        if (removed == localRelayUrl || removed == localBunkerRelay.relayUrl()) {
+            includeLocalRelay = false
+        }
+    }
 
     fun addRelay(
         scope: CoroutineScope,
@@ -205,6 +254,37 @@ internal fun DeleteAfterSetting(
             deleteAfterItems,
             selectedIndex,
             onSelect = onSelect,
+        )
+    }
+}
+
+@Composable
+private fun IncludeLocalRelayRow(
+    relayUrl: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = stringResource(Res.string.include_local_bunker_relay),
+                style = MaterialTheme.typography.bodyLarge,
+            )
+            Text(
+                text = stringResource(Res.string.include_local_bunker_relay_sub, relayUrl),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
         )
     }
 }

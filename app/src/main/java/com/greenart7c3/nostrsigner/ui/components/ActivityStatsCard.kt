@@ -48,7 +48,7 @@ import com.greenart7c3.nostrsigner.ui.theme.amoledBorder
 import org.jetbrains.compose.resources.stringResource
 
 private val AcceptedColor = Color(0xFF1D8802)
-private val RejectedColor = Color(0xFFFF6B00)
+private val RejectedColor = Color(0xFFD14957)
 
 @Composable
 fun ActivityStatsCard(

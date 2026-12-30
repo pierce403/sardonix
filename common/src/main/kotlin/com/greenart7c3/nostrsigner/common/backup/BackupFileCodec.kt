@@ -21,7 +21,7 @@ fun validateBackupPassword(password: String, confirmation: String): BackupPasswo
     else -> null
 }
 
-fun backupFilename(timestamp: String): String = "amber_backup_$timestamp.jsonl"
+fun backupFilename(timestamp: String): String = "sardonyx_backup_$timestamp.jsonl"
 
 enum class BackupFileFormat {
     JSONL,

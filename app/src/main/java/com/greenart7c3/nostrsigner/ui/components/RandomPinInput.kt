@@ -21,6 +21,7 @@ import androidx.compose.material.icons.filled.Done
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -230,7 +231,7 @@ private fun PinDigitButton(
     ) {
         Text(
             digit.toString(),
-            color = Color.Black,
+            color = MaterialTheme.colorScheme.onPrimary,
             modifier = Modifier.scale(1.50f),
         )
     }
@@ -253,7 +254,7 @@ private fun PinIconButton(
         Icon(
             imageVector,
             contentDescription = contentDescription,
-            tint = Color.Black,
+            tint = MaterialTheme.colorScheme.onPrimary,
         )
     }
 }

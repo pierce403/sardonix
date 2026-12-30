@@ -241,7 +241,7 @@ private fun BatchBulkActions(
             text = stringResource(Res.string.batch_approve_all),
             style = MaterialTheme.typography.labelMedium,
             fontWeight = FontWeight.SemiBold,
-            color = if (dark) MaterialTheme.colorScheme.primary else Color(0xFF7A4900),
+            color = if (dark) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary,
             modifier = Modifier
                 .clip(RoundedCornerShape(8.dp))
                 .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.2f))
@@ -443,7 +443,7 @@ private fun BatchCountPill(
     }
     val textColor = when (state) {
         GroupApprovalState.ALL_DENIED -> MaterialTheme.colorScheme.onErrorContainer
-        GroupApprovalState.ALL_APPROVED, GroupApprovalState.PARTIAL -> if (dark) MaterialTheme.colorScheme.primary else Color(0xFF6B4100)
+        GroupApprovalState.ALL_APPROVED, GroupApprovalState.PARTIAL -> if (dark) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary
     }
     val borderMod = if (state == GroupApprovalState.PARTIAL) {
         Modifier.border(1.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(999.dp))
@@ -474,8 +474,8 @@ private fun CompactApproveDenyToggle(
         GroupApprovalState.ALL_DENIED -> Color.Transparent
     }
     val approveText = when (state) {
-        GroupApprovalState.ALL_APPROVED -> Color.Black
-        GroupApprovalState.PARTIAL -> if (dark) MaterialTheme.colorScheme.primary else Color(0xFF5C3900)
+        GroupApprovalState.ALL_APPROVED -> MaterialTheme.colorScheme.onPrimary
+        GroupApprovalState.PARTIAL -> if (dark) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary
         GroupApprovalState.ALL_DENIED -> MaterialTheme.colorScheme.onSurfaceVariant
     }
     val denyBg = if (state == GroupApprovalState.ALL_DENIED) MaterialTheme.colorScheme.error else Color.Transparent
@@ -593,7 +593,7 @@ private fun <T> CompactOptionGroup(
                     text = optionLabel(option),
                     style = MaterialTheme.typography.labelMedium,
                     fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal,
-                    color = if (isSelected) Color.Black else MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = if (isSelected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
                     modifier = Modifier
                         .clip(RoundedCornerShape(6.dp))
@@ -626,7 +626,7 @@ fun CompactItemApprovalToggle(
         ToggleIconButton(
             selected = approved,
             selectedBackground = MaterialTheme.colorScheme.primary,
-            selectedContentColor = Color.Black,
+            selectedContentColor = MaterialTheme.colorScheme.onPrimary,
             icon = Icons.Default.Check,
             contentDescription = stringResource(Res.string.approve),
             onClick = { onApproveChange(true) },

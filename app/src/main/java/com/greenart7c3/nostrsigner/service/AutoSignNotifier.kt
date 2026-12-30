@@ -213,6 +213,7 @@ object AutoSignNotificationDispatcher {
             val summaryPendingIntent = contentPendingIntent(applicationContext, AUTO_SIGN_SUMMARY_ID, content.targetRoute, content.accountNpub)
             val summaryNotification = NotificationCompat.Builder(applicationContext, channel.id)
                 .setSmallIcon(R.drawable.ic_notification)
+                .setColor(applicationContext.getColor(R.color.sardonyx_primary))
                 .setContentTitle(getStringBlocking(Res.string.auto_sign_notifications))
                 .setContentText(getStringBlocking(Res.string.auto_signed_summary, plan.totalCount))
                 .setGroup(AUTO_SIGN_GROUP_KEY)
@@ -252,6 +253,7 @@ object AutoSignNotificationDispatcher {
         contentPendingIntent: PendingIntent,
     ): NotificationCompat.Builder = NotificationCompat.Builder(applicationContext, channelId)
         .setSmallIcon(R.drawable.ic_notification)
+        .setColor(applicationContext.getColor(R.color.sardonyx_primary))
         .setContentTitle(title)
         .setContentText(body)
         .setGroup(AUTO_SIGN_GROUP_KEY)

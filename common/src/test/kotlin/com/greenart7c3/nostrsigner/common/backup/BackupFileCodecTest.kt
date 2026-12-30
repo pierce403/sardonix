@@ -24,7 +24,7 @@ class BackupFileCodecTest {
         assertEquals(BackupPasswordError.TOO_SHORT, validateBackupPassword("1234567", "1234567"))
         assertEquals(BackupPasswordError.MISMATCH, validateBackupPassword("12345678", "87654321"))
         assertNull(validateBackupPassword("12345678", "12345678"))
-        assertEquals("amber_backup_20261221_101500.jsonl", backupFilename("20261221_101500"))
+        assertEquals("sardonyx_backup_20261221_101500.jsonl", backupFilename("20261221_101500"))
     }
 
     @Test

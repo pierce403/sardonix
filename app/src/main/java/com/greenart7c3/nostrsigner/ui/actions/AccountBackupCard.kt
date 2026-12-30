@@ -189,7 +189,7 @@ internal fun BackupIconButton(
     text: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    colors: ButtonColors = ButtonDefaults.buttonColors().copy(contentColor = Color.Black),
+    colors: ButtonColors = ButtonDefaults.buttonColors(),
 ) {
     Button(
         onClick = onClick,

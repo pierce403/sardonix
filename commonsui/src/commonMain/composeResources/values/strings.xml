@@ -58,7 +58,7 @@ Your account is secured by a secret key. The key is long random string starting 
     <string name="support_development">Support development</string>
     <string name="source_code">Source code</string>
     <string name="privacy_policy">Privacy policy</string>
-    <string name="privacy_policy_uri" translatable="false">https://github.com/pierce403/sardonyx/blob/master/docs/PRIVACY.md</string>
+    <string name="privacy_policy_uri" translatable="false">https://github.com/pierce403/sardonyx/blob/main/docs/PRIVACY.md</string>
     <string name="amber_github_uri" translatable="false">https://github.com/pierce403/sardonyx</string>
     <string name="show_qr_code">Show QR Code</string>
     <string name="account_backup_tips3_md" tools:ignore="Typos">For additional security, you can encrypt your key with a password. This key starts with **ncryptsec1** and cannot be used without your password.
@@ -1057,17 +1057,19 @@ What you can do:
     <string name="d_tray_icon_black">Black</string>
     <string name="d_desktop">Desktop</string>
     <string name="d_keep_in_tray">Keep running in the tray</string>
-    <string name="d_keep_in_tray_sub">Closing the window minimizes Amber to the system tray so it keeps answering requests.</string>
+    <string name="d_keep_in_tray_sub">Closing the window minimizes Sardonyx to the system tray so it keeps answering requests.</string>
     <string name="d_notifications">Notifications</string>
     <string name="d_notifications_sub">Show a system notification when a request needs your approval.</string>
     <string name="d_fetch_profiles">Fetch profiles</string>
     <string name="d_fetch_profiles_sub">Load each account's name and picture from the profile relays. Turn off to never contact them.</string>
     <string name="d_start_on_boot">Start on boot</string>
-    <string name="d_start_on_boot_sub">Start Amber automatically when you log in. It starts locked — enter your passphrase to sign.</string>
+    <string name="d_start_on_boot_sub">Start Sardonyx automatically when you log in. It starts locked — enter your passphrase to sign.</string>
     <string name="d_start_minimized">Start minimized</string>
-    <string name="d_start_minimized_sub">Start Amber hidden in the system tray instead of opening the main window.</string>
+    <string name="d_start_minimized_sub">Start Sardonyx hidden in the system tray instead of opening the main window.</string>
     <string name="d_local_bunker_server">Local bunker server</string>
-    <string name="d_local_bunker_server_sub">Run a WebSocket relay for bunker (NIP-46) connections on port %1$d of this device, so clients can connect without public relays. New bunker connections also list it beside the default relays.</string>
+    <string name="d_local_bunker_server_sub">Run a WebSocket relay for bunker (NIP-46) connections on port %1$d of this device, so clients on this device can connect without public relays. You can opt in to include it when creating a new bunker connection.</string>
+    <string name="include_local_bunker_relay">Include local relay</string>
+    <string name="include_local_bunker_relay_sub">Add %1$s to this bunker URI for apps running on this device.</string>
     <string name="d_local_bunker_port">Relay port</string>
     <string name="d_local_bunker_port_invalid">The port must be a number between 1024 and 65535.</string>
     <string name="d_local_bunker_port_in_use">Delete the bunker connections that use the local relay before changing its port.</string>
@@ -1080,7 +1082,7 @@ What you can do:
     <string name="d_log_out_q">Log out?</string>
     <string name="d_log_out_confirm">This deletes the account key and its connections from this device. Make sure the key is backed up.</string>
     <string name="d_log_out_passphrase">Enter your passphrase to log out</string>
-    <string name="d_passphrase_desc">Amber requires a passphrase. Your keys stay encrypted at rest, even against software that can read your files — you will be asked for it when Amber starts and whenever it locks.</string>
+    <string name="d_passphrase_desc">Sardonyx requires a passphrase. Your keys stay encrypted at rest, even against software that can read your files — you will be asked for it when Sardonyx starts and whenever it locks.</string>
     <string name="d_setup_title">Protect your keys</string>
     <string name="d_set_passphrase">Set a passphrase</string>
     <string name="d_lock_now">Lock now</string>
@@ -1090,9 +1092,9 @@ What you can do:
     <string name="d_lock_5min">5 min</string>
     <string name="d_lock_15min">15 min</string>
     <string name="d_lock_1hour">1 hour</string>
-    <string name="d_lock_after_hint">Locking pauses background signing until you unlock Amber. Choose Never to keep authorized apps signing while Amber runs.</string>
+    <string name="d_lock_after_hint">Locking pauses background signing until you unlock Sardonyx. Choose Never to keep authorized apps signing while Sardonyx runs.</string>
     <string name="d_lock_never_confirm_title">Disable automatic lock?</string>
-    <string name="d_lock_never_warning">Disabling automatic lock is unsafe: your decrypted keys stay in memory as long as Amber runs, leaving them accessible to anyone with access to your unlocked session or device.</string>
+    <string name="d_lock_never_warning">Disabling automatic lock is unsafe: your decrypted keys stay in memory as long as Sardonyx runs, leaving them accessible to anyone with access to your unlocked session or device.</string>
     <string name="d_lock_never_confirm_button">Disable auto-lock</string>
     <string name="d_change_the_passphrase">Change the passphrase</string>
     <string name="d_passphrase_never_stored">The passphrase is never stored anywhere. If you forget it, the only way back in is restoring your keys from a backup (nsec or seed words).</string>
@@ -1137,19 +1139,19 @@ What you can do:
     <string name="d_create_account">Create account</string>
     <string name="d_failed_create_key">Failed to create the key</string>
     <string name="d_locked">Locked</string>
-    <string name="d_locked_signing_paused">Locked — background signing is paused until you unlock Amber.</string>
-    <string name="d_auto_locked_title">Amber locked automatically</string>
-    <string name="d_auto_locked_body">Locked after %1$d minutes of inactivity. Background signing is paused until you unlock Amber.</string>
+    <string name="d_locked_signing_paused">Locked — background signing is paused until you unlock Sardonyx.</string>
+    <string name="d_auto_locked_title">Sardonyx locked automatically</string>
+    <string name="d_auto_locked_body">Locked after %1$d minutes of inactivity. Background signing is paused until you unlock Sardonyx.</string>
     <string name="d_passphrase">Passphrase</string>
     <string name="d_wrong_passphrase">Wrong passphrase</string>
-    <string name="d_os_secret_unavailable">Amber could not read its unlock secret from %1$s. Unlock your keyring or make sure it is running, then try again.</string>
+    <string name="d_os_secret_unavailable">Sardonyx could not read its unlock secret from %1$s. Unlock your keyring or make sure it is running, then try again.</string>
     <string name="d_unlocking">Unlocking…</string>
     <string name="d_unlock">Unlock</string>
     <string name="d_windows_hello">Unlock with Windows Hello</string>
-    <string name="d_windows_hello_sub">Use a key protected by Windows Hello (PIN, fingerprint, or face) to unlock Amber. Your passphrase still works as a fallback.</string>
-    <string name="d_windows_hello_not_configured">Set up Windows Hello in Windows Settings to unlock Amber with a PIN, fingerprint, or face.</string>
-    <string name="d_windows_hello_prompt_unlock">Unlock Amber</string>
-    <string name="d_windows_hello_prompt_enable">Confirm Windows Hello to enable quick unlock for Amber</string>
+    <string name="d_windows_hello_sub">Use a key protected by Windows Hello (PIN, fingerprint, or face) to unlock Sardonyx. Your passphrase still works as a fallback.</string>
+    <string name="d_windows_hello_not_configured">Set up Windows Hello in Windows Settings to unlock Sardonyx with a PIN, fingerprint, or face.</string>
+    <string name="d_windows_hello_prompt_unlock">Unlock Sardonyx</string>
+    <string name="d_windows_hello_prompt_enable">Confirm Windows Hello to enable quick unlock for Sardonyx</string>
     <string name="d_windows_hello_prompt_logout">Confirm your identity to log out of this account</string>
     <string name="d_windows_hello_enabled">Windows Hello unlock enabled</string>
     <string name="d_windows_hello_disabled">Windows Hello unlock disabled</string>
@@ -1159,7 +1161,7 @@ What you can do:
     <string name="d_windows_hello_confirm">Verify with Windows Hello</string>
     <string name="d_windows_hello_corrupt">The Windows Hello unlock file was corrupted and moved aside. Unlock with your passphrase and turn Windows Hello on again in Settings.</string>
     <string name="d_windows_hello_disable_failed">Could not remove the Windows Hello unlock key</string>
-    <string name="d_windows_hello_upgrade_required">Unlock with your passphrase once to finish upgrading Amber's key protection before using Windows Hello.</string>
+    <string name="d_windows_hello_upgrade_required">Unlock with your passphrase once to finish upgrading Sardonyx's key protection before using Windows Hello.</string>
     <string name="d_windows_hello_enable_passphrase">Enter your passphrase first, then confirm Windows Hello.</string>
     <string name="d_change_passphrase_disables_hello">Changing your passphrase turns Windows Hello unlock off until you re-enable it.</string>
     <string name="d_connect_nostrconnect">Connect with nostrconnect://</string>
@@ -1214,13 +1216,13 @@ What you can do:
     <string name="d_remember_1h">1 hour</string>
     <string name="d_remember_1d">1 day</string>
     <string name="d_remember_1w">1 week</string>
-    <string name="d_tray_tooltip">Amber — Nostr signer</string>
-    <string name="d_tray_locked">Amber — Locked (signing paused)</string>
-    <string name="d_tray_pending">Amber — %1$s pending request(s)</string>
-    <string name="d_tray_hide">Hide Amber</string>
-    <string name="d_tray_open">Open Amber</string>
-    <string name="d_tray_quit">Quit Amber</string>
-    <string name="d_hidden_no_tray">Amber is still running and answering requests. Open it again from your app launcher.</string>
+    <string name="d_tray_tooltip">Sardonyx — Nostr signer</string>
+    <string name="d_tray_locked">Sardonyx — Locked (signing paused)</string>
+    <string name="d_tray_pending">Sardonyx — %1$s pending request(s)</string>
+    <string name="d_tray_hide">Hide Sardonyx</string>
+    <string name="d_tray_open">Open Sardonyx</string>
+    <string name="d_tray_quit">Quit Sardonyx</string>
+    <string name="d_hidden_no_tray">Sardonyx is still running and answering requests. Open it again from your app launcher.</string>
     <string name="d_tor_off">Off</string>
     <string name="d_tor_external">External Tor proxy</string>
     <string name="d_tor_external_sub">Use a Tor daemon already running on this computer. The system tor service listens on port 9050, Tor Browser on 9150.</string>
@@ -1232,7 +1234,7 @@ What you can do:
     <string name="d_local_relay">Local</string>
     <string name="d_local_socket">Local socket</string>
     <string name="d_via_local_socket">Via local socket</string>
-    <string name="d_socket_name_unverified">This tool chose its name itself and Amber can't verify it. Approve only if you just started it.</string>
+    <string name="d_socket_name_unverified">This tool chose its name itself and Sardonyx can't verify it. Approve only if you just started it.</string>
     <string name="batch_approve_all">Approve all</string>
     <string name="batch_deny_all">Deny all</string>
     <string name="batch_approved_count">%1$d approved</string>

@@ -152,6 +152,9 @@ android {
             if (System.getenv("SIGN_RELEASE") != null) {
                 signingConfig = signingConfigs.getByName("release")
             }
+            ndk {
+                debugSymbolLevel = "SYMBOL_TABLE"
+            }
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             isMinifyEnabled = true
             resValue("string", "app_name", "@string/app_name_release")

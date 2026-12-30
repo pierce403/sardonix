@@ -32,7 +32,8 @@ fun AcceptRejectButtons(
             modifier = Modifier.weight(1f),
             onClick = onReject,
             colors = ButtonDefaults.buttonColors(
-                containerColor = Color(0xFFFF6B00),
+                containerColor = Color(0xFF4E405E),
+                contentColor = Color.White,
             ),
             text = stringResource(Res.string.reject),
         )

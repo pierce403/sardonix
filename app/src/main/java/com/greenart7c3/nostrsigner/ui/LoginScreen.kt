@@ -57,6 +57,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -128,6 +129,7 @@ import com.greenart7c3.nostrsigner.ui.components.IconRow
 import com.greenart7c3.nostrsigner.ui.components.MnemonicLoginInput
 import com.greenart7c3.nostrsigner.ui.components.PasswordTextField
 import com.greenart7c3.nostrsigner.ui.navigation.Route
+import com.greenart7c3.nostrsigner.ui.theme.isAmberDarkTheme
 import com.vitorpamplona.quartz.nip01Core.crypto.KeyPair
 import com.vitorpamplona.quartz.nip19Bech32.toNpub
 import kotlin.time.Duration.Companion.milliseconds
@@ -191,17 +193,24 @@ private fun MainPageContent(
 ) {
     Column(modifier = Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
         Text(text = androidStringResource(R.string.app_name_release).uppercase(), fontSize = 36.sp)
-        Text(text = stringResource(Res.string.a_nostr_secure_signer), fontSize = 16.sp, color = Color(0xFFC98500))
+        Text(
+            text = stringResource(Res.string.a_nostr_secure_signer),
+            fontSize = 16.sp,
+            color = if (isAmberDarkTheme()) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary,
+        )
         PreviousOfflineInstallNotice(Modifier.padding(top = 12.dp))
         Image(
-            modifier = Modifier.padding(top = 20.dp, bottom = 20.dp),
-            imageVector = ImageVector.vectorResource(R.drawable.frame),
+            modifier = Modifier
+                .padding(top = 20.dp, bottom = 20.dp)
+                .height(220.dp),
+            painter = painterResource(R.drawable.sardonyx_splash_gem),
             contentDescription = "Logo",
+            contentScale = ContentScale.Fit,
         )
         Column(verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             AmberElevatedButton(
-                contentColor = Color(0xFF4C4C4C),
-                textColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                textColor = MaterialTheme.colorScheme.onSurface,
                 onClick = onAddKey,
                 text = stringResource(Res.string.add_a_key),
             )
@@ -283,14 +292,14 @@ private fun PreviousOfflineInstallNotice(modifier: Modifier = Modifier) {
     ) {
         Text(
             text = stringResource(Res.string.offline_previous_install_title),
-            color = Color.Black,
+            color = MaterialTheme.colorScheme.onPrimary,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center,
         )
         Text(
             modifier = Modifier.padding(top = 8.dp),
             text = stringResource(Res.string.offline_previous_install_body),
-            color = Color.Black,
+            color = MaterialTheme.colorScheme.onPrimary,
             textAlign = TextAlign.Center,
         )
         if (launchIntent != null) {
@@ -299,7 +308,7 @@ private fun PreviousOfflineInstallNotice(modifier: Modifier = Modifier) {
             ) {
                 Text(
                     text = stringResource(Res.string.offline_previous_install_open),
-                    color = Color.Black,
+                    color = MaterialTheme.colorScheme.onPrimary,
                     fontWeight = FontWeight.Bold,
                 )
             }
@@ -430,8 +439,8 @@ private fun NewAccountForm(
     ) {
         Text(text = stringResource(Res.string.your_nostr_account_is_ready), fontWeight = FontWeight.Bold, modifier = Modifier.padding(bottom = 8.dp))
         Text(text = stringResource(Res.string.your_nostr_account_explainer), modifier = Modifier.padding(bottom = 8.dp))
-        Box(modifier = Modifier.fillMaxWidth().background(Color(0xFFFFDE9E))) {
-            Text(text = npub, modifier = Modifier.padding(10.dp), color = Color.Black)
+        Box(modifier = Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.primaryContainer)) {
+            Text(text = npub, modifier = Modifier.padding(10.dp), color = MaterialTheme.colorScheme.onPrimaryContainer)
         }
         Spacer(Modifier.height(8.dp))
         Text(stringResource(Res.string.you_will_find_it_in_your_account_section_so_you_don_t_need_to_copy_it_right_now))

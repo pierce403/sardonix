@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
+import com.greenart7c3.nostrsigner.common.formatBunkerUri
 import com.greenart7c3.nostrsigner.common.generateBunkerPrivKey
 import com.greenart7c3.nostrsigner.data.AccountRepository
 import com.greenart7c3.nostrsigner.data.RelayClient
@@ -51,9 +52,12 @@ class NewBunkerViewModel(
         if (saved.localPubKey.isNotEmpty()) {
             check(LocalKeyAccountIndex.lookup(saved.localPubKey)?.npub == account.npub)
         }
-        val relays = saved.relays.joinToString(separator = "&") { "relay=${it.url}" }
         val signerPubKey = saved.localPubKey.ifEmpty { account.hexKey }
-        "bunker://$signerPubKey?$relays&secret=${saved.secret}"
+        formatBunkerUri(
+            signerPubKey = signerPubKey,
+            relays = saved.relays,
+            secret = saved.secret,
+        )
     }
 
     companion object {

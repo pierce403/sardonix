@@ -41,7 +41,7 @@ fun <T> AmberToggles(
     label: @Composable (T) -> String,
     modifier: Modifier = Modifier,
     indicatorColor: @Composable (T) -> Color = { MaterialTheme.colorScheme.primary },
-    selectedTextColor: @Composable (T) -> Color = { Color.Black },
+    selectedTextColor: @Composable (T) -> Color = { MaterialTheme.colorScheme.onPrimary },
 ) {
     val count = options.size.coerceAtLeast(1)
     val selectedIndex = options.indexOf(selected).coerceAtLeast(0)

@@ -71,7 +71,7 @@ object DesktopApplicationBackup {
                 kind = BACKUP_KIND,
                 tags = arrayOf(
                     arrayOf("d", BACKUP_D_TAG),
-                    arrayOf("client", "amber"),
+                    arrayOf("client", "sardonyx"),
                 ),
                 content = encrypted,
             )

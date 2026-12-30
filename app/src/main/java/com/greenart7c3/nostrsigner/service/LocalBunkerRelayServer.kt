@@ -35,10 +35,18 @@ class LocalBunkerRelayServer(
 ) {
     private val isAvailable: Boolean get() = !BuildFlavorChecker.isOfflineFlavor()
 
+    fun isEnabled(): Boolean = isAvailable && settingsStore.settings.localBunkerServer
+
     fun port(): Int = settingsStore.settings.localBunkerPort ?: defaultPort
 
-    fun newBunkerRelays(): List<NormalizedRelayUrl> = buildList {
-        val local = if (isAvailable && settingsStore.settings.localBunkerServer) relayUrl() else null
+    fun configuredRelayUrl(): NormalizedRelayUrl? = if (isEnabled()) {
+        RelayUrlNormalizer.normalizeOrNull("ws://127.0.0.1:${port()}/")
+    } else {
+        null
+    }
+
+    fun newBunkerRelays(includeLocalRelay: Boolean = false): List<NormalizedRelayUrl> = buildList {
+        val local = if (includeLocalRelay && isEnabled()) relayUrl() else null
         if (local != null) add(local)
         addAll(settingsStore.settings.defaultRelays)
     }.distinct()
