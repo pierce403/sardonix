@@ -25,7 +25,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.pierce403.sardonyx"
+        applicationId = "tech.titor.sardonyx"
         minSdk = 26
         versionCode = libs.versions.amberVersionCode.get().toInt()
         versionName = libs.versions.amberVersionName.get()

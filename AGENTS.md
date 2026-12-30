@@ -2,7 +2,7 @@
 
 These instructions apply to every coding agent working in this repository (Codex, OpenCode, Claude Code, …). `CLAUDE.md` only points here.
 
-Sardonyx is a fork of the Amber Nostr event signer (NIP-46 / NIP-55). Android uses application ID `com.pierce403.sardonyx`; the Kotlin namespace remains `com.greenart7c3.nostrsigner` for source compatibility. `settings.gradle.kts` includes five product modules — `:app` (Android), `:desktop`, `:cli` (a NIP-46 client for scripts and agents), `:common`, the logic the apps and the CLI share, and `:commonsui`, the string resources the apps share (see [Modules](#modules)) — plus four build-time tool modules, `:unused-code`, `:architecture-tests`, `:detekt-rules` and `:fuzz-tests`.
+Sardonyx is a fork of the Amber Nostr event signer (NIP-46 / NIP-55). Android uses application ID `tech.titor.sardonyx`; the Kotlin namespace remains `com.greenart7c3.nostrsigner` for source compatibility. `settings.gradle.kts` includes five product modules — `:app` (Android), `:desktop`, `:cli` (a NIP-46 client for scripts and agents), `:common`, the logic the apps and the CLI share, and `:commonsui`, the string resources the apps share (see [Modules](#modules)) — plus four build-time tool modules, `:unused-code`, `:architecture-tests`, `:detekt-rules` and `:fuzz-tests`.
 
 ## Toolchain
 

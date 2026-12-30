@@ -1,6 +1,6 @@
 # Sardonyx privacy policy
 
-Effective December 29, 2026. This policy covers the Sardonyx Android app, including the Google Play edition (`com.pierce403.sardonyx`). Sardonyx is a fork of Amber. The Sardonyx project can be contacted through [GitHub issues](https://github.com/pierce403/sardonyx/issues) for privacy questions and deletion requests. Do not include private keys or other sensitive details in a public issue.
+Effective December 29, 2026. This policy covers the Sardonyx Android app, including the Google Play edition (`tech.titor.sardonyx`). Sardonyx is a fork of Amber. The Sardonyx project can be contacted through [GitHub issues](https://github.com/pierce403/sardonyx/issues) for privacy questions and deletion requests. Do not include private keys or other sensitive details in a public issue.
 
 ## Data on your device
 

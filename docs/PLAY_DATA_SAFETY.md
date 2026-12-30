@@ -1,6 +1,6 @@
 # Play Data safety working answers
 
-Scope: the `playRelease` AAB for `com.pierce403.sardonyx`. These are proposed answers for owner review in Play Console, based on source inspection on December 29, 2026. Google requires the owner to confirm the behavior of bundled libraries and the final signed artifact. The [privacy policy](PRIVACY.md) is the matching public disclosure.
+Scope: the `playRelease` AAB for `tech.titor.sardonyx`. These are proposed answers for owner review in Play Console, based on source inspection on December 29, 2026. Google requires the owner to confirm the behavior of bundled libraries and the final signed artifact. The [privacy policy](PRIVACY.md) is the matching public disclosure.
 
 | Play question or data type | Proposed answer and basis |
 | --- | --- |
